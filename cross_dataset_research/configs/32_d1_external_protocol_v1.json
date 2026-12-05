@@ -1,0 +1,77 @@
+{
+  "name": "D1_EXTERNAL_PROTOCOL_V1",
+  "created_at_utc": "2026-12-04T23:29:59.814891+00:00",
+  "status": "SCREENING_EVIDENCE_FROZEN",
+  "evaluation_approval": false,
+  "dataset": {
+    "original_source": "PROMISE_exp",
+    "unified_source_group": "D1",
+    "preliminary_candidates": 476,
+    "diagnostic_excluded": 108,
+    "diagnostic_retained": 368,
+    "retained_fr": 148,
+    "retained_nfr": 220,
+    "unreviewed_retained": 361,
+    "reviewed_unrelated_retained": 7
+  },
+  "primary_screening": {
+    "name": "P3_EXCLUDE_ALL_RELATED",
+    "exclude": [
+      "SAME_REQUIREMENT",
+      "RELATED_MATERIAL_DIFFERENCE",
+      "RELATED_DISTINCT_REQUIREMENT"
+    ],
+    "interpretation": "Conservative screening based on observed retrieval and AI assessments",
+    "independence_proven": false
+  },
+  "frozen_model_for_future_evaluation": {
+    "architecture": "DistilBERT",
+    "checkpoint_relative_path": "final_model/model/distilbert_seed42",
+    "train_or_finetune": false,
+    "model_selection_on_d1": false,
+    "threshold_tuning_on_d1": false,
+    "checkpoint_mutation": false,
+    "checkpoint_hash_pending": true
+  },
+  "planned_metrics": [
+    "accuracy",
+    "macro_f1",
+    "weighted_f1",
+    "per_class_precision",
+    "per_class_recall",
+    "per_class_f1",
+    "confusion_matrix",
+    "95_percent_confidence_intervals"
+  ],
+  "planned_evaluation_rules": {
+    "single_frozen_checkpoint": true,
+    "fixed_FR_NFR_label_mapping_required": true,
+    "no_external_data_model_selection": true,
+    "no_external_data_threshold_selection": true,
+    "report_all_predefined_subsets": true,
+    "report_source_provenance_limitations": true,
+    "report_semantic_screening_limitations": true,
+    "run_only_after_separate_approval": true
+  },
+  "unresolved_issues": [
+    "361 retained candidates lack semantic pair review",
+    "Full D1-D2 semantic independence is not verified",
+    "Original project provenance recovery is incomplete",
+    "PROMISE category mapping is not independent binary-label ground truth",
+    "One provisional portability equivalence exists",
+    "No independent human semantic adjudication",
+    "Model checkpoint identity must be verified before eventual inference"
+  ],
+  "checksums_sha256": {
+    "semantic_flags": "2209fd5059e26755ccdb3ee3ed171e71cec056453a8226402a37b95422099f82",
+    "screening_status": "40c616aae857819a0e889f30223400fc52fe6cd18984f1131ec8787ef611c5cf",
+    "provenance": "d83573bc97cbb32543a9f77b1331c4771e7741f17e15a5225a2e4f5a033328ae",
+    "provenance_gates": "6b05e9bab302a46420dcd6c2a48f02cc438383dd5e5eb7e3df949ca2b5209e55",
+    "provenance_issues": "0ad566171208ca3a7296bf4496a7865380b27b26a77e71c8855b4c2b4e1d0b26",
+    "screening_protocol": "f36fe0e1323daed5764ec6cc6fd94d5f942a4983ba14c9be8ad22b683cba9980",
+    "frozen_d2_manifest": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4"
+  },
+  "candidate_manifest_sha256": "658638e038788b14a9857c511b9457872429826959ef5d5b20fd89fcdcd704c8",
+  "classifier_inference_allowed": false,
+  "external_test_approved": false
+}

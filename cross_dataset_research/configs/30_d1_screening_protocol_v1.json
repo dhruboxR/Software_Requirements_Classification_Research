@@ -1,0 +1,32 @@
+{
+  "protocol": "D1_SCREENING_PROTOCOL_V1",
+  "created_at_utc": "2026-12-04T23:25:23.042638+00:00",
+  "type": "DIAGNOSTIC_SCREENING_ONLY",
+  "primary_scenario": "P3_EXCLUDE_ALL_RELATED",
+  "starting_candidates": 476,
+  "excluded": 108,
+  "retained": 368,
+  "retained_fr": 148,
+  "retained_nfr": 220,
+  "reviewed_candidates": 115,
+  "assessed_pairs": 191,
+  "unreviewed_retained": 361,
+  "retained_independence_verified": false,
+  "all_labels_adjudicated": false,
+  "external_test_approved": false,
+  "classifier_inference_allowed": false,
+  "model_selection_on_external_data_allowed": false,
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_candidate_risk_flags.csv": "2209fd5059e26755ccdb3ee3ed171e71cec056453a8226402a37b95422099f82",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_all_pair_assessments.csv": "ba5ed2051f382c2b4bc99e0b8c04fe00c6713252d8df4750bf071eccec4b99ae",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_policy_sensitivity.csv": "26fdc3c3a34a113b29d9eb6a2d43cbaa679effa3ef56dcf702d7a77c3021831c"
+  },
+  "limitations": [
+    "AI semantic assessments are provisional.",
+    "No independent human review was conducted.",
+    "Original project independence is not proven.",
+    "The 361 unreviewed candidates remain unresolved.",
+    "Only retrieved nearest neighbors were assessed.",
+    "P3 produces a screening pool, not a test set."
+  ]
+}

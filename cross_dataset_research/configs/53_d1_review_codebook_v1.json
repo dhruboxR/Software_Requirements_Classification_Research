@@ -1,0 +1,36 @@
+{
+  "name": "D1_FR_NFR_HUMAN_REVIEW_CODEBOOK_V1",
+  "objective": "Independently assign an FR/NFR judgment using only requirement text.",
+  "labels": {
+    "FR": "Specifies a behavior, operation, service, or capability the system shall provide.",
+    "NFR": "Specifies a quality attribute, measurable quality constraint, implementation or environment constraint, or system-wide restriction.",
+    "MIXED": "Contains separable functional and non-functional obligations.",
+    "UNCERTAIN": "Cannot be reliably assigned using the text and codebook alone."
+  },
+  "confidence_values": [
+    "HIGH",
+    "MEDIUM",
+    "LOW"
+  ],
+  "instructions": [
+    "Read the entire requirement before labeling.",
+    "Do not use model predictions, original labels, or AI assessments.",
+    "Identify what behavior or constraint is specified.",
+    "Choose MIXED if the text has both substantive functional and non-functional obligations.",
+    "Use UNCERTAIN if classification requires unavailable context.",
+    "Provide a written rationale for each decision.",
+    "Complete reviews independently.",
+    "Do not discuss items with the other reviewer until both submissions are finalized.",
+    "Do not modify the requirement text."
+  ],
+  "allowed_human_labels": [
+    "FR",
+    "MIXED",
+    "NFR",
+    "UNCERTAIN"
+  ],
+  "selection_scope": "64 model-label disagreement cases only",
+  "independent_reviewers_planned": 2,
+  "human_review_completed": false,
+  "original_labels_modified": false
+}

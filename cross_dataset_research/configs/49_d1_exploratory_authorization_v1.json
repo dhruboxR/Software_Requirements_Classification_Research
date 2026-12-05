@@ -1,0 +1,67 @@
+{
+  "name": "D1_EXPLORATORY_AUTHORIZATION_V1",
+  "created_at_utc": "2026-12-05T00:00:28.658262+00:00",
+  "authorization_method": "EXPLICIT_CLI_FLAG_AUTHORIZE_EXPLORATORY",
+  "parent_plan_sha256": "4a529605a6745c4a3b9fba399d0b895ca5244f3ba00fb1ec965ab6803cd8469c",
+  "parent_readiness_sha256": "a14878abfc5b7b80023c8b00d6415e0c2897a01348d87114d3b3729d9f5d94c3",
+  "scope": "EXPLORATORY_ONLY",
+  "allowed_population_names": [
+    "P3_ORIGINAL_368",
+    "P3_SENSITIVITY_366"
+  ],
+  "baseline_sha256": "6df2a1fbcda6115895ec25af4ac989ce1417094a1cf274d40365d418c15bc9e0",
+  "sensitivity_sha256": "88e2f5d01154211b562cc18673a1ce4e7536cf7b0ef4f0d2389878867fe0ee04",
+  "tokenization_audit_sha256": "e8d6b697aff1a284fe793a7d2547c283271a561756f55a4b6336532ef7506876",
+  "model_artifact_hashes": {
+    "config.json": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd",
+    "model.safetensors": "99a672da38ce109817b45c876a461b7927c21b04fa33e8e29ce8a64d20987851",
+    "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+    "tokenizer_config.json": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+  },
+  "inference_settings": {
+    "max_length": 96,
+    "truncation": true,
+    "padding": "dynamic",
+    "batch_size": 16,
+    "mode": "evaluation",
+    "gradient_calculation": false,
+    "class_decision_rule": "argmax_logits",
+    "threshold_optimization": false,
+    "checkpoint_selection": "FROZEN_EXISTING",
+    "model_updates_allowed": false
+  },
+  "metrics": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1",
+    "weighted_f1",
+    "per_class_precision",
+    "per_class_recall",
+    "per_class_f1",
+    "confusion_matrix",
+    "paired_error_analysis"
+  ],
+  "classifier_inference_allowed": true,
+  "exploratory_evaluation_authorized": true,
+  "external_test_approved": false,
+  "independent_validation_completed": false,
+  "semantic_independence_verified": false,
+  "model_training_allowed": false,
+  "threshold_tuning_allowed": false,
+  "dataset_membership_changes_allowed": false,
+  "classifier_inference_performed": false,
+  "research_limitations": [
+    "Independent semantic assessment unavailable.",
+    "Top-five neighbor retrieval does not establish complete D1-D2 independence.",
+    "Original requirement labels have not received independent validation.",
+    "Historical model-checkpoint training identity has not been independently verified.",
+    "A separate evaluation-authorization decision has not been recorded.",
+    "This is exploratory evaluation only.",
+    "D1 labels are not independently verified.",
+    "D1-D2 semantic independence is unproven.",
+    "Top-five retrieval may miss equivalents.",
+    "Historical checkpoint training identity is not independently established.",
+    "The 366-record population is a sensitivity analysis, not a clean test."
+  ]
+}

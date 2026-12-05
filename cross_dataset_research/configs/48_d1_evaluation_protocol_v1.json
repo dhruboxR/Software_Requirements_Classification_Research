@@ -1,0 +1,101 @@
+{
+  "name": "D1_EXTERNAL_EVALUATION_PLAN_V1",
+  "created_at_utc": "2026-12-04T23:59:23.405503+00:00",
+  "parent_protocol": "D1_EXTERNAL_PROTOCOL_V1",
+  "technical_preflight": "PASSED",
+  "evaluation_status": "NOT_AUTHORIZED",
+  "evaluation_design": {
+    "type": "EXPLORATORY_CROSS_SOURCE",
+    "primary_population": "P3_ORIGINAL_368",
+    "sensitivity_population": "P3_SENSITIVITY_366",
+    "paired_comparison": true,
+    "population_selection": "Fixed before classifier predictions"
+  },
+  "populations": {
+    "baseline": {
+      "records": 368,
+      "FR": 148,
+      "NFR": 220,
+      "sha256": "6df2a1fbcda6115895ec25af4ac989ce1417094a1cf274d40365d418c15bc9e0"
+    },
+    "sensitivity": {
+      "records": 366,
+      "FR": 148,
+      "NFR": 218,
+      "sha256": "88e2f5d01154211b562cc18673a1ce4e7536cf7b0ef4f0d2389878867fe0ee04"
+    }
+  },
+  "provisional_exclusions": [
+    "RQP0080402",
+    "RQP0100496"
+  ],
+  "frozen_model": {
+    "path": "/home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42",
+    "architecture": "DistilBertForSequenceClassification",
+    "label2id": {
+      "FR": 0,
+      "NFR": 1
+    },
+    "model_artifact_hashes": {
+      "config.json": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd",
+      "model.safetensors": "99a672da38ce109817b45c876a461b7927c21b04fa33e8e29ce8a64d20987851",
+      "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+      "tokenizer_config.json": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+    }
+  },
+  "planned_inference": {
+    "max_length": 96,
+    "truncation": true,
+    "padding": "dynamic",
+    "batch_size": 16,
+    "mode": "evaluation",
+    "gradient_calculation": false,
+    "class_decision_rule": "argmax_logits",
+    "threshold_optimization": false,
+    "checkpoint_selection": "FROZEN_EXISTING",
+    "model_updates_allowed": false
+  },
+  "planned_metrics": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1",
+    "weighted_f1",
+    "per_class_precision",
+    "per_class_recall",
+    "per_class_f1",
+    "confusion_matrix",
+    "paired_error_analysis"
+  ],
+  "semantic_review": {
+    "reviewed_d1_candidates": 60,
+    "reviewed_pairs": 300,
+    "provisional_equivalent_pairs": 4,
+    "affected_d1_candidates": 2,
+    "independent_human_reviewed": false,
+    "full_d2_independence_established": false
+  },
+  "unresolved_limitations": [
+    "Independent semantic assessment unavailable.",
+    "Top-five neighbor retrieval does not establish complete D1-D2 independence.",
+    "Original requirement labels have not received independent validation.",
+    "Historical model-checkpoint training identity has not been independently verified.",
+    "A separate evaluation-authorization decision has not been recorded."
+  ],
+  "human_semantic_validation_completed": false,
+  "historical_checkpoint_identity_verified": false,
+  "true_contamination_rate_established": false,
+  "external_test_approved": false,
+  "classifier_inference_allowed": false,
+  "classifier_training_allowed": false,
+  "classifier_inference_performed": false,
+  "frozen_populations_modified": false,
+  "parent_artifact_sha256": {
+    "protocol32": "d5d62c97db842a34037aa5749df92c9c857e8fdf5d817ae1fcd6017f642aa7a3",
+    "governance46": "4854098b080a229eb73e8f34af57afbe753775c0c98b8239078247b15449872d",
+    "review45": "beca7a1bcbdb387570f452ad8f6e393a2b2228c9c03ef657d14b6eadce6dc4ab",
+    "readiness47": "a14878abfc5b7b80023c8b00d6415e0c2897a01348d87114d3b3729d9f5d94c3",
+    "tokenization47": "e8d6b697aff1a284fe793a7d2547c283271a561756f55a4b6336532ef7506876"
+  },
+  "next_required_decision": "Document and authorize an explicitly exploratory evaluation with limitations, or complete further independent validation."
+}

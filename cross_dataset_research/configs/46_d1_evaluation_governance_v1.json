@@ -1,0 +1,55 @@
+{
+  "name": "D1_EVALUATION_GOVERNANCE_V1",
+  "created_at_utc": "2026-12-04T23:52:36.306266+00:00",
+  "parent_protocol": "D1_EXTERNAL_PROTOCOL_V1",
+  "screening_manifest_sha256": "658638e038788b14a9857c511b9457872429826959ef5d5b20fd89fcdcd704c8",
+  "semantic_review_report_sha256": "beca7a1bcbdb387570f452ad8f6e393a2b2228c9c03ef657d14b6eadce6dc4ab",
+  "baseline_population": {
+    "name": "P3_ORIGINAL_368",
+    "records": 368,
+    "FR": 148,
+    "NFR": 220,
+    "csv_sha256": "6df2a1fbcda6115895ec25af4ac989ce1417094a1cf274d40365d418c15bc9e0"
+  },
+  "sensitivity_population": {
+    "name": "P3_SENSITIVITY_366",
+    "records": 366,
+    "FR": 148,
+    "NFR": 218,
+    "csv_sha256": "88e2f5d01154211b562cc18673a1ce4e7536cf7b0ef4f0d2389878867fe0ee04"
+  },
+  "exclusions": {
+    "candidate_ids": [
+      "RQP0080402",
+      "RQP0100496"
+    ],
+    "reason": "Provisional semantic equivalence to frozen D2 training requirements",
+    "evidence_csv_sha256": "4e6d07ff0aa1c1d879977ca42ada0a2844cedf85d73f4d311a707e2fe430bf40",
+    "human_verified": false
+  },
+  "planned_evaluation_type": "CONTAMINATION_SCREENED_EXPLORATORY",
+  "planned_analyses": [
+    "Frozen-model performance on unchanged 368-record baseline",
+    "Frozen-model sensitivity comparison on 366-record population",
+    "Per-class precision recall F1",
+    "Macro-F1 and accuracy",
+    "Confusion matrices",
+    "Paired comparison using common records"
+  ],
+  "governance_status": "POPULATIONS_PREPARED_NOT_APPROVED",
+  "historical_checkpoint_identity_verified": false,
+  "semantic_independence_verified": false,
+  "independent_human_review_completed": false,
+  "classifier_inference_allowed": false,
+  "external_test_approved": false,
+  "classifier_training_allowed": false,
+  "limitations": [
+    "AI-only semantic equivalence decisions.",
+    "The top-five retrieval process is incomplete relative to all possible D2 equivalents.",
+    "The 366-record sensitivity population is not independently clean.",
+    "Original D1 labels remain provisional.",
+    "Historical checkpoint training identity has not been independently verified.",
+    "Potential project and source dependence remains unresolved.",
+    "Inference requires a separate recorded evaluation-governance decision."
+  ]
+}
