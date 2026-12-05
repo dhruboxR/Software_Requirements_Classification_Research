@@ -1,0 +1,13 @@
+original_code,category_name,proposed_binary_label,preliminary_candidates,no_detected_shared_d2_project
+F,Functional,FR,351,188
+A,Availability,NFR,26,20
+FT,Fault tolerance,NFR,13,9
+L,Legal,NFR,14,6
+LF,Look and feel,NFR,44,34
+MN,Maintainability,NFR,24,18
+O,Operational,NFR,63,36
+PE,Performance,NFR,57,44
+PO,Portability,NFR,10,8
+SC,Scalability,NFR,15,8
+SE,Security,NFR,105,65
+US,Usability,NFR,65,40

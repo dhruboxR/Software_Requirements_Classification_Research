@@ -1,0 +1,61 @@
+requirement_id,proposed_binary_label,original_unified_class,requirement_text,sample_seed,sampling_method,semantic_review_status,semantic_independence_verified,external_test_approved
+RQP0070351,NFR,PE,The System shall allow for a minimum of  6 users to work at the same time.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0070364,FR,F,Product formula substitutionary ingredients shall be entered automatically by the PFE subsystem.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0070365,FR,F,Formula substitutionary ingredients shall be kept in persisted order,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0070366,FR,F,Product shall allow entering  storing and modifying product menus used by POS terminals.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080378,NFR,PE,System shall let customers cancel their account  process shall take no longer than 2 minutes.  Database will mark the account as inactive  and user will not be able to log into the website.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080388,NFR,US,Users should only have to navigate through a maximum of 4 pages  to create an account with the website.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080391,NFR,US,An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080392,NFR,US,The product shall retain the customer\92s buying preferences and information.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080395,NFR,US,The website will use standard Internet conventions when interacting with the user.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080402,NFR,A,The website shall achieve 99.5% up time.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080411,NFR,O,All aspects of the website shall be accessed by a web browser over the Internet.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080412,NFR,O,The same hardware supporting the current website will be used to support the new system.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080428,NFR,SE,Only administrators can activate a pre-paid card.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080441,NFR,LF,The website should appeal to all Africans  not only Nigerians.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080445,NFR,L,The PHP code will comply with PEAR standards.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080456,FR,F,System shall automatically update the main page of the website every Friday  and show the 4 latest movies that have been added to the website.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080457,FR,F,System shall allow users to update their billing and contact information via the \93My Account\94 section of the website.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080459,FR,F,Movies can only be streamed if the customer has purchased a movie  and is within the 2-day time period to stream the movie.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080460,FR,F,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0080462,FR,F,All registered customer information shall be stored and maintained in the database  even after the customer cancels their account.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0090468,NFR,PE,The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0090478,FR,F,If the leads score falls within the high average score then it will be process by the ARA functionality.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100495,NFR,LF,When a ship is sunk  the product shall simulate the sound of a sinking ship.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100496,NFR,A,The product shall be available 24 hours per day  seven days per week.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100497,NFR,PE,The product shall able to handle a large number of games simultaneously.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100512,FR,F,Once a game is initiated  the product shall display an offensive grid to each player.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100515,FR,F,The product shall allow a player to position ships horizontally on their grid.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100517,FR,F,The product shall allow the player to position ships diagonally on their grid,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100519,FR,F,When both players have positioned their 5 ships on their defensive grids  the product shall define the status of each player for the first turn.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100522,FR,F,At the start of each turn  the product shall notify each player of his or her status.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100531,FR,F,When the hit results in sinking a ship  the product shall mark the ship as sunk on the offensive grid of the offensive player.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100532,FR,F,If the shot was marked as a hit  the product shall allow the offensive player to define a shot.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0100533,FR,F,If the shot was marked as a miss  the product shall change the status of the offensive player to defensive,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0110542,NFR,US,The system shall be easy to use by callers and supervisors. Callers and supervisors must be able to accomplish any system task within 2 minutes.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0110543,NFR,US,The system shall be easy to learn by callers and supervisors. Callers and supervisors shall learn how to use the system within 10 minutes.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0110550,NFR,SE,The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0110551,NFR,SE,The product shall ensure that only supervisors can enter a caller\92s schedule.The product must ensure that supervisors are allowed to access advertise empty time slots.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0120564,NFR,PE,The product shall provide Dynamic Change Support and Transparent resource addition.The product shall support Transparent Resource addition and Dynamic Change support to provide scalability and avoid service interruptions of more than 1 day.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0120575,NFR,SE,The product shall information Security. The product shall enable privacy by encryption WS-Security and Integrity Checking.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0140597,NFR,SE,The Commissioner will be the only authorized user per league to adjust league settings.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0140601,NFR,US,A new user shall be able to navigate through the league and team pages within 30 seconds of reaching the start-up page.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0140607,NFR,O,The application shall run on a web application server.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0140610,NFR,MN,Application updates shall occur between 3AM and 6 AM CST on Wednesday morning during the middle of the NFL season.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0150617,NFR,MN,New branches/complexes/districts/regions and revenue/expense accounts added to the BDW  must be reflected in the RFS system. 100% of the entities (mentioned above) available as of October month-end  will be loaded into the RFS system  prior to the budget start process.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0150622,NFR,US,The users should be able to easily use the system to successfully complete their budgets  within the stipulated time for completion. With a week of training prior to product implementation  98% of the users shall complete their budgets within the stipulated time.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0160625,NFR,O,The system shall be evoked by typing “pine” into a command or shell prompt.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0170636,FR,F,The system shall query the user for the amount of money.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0180647,FR,F,The meeting scheduler system may provide the “meeting initiator” a summary of the scan of “potential meeting participants” showing available “time slots” and schedule conflicts as a means of informing the “meeting initiator” of the overall results of the system.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0180649,FR,F,The meeting scheduler system may suggest a “virtual meeting” for available “time slots” if no location is available or feasible for the meeting.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0220671,NFR,O,All data entry forms for the application should match their Microsoft Excel hardcopy counterparts as closely as possible. Hardcopies of these forms were provided to the design team during the second requirements interview.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0250683,NFR,US,The system shall provide a way to return to the startup screen.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0320725,FR,F,The system shall allow user to choose their preferable topping.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0320733,NFR,O,The system should have to keep the location where the doughnut will be send.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0320738,NFR,O,It must only update the parts that have changed when connecting to the server.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0350770,NFR,SE,Everyone (stakeholders and guests) can have access to the system and the catalogue. Every client must have secure and private access to his/her data. The  and the service man can have access to every part of the system. All these accesses (except the “guest tour” access) require identification through ID and password.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0350771,NFR,SE,The system will develop a security system that will reduce to the minimum the possibility of corruption from systems and/or humans.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0410826,FR,F,Icons will clearly illustrate the feature it represents.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0410829,FR,F,Each entry is shown in full.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0410831,FR,F,New and Delete buttons will allow the physician/pharmacist to add a notation to the patient’s file.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False
+RQP0460963,NFR,US,It should not take more than 90 seconds for a registered user to place an order.,42,LABEL_STRATIFIED_RANDOM,PENDING,False,False

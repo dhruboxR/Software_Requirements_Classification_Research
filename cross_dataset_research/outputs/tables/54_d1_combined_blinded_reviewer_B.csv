@@ -1,0 +1,145 @@
+review_item_id,requirement_text,human_label,human_rationale,human_confidence,reviewer_id,review_status
+D1R-034,The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.,,,,B,PENDING
+D1R-131,The system should keep the customer email.,,,,B,PENDING
+D1R-012,Responsible for properly allocating the selected product according to the customer’s choice and delivering product to the customer.,,,,B,PENDING
+D1R-144,A secure server will be required to ensure confidentiality of customer’s credit card and other details.,,,,B,PENDING
+D1R-006,The campus map shall provide visual clues regarding what areas have prepared audio and therefore may be selected.,,,,B,PENDING
+D1R-038,The product shall display each type of ship in a grid using an image of the specific type of ship.,,,,B,PENDING
+D1R-080,All credit card information will be encrypted in the database.,,,,B,PENDING
+D1R-035,Velkat staff will be available for phone support between 7am-7pm  M-F to provide technical support to the Izogn administrators.,,,,B,PENDING
+D1R-057,Movies shall be encoded and streamed via Windows Media Player 9.0.,,,,B,PENDING
+D1R-119,Only authorized user shall access the RFS system. ONLY users that exist in the UAS system  with the RFS system assigned to their role(s)  shall access the RFS system and use it.,,,,B,PENDING
+D1R-025,PME Subsystem shall allow for a product to exist in more than one submenu,,,,B,PENDING
+D1R-101,When the hit results in sinking a ship  the product shall indicate the type of ship sunk on the defensive grid of the defensive player.,,,,B,PENDING
+D1R-079,The website shall prevent its data from being corrupted when incorrect data is entered in.,,,,B,PENDING
+D1R-096,Once a game is initiated  the product shall display an offensive grid to each player.,,,,B,PENDING
+D1R-086,The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.,,,,B,PENDING
+D1R-066,The System shall utilize currently owned computer equipment.,,,,B,PENDING
+D1R-008,A secondary database will be used to store historical statistics and data.,,,,B,PENDING
+D1R-026,The Commissioner will be the only authorized user per league to adjust league settings.,,,,B,PENDING
+D1R-020,The system shall allow the user to scroll the campus map from the campus map tab.,,,,B,PENDING
+D1R-009,The system shall be evoked by typing “pine” into a command or shell prompt.,,,,B,PENDING
+D1R-052,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,,,,B,PENDING
+D1R-084,System shall automatically update the main page of the website every Friday  and show the 4 latest movies that have been added to the website.,,,,B,PENDING
+D1R-010,The owner shall have free access to all of the streaming movies.,,,,B,PENDING
+D1R-046,A user must be logged on to be able to view or edit any medical information.,,,,B,PENDING
+D1R-111,The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.,,,,B,PENDING
+D1R-100,When the hit results in sinking a ship  the product shall mark the ship as sunk on the defensive grid of the defensive player.,,,,B,PENDING
+D1R-031,Data integrity scripts will be run on a weekly basis to verify the integrity of the database.,,,,B,PENDING
+D1R-067,The System shall allow generation of Inventory Quantity Adjustment documents on demand.,,,,B,PENDING
+D1R-083,Website shall allow customers to add their own movie review for a selected movie.,,,,B,PENDING
+D1R-125,Responses to queries shall take no longer than 7 seconds to load onto the screen after the user submits the query.,,,,B,PENDING
+D1R-122,The meeting scheduler system may be able to include an agenda for a meeting proposal.,,,,B,PENDING
+D1R-062,The product shall retain the customer\92s buying preferences and information.,,,,B,PENDING
+D1R-045,The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.,,,,B,PENDING
+D1R-002,The IP addresses where the transaction was made from will be logged.,,,,B,PENDING
+D1R-037,Each page shall contain a similar format with action items in one location and navigation buttons in a different location.,,,,B,PENDING
+D1R-132,The system should ask the user to key in the pickup date.,,,,B,PENDING
+D1R-099,For each turn  the product shall allow the offensive player to define a shot.,,,,B,PENDING
+D1R-087,Defect reports will be available to technical units on a 24x7 basis.,,,,B,PENDING
+D1R-032,Each team owner will need to use a username and password in order to be authenticated to reach the team owner\92s page,,,,B,PENDING
+D1R-048,Only authorized personnel can access sales information.,,,,B,PENDING
+D1R-114,The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.,,,,B,PENDING
+D1R-089,If the leads score falls within the high average score then it will be process by the ARA functionality.,,,,B,PENDING
+D1R-138,The system should require the user to state time when should the doughnut be delivered,,,,B,PENDING
+D1R-121,The meeting scheduler system shall reschedule a meeting to support conflict resolutions.,,,,B,PENDING
+D1R-004,Users shall be able to reach the \91add\92  \91drop\92  and \91trade player\92 pages with one click from the team owner\92s page.,,,,B,PENDING
+D1R-133,It should give a drill-down view of all data in the medical record after logging in.,,,,B,PENDING
+D1R-078,Promotional updates to the website should take a day to update.,,,,B,PENDING
+D1R-040,All information must be viewable on the website.,,,,B,PENDING
+D1R-118,Changes to revenue and expense formulae must be applied to the RFS system  every year  prior to the budgeting process start. Revenue and expense formulae will be updated within one week of their receipt  after which 2 weeks will be allotted to testing of the budget calculations  to be conducted jointly by the project development team and PCG Finance.,,,,B,PENDING
+D1R-058,Information recorded must include an optional field for context.,,,,B,PENDING
+D1R-044,Each page shall contain a navigation menu which shows the index into which the current page is contained.,,,,B,PENDING
+D1R-127,Enable a logged in user to ask questions.,,,,B,PENDING
+D1R-014,The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats).  Brio will provide buttons in the user interface that produce/export reports in .xls or .123 file formats.,,,,B,PENDING
+D1R-070,PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.,,,,B,PENDING
+D1R-085,No lead evaluation will complete in a time period longer than 25 seconds for 97% of all leads processed.,,,,B,PENDING
+D1R-073,System shall let customers cancel their account  process shall take no longer than 2 minutes.  Database will mark the account as inactive  and user will not be able to log into the website.,,,,B,PENDING
+D1R-060,The system search feature should support the use of regular expressions in search.,,,,B,PENDING
+D1R-033,The product shall maintain the status of each player for a turn  either offensive or defensive.,,,,B,PENDING
+D1R-105,The interface shall have a simple look. In the interface and usability survey  90% of beta testers must report that the interface is adequately simple.,,,,B,PENDING
+D1R-117,The WCS system shall not allow automatic logins by any user. Cookies containing WCS login information about a user will not be stored on a user\92s computer.,,,,B,PENDING
+D1R-050,The system shall show a tabbed display (or equivalent functionality) with the campus map on one tab and info on the most recently announced building on the other.,,,,B,PENDING
+D1R-065,The System shall allow for a minimum of  6 users to work at the same time.,,,,B,PENDING
+D1R-003,Most of the system functions will be controlled using the administrative interface.,,,,B,PENDING
+D1R-134,Logout must be automatic after 1 hour of inactivity.,,,,B,PENDING
+D1R-124,The calculations performed by the system must comply according to the norms set by the user and should not vary unless explicitly changed by the user.,,,,B,PENDING
+D1R-129,The system shall allow user to choose their preferable topping.,,,,B,PENDING
+D1R-016,The system shall provide a way to return to the startup screen.,,,,B,PENDING
+D1R-001,Users shall be able to view at least 25 NFL player statistics and points on each page.,,,,B,PENDING
+D1R-107,The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.,,,,B,PENDING
+D1R-142,The system may be throttled or slowed down on heavy loads to ensure service for everybody. By throttling is meant that certain functionality may be unavailable during heavy server load.,,,,B,PENDING
+D1R-104,The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.,,,,B,PENDING
+D1R-097,The product shall prevent a player from viewing the offensive or defensive grids of the other player.,,,,B,PENDING
+D1R-007,The application shall ask the user to confirm dropping a player or trading a player before performing the action.,,,,B,PENDING
+D1R-061,All information must be updatable on the website.,,,,B,PENDING
+D1R-028,All transactions at the Flea Market require a valid user ID and password.,,,,B,PENDING
+D1R-128,Provide an interface for the admin to approve posts so that posts are not visible without admin approval.,,,,B,PENDING
+D1R-023,The website should use Flash to provide animation on the home page.,,,,B,PENDING
+D1R-116,The system shall only be accessed by authorized Corporate Community Grants (CCR) employees. Users must be authenticated using their IBM intranet user name and password.,,,,B,PENDING
+D1R-018,The system shall notify customers of changes to its information policy.,,,,B,PENDING
+D1R-139,A failed login will alert the physician/pharmacist.,,,,B,PENDING
+D1R-072,System shall let existing customers log into the website with their email address and password in under 5 seconds.,,,,B,PENDING
+D1R-054,Patrons shall log in according to the restricted computer system access policy.,,,,B,PENDING
+D1R-027,The campus map shall have a pause/resume button. The pause and resume button will allow the user to scroll and select other buildings without being interrupted by the automatic search and announce feature.,,,,B,PENDING
+D1R-106,The product shall provide GUI based Monitoring Services.System Administrators shall monitor message exchanges will predict and determine problems and will also provide internal and external support.,,,,B,PENDING
+D1R-036,Only administrators can activate a pre-paid card.,,,,B,PENDING
+D1R-075,The website shall be attractive to all audiences.  The website shall appear to be fun and the colors should be bright and vibrant.,,,,B,PENDING
+D1R-113,A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.,,,,B,PENDING
+D1R-013,The meeting scheduler shall be accessed from the Web.,,,,B,PENDING
+D1R-005,Website must interface with the CyberSource API to process credit card transactions.,,,,B,PENDING
+D1R-069,Product shall allow entering  storing and modifying product menus used by POS terminals.,,,,B,PENDING
+D1R-011,When a shot is marked as a miss  the product shall simulate the sound of a shot missing its target.,,,,B,PENDING
+D1R-093,When a ship is sunk  the product shall simulate the sound of a sinking ship.,,,,B,PENDING
+D1R-102,The product shall end a game when a hit by the offensive player results in sinking the last of the defensive player\92s ships  which had not been previously marked as sunk.,,,,B,PENDING
+D1R-074,System shall let administrator add/remove movies on the website in under 5 minutes.  Entered movie information will be stored in the database and will now be available on the website.,,,,B,PENDING
+D1R-140,Return to List is available if the patient loaded is not correct.,,,,B,PENDING
+D1R-082,shall be able to stream purchased movie via Windows Media Player  for up to 2 days aftere purchase date.,,,,B,PENDING
+D1R-141,Each entry is shown in full.,,,,B,PENDING
+D1R-055,The System shall be able to automatically backup business data and restore them on demand.,,,,B,PENDING
+D1R-088,If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.,,,,B,PENDING
+D1R-126,Enable a user to view questions and their corresponding answers.,,,,B,PENDING
+D1R-115,The WCS system shall have the ability to include data for regions outside the United States and be accessed by users outside of the United States if approved by CCR management.,,,,B,PENDING
+D1R-022,The product shall provide Portals.The product shall help System Administrators to analyze the transactions with ad-hoc reporting and KPIs (Key Performance Indicators),,,,B,PENDING
+D1R-137,Everyone (stakeholders and guests) can have access to the system and the catalogue. Every client must have secure and private access to his/her data. The  and the service man can have access to every part of the system. All these accesses (except the “guest tour” access) require identification through ID and password.,,,,B,PENDING
+D1R-029,The online registration system is “self-service style” system that shall initially address the student registration needs.,,,,B,PENDING
+D1R-110,The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.,,,,B,PENDING
+D1R-076,The website shall achieve 99.5% up time.,,,,B,PENDING
+D1R-059,It must be able to change and update information on the server.,,,,B,PENDING
+D1R-091,The leads washing functionality will verify the users authentication and rights to make parameter updates.,,,,B,PENDING
+D1R-120,The system shall display and embed in each message a date/timestamp of when the message was sent.,,,,B,PENDING
+D1R-043,A customer can only stream a movie if they purchased it  and are within the 2 day viewing period.,,,,B,PENDING
+D1R-063,The system should maintain correct schedules of labs and the documentation of all the lab equipment.,,,,B,PENDING
+D1R-095,The product shall remove players who have been inactive for 24 hours from the list of players.,,,,B,PENDING
+D1R-019,The system should be able to manage all the information incoming from the database and the catalogue.,,,,B,PENDING
+D1R-081,The website should cater to all tribes in Nigeria.,,,,B,PENDING
+D1R-109,The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.,,,,B,PENDING
+D1R-112,The system interface will use CCR nomenclature. The system must use the same nomenclature used in the existing WCS system and reports,,,,B,PENDING
+D1R-051,When a shot is marked as a hit  the product shall simulate the sound of a shot hitting its target.,,,,B,PENDING
+D1R-103,The system shall be easy to use by callers and supervisors. Callers and supervisors must be able to accomplish any system task within 2 minutes.,,,,B,PENDING
+D1R-090,The leads washing functionality will have an interface in which lead data parameters can be maintained.,,,,B,PENDING
+D1R-021,The physician/pharmacist must have a valid user login to access the system.,,,,B,PENDING
+D1R-135,Full data backups must be created daily.,,,,B,PENDING
+D1R-030,When the offensive player takes a shot  the product shall simulate the sound of a ship at sea.,,,,B,PENDING
+D1R-136,The logo and the current basic design of registration system should be displayed. The system should be attractive according to the clients. The design and the color should make users feel comfortable when using the system instead of flashing useless colors on the screen. The design should also reflect the seriousness of the environment.,,,,B,PENDING
+D1R-064,Icons will clearly illustrate the feature it represents.,,,,B,PENDING
+D1R-108,The product shall be able to process all transactions.The product shall process minimum of 1 million transactions per year.,,,,B,PENDING
+D1R-017,The website will provide a help section with answers and solutions to common problems.,,,,B,PENDING
+D1R-098,The product shall prevent the player from overlapping ships on their grid.,,,,B,PENDING
+D1R-039,The system should have to keep the location where the doughnut will be send.,,,,B,PENDING
+D1R-056,All registered customer information shall be stored and maintained in the database  even after the customer cancels their account.,,,,B,PENDING
+D1R-053,The product shall display the grids within a circle as a view from a periscope.,,,,B,PENDING
+D1R-130,The system should take the customer name.,,,,B,PENDING
+D1R-092,The leads washing functionality shall receive a period list of available reps from the enterprise system.,,,,B,PENDING
+D1R-015,Backspace/reset capability is implemented for typing errors.,,,,B,PENDING
+D1R-143,The MTBF (if any) should not be less than 2 months.,,,,B,PENDING
+D1R-068,The System shall allow entering  storing and modifying product formulas.,,,,B,PENDING
+D1R-047,Only registered customers can purchase streaming movies.,,,,B,PENDING
+D1R-049,The font will be larger enough for easy reading.,,,,B,PENDING
+D1R-042,The system shall use a text-based interface to display a listing of available mail.,,,,B,PENDING
+D1R-077,The website shall continue to operate if the streaming server goes down.,,,,B,PENDING
+D1R-123,The system must be quickly accessible by both managers and chefs.,,,,B,PENDING
+D1R-041,The application must log the user out when it is exited.,,,,B,PENDING
+D1R-024,The system will use a single password per user to login to the E-Store System.,,,,B,PENDING
+D1R-071, Customer shall be able to check the status of their prepaid card  by entering in the PIN number  in under 5 seconds.,,,,B,PENDING
+D1R-094,The product shall provide players no access to information that might reveal the identity of another player,,,,B,PENDING

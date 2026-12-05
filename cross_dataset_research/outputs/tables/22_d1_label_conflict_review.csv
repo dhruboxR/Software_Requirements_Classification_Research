@@ -1,0 +1,2 @@
+candidate_id,closest_d2_id,sample_group,d1_proposed_label,d2_raw_class,d2_binary_label,agreement_status,frozen_text_splits,frozen_id_text_splits,d1_requirement,d2_requirement,semantic_assessment_source,independent_ground_truth_verified,annotation_correctness_established
+RQP0380791,RQP0495336,SUBTHRESHOLD_NEAR_075,NFR,FR,FR,BINARY_LABEL_CONFLICT,train,train,Customers must have a valid login id to enter into the site.,User must have a valid login ID to access the site.,SINGLE_AI,False,False

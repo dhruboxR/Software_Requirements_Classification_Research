@@ -1,0 +1,13 @@
+original_promise_code,original_category,proposed_binary_label,records
+F,Functional,FR,148
+SE,Security,NFR,45
+PE,Performance,NFR,37
+US,Usability,NFR,33
+LF,Look and Feel,NFR,30
+O,Operational,NFR,30
+MN,Maintainability,NFR,16
+A,Availability,NFR,12
+L,Legal,NFR,6
+SC,Scalability,NFR,6
+FT,Fault Tolerance,NFR,3
+PO,Portability,NFR,2

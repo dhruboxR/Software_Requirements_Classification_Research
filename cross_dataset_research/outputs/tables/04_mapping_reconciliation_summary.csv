@@ -1,0 +1,3 @@
+source,original_records,mapped_records,unaccounted_records,expected_mapped_records,historical_mapping_reproduced,unmatched_file_agrees,reconciliation_passed,remaining_issue,multiple_source_label_records,invalid_source_label_records
+D3,1292,1267,25,1267,True,True,True,Original source labels unavailable for unmatched records,,
+D4,1520,1518,2,1518,True,,True,Multiple source labels require an explicit annotation policy,2.0,0.0

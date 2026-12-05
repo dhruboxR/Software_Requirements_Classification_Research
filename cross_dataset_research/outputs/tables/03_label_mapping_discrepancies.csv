@@ -1,0 +1,14 @@
+source,combined_label,original_inventory_count,mapping_evidence_count,difference,reconciled
+D3,AUD,38,38,0,True
+D3,AVA,39,38,1,False
+D3,CON,67,67,0,True
+D3,IMM,47,46,1,False
+D3,IND,45,42,3,False
+D3,INT,32,29,3,False
+D3,MAI,57,56,1,False
+D3,NSR,781,770,11,False
+D3,SUR,33,33,0,True
+D3,THE,93,89,4,False
+D3,THO,60,59,1,False
+D4,FR,1368,1366,2,False
+D4,NFR,152,152,0,True

@@ -1,0 +1,65 @@
+review_item_id,requirement_text,human_label,human_rationale,human_confidence,reviewer_id,review_status
+D1R-001,Users shall be able to view at least 25 NFL player statistics and points on each page.,,,,A,PENDING
+D1R-002,The IP addresses where the transaction was made from will be logged.,,,,A,PENDING
+D1R-003,Most of the system functions will be controlled using the administrative interface.,,,,A,PENDING
+D1R-004,Users shall be able to reach the \91add\92  \91drop\92  and \91trade player\92 pages with one click from the team owner\92s page.,,,,A,PENDING
+D1R-005,Website must interface with the CyberSource API to process credit card transactions.,,,,A,PENDING
+D1R-006,The campus map shall provide visual clues regarding what areas have prepared audio and therefore may be selected.,,,,A,PENDING
+D1R-007,The application shall ask the user to confirm dropping a player or trading a player before performing the action.,,,,A,PENDING
+D1R-008,A secondary database will be used to store historical statistics and data.,,,,A,PENDING
+D1R-009,The system shall be evoked by typing “pine” into a command or shell prompt.,,,,A,PENDING
+D1R-010,The owner shall have free access to all of the streaming movies.,,,,A,PENDING
+D1R-011,When a shot is marked as a miss  the product shall simulate the sound of a shot missing its target.,,,,A,PENDING
+D1R-012,Responsible for properly allocating the selected product according to the customer’s choice and delivering product to the customer.,,,,A,PENDING
+D1R-013,The meeting scheduler shall be accessed from the Web.,,,,A,PENDING
+D1R-014,The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats).  Brio will provide buttons in the user interface that produce/export reports in .xls or .123 file formats.,,,,A,PENDING
+D1R-015,Backspace/reset capability is implemented for typing errors.,,,,A,PENDING
+D1R-016,The system shall provide a way to return to the startup screen.,,,,A,PENDING
+D1R-017,The website will provide a help section with answers and solutions to common problems.,,,,A,PENDING
+D1R-018,The system shall notify customers of changes to its information policy.,,,,A,PENDING
+D1R-019,The system should be able to manage all the information incoming from the database and the catalogue.,,,,A,PENDING
+D1R-020,The system shall allow the user to scroll the campus map from the campus map tab.,,,,A,PENDING
+D1R-021,The physician/pharmacist must have a valid user login to access the system.,,,,A,PENDING
+D1R-022,The product shall provide Portals.The product shall help System Administrators to analyze the transactions with ad-hoc reporting and KPIs (Key Performance Indicators),,,,A,PENDING
+D1R-023,The website should use Flash to provide animation on the home page.,,,,A,PENDING
+D1R-024,The system will use a single password per user to login to the E-Store System.,,,,A,PENDING
+D1R-025,PME Subsystem shall allow for a product to exist in more than one submenu,,,,A,PENDING
+D1R-026,The Commissioner will be the only authorized user per league to adjust league settings.,,,,A,PENDING
+D1R-027,The campus map shall have a pause/resume button. The pause and resume button will allow the user to scroll and select other buildings without being interrupted by the automatic search and announce feature.,,,,A,PENDING
+D1R-028,All transactions at the Flea Market require a valid user ID and password.,,,,A,PENDING
+D1R-029,The online registration system is “self-service style” system that shall initially address the student registration needs.,,,,A,PENDING
+D1R-030,When the offensive player takes a shot  the product shall simulate the sound of a ship at sea.,,,,A,PENDING
+D1R-031,Data integrity scripts will be run on a weekly basis to verify the integrity of the database.,,,,A,PENDING
+D1R-032,Each team owner will need to use a username and password in order to be authenticated to reach the team owner\92s page,,,,A,PENDING
+D1R-033,The product shall maintain the status of each player for a turn  either offensive or defensive.,,,,A,PENDING
+D1R-034,The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.,,,,A,PENDING
+D1R-035,Velkat staff will be available for phone support between 7am-7pm  M-F to provide technical support to the Izogn administrators.,,,,A,PENDING
+D1R-036,Only administrators can activate a pre-paid card.,,,,A,PENDING
+D1R-037,Each page shall contain a similar format with action items in one location and navigation buttons in a different location.,,,,A,PENDING
+D1R-038,The product shall display each type of ship in a grid using an image of the specific type of ship.,,,,A,PENDING
+D1R-039,The system should have to keep the location where the doughnut will be send.,,,,A,PENDING
+D1R-040,All information must be viewable on the website.,,,,A,PENDING
+D1R-041,The application must log the user out when it is exited.,,,,A,PENDING
+D1R-042,The system shall use a text-based interface to display a listing of available mail.,,,,A,PENDING
+D1R-043,A customer can only stream a movie if they purchased it  and are within the 2 day viewing period.,,,,A,PENDING
+D1R-044,Each page shall contain a navigation menu which shows the index into which the current page is contained.,,,,A,PENDING
+D1R-045,The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.,,,,A,PENDING
+D1R-046,A user must be logged on to be able to view or edit any medical information.,,,,A,PENDING
+D1R-047,Only registered customers can purchase streaming movies.,,,,A,PENDING
+D1R-048,Only authorized personnel can access sales information.,,,,A,PENDING
+D1R-049,The font will be larger enough for easy reading.,,,,A,PENDING
+D1R-050,The system shall show a tabbed display (or equivalent functionality) with the campus map on one tab and info on the most recently announced building on the other.,,,,A,PENDING
+D1R-051,When a shot is marked as a hit  the product shall simulate the sound of a shot hitting its target.,,,,A,PENDING
+D1R-052,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,,,,A,PENDING
+D1R-053,The product shall display the grids within a circle as a view from a periscope.,,,,A,PENDING
+D1R-054,Patrons shall log in according to the restricted computer system access policy.,,,,A,PENDING
+D1R-055,The System shall be able to automatically backup business data and restore them on demand.,,,,A,PENDING
+D1R-056,All registered customer information shall be stored and maintained in the database  even after the customer cancels their account.,,,,A,PENDING
+D1R-057,Movies shall be encoded and streamed via Windows Media Player 9.0.,,,,A,PENDING
+D1R-058,Information recorded must include an optional field for context.,,,,A,PENDING
+D1R-059,It must be able to change and update information on the server.,,,,A,PENDING
+D1R-060,The system search feature should support the use of regular expressions in search.,,,,A,PENDING
+D1R-061,All information must be updatable on the website.,,,,A,PENDING
+D1R-062,The product shall retain the customer\92s buying preferences and information.,,,,A,PENDING
+D1R-063,The system should maintain correct schedules of labs and the documentation of all the lab equipment.,,,,A,PENDING
+D1R-064,Icons will clearly illustrate the feature it represents.,,,,A,PENDING

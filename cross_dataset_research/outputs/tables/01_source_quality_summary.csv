@@ -1,0 +1,6 @@
+source,records,unique_original_labels,unique_projects,missing_labels,missing_texts,missing_project_ids,missing_requirement_ids,unique_normalized_texts,extra_normalized_text_occurrences
+D1,979,12,46,14,0,0,0,966,13
+D2,4993,10,7,5,0,1,0,4961,32
+D3,1292,11,104,0,0,0,0,1282,10
+D4,1520,2,5,0,0,0,0,1102,418
+D5,70,6,1,0,0,0,0,70,0

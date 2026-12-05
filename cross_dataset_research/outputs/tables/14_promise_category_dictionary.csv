@@ -1,0 +1,13 @@
+original_code,category_name,published_taxonomy_group,proposed_binary_label,individual_requirements_verified,approval_status
+F,Functional,Functional,FR,False,REQUIRES_FINAL_PROTOCOL
+A,Availability,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+FT,Fault tolerance,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+L,Legal,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+LF,Look and feel,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+MN,Maintainability,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+O,Operational,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+PE,Performance,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+PO,Portability,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+SC,Scalability,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+SE,Security,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL
+US,Usability,Non-functional,NFR,False,REQUIRES_FINAL_PROTOCOL

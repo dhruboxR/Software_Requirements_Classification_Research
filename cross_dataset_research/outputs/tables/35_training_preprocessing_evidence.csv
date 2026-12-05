@@ -1,0 +1,1647 @@
+file,line,categories,evidence
+README.md,123,checkpoint,│   ├── checkpoints/           # Local model weights; ignored by Git
+README.md,135,checkpoint,│   ├── model/                 # Frozen DistilBERT checkpoint; ignored by Git
+README.md,151,evaluation|checkpoint,- **Model files:** Trained checkpoints in `deep_learning_research/checkpoints/` and `final_model/model/` are excluded from Git. Final inference requires the frozen model weights obtained separately; they are **not reconstructible from the README alone**.
+README.md,17,checkpoint,"| Selected final model | **DistilBERT**, original **seed 42** checkpoint, threshold **0.50** |"
+README.md,29,checkpoint,"| Validation | 489 | 239 | 728 | Compare architectures, assess stability, and choose the final checkpoint |"
+README.md,33,checkpoint,"The split separates recorded **similarity groups** to reduce related-text leakage between partitions. **Independence at the original-project level has not been fully established.** The held-out test set was not used for model selection, checkpoint choice, or post-test threshold tuning."
+README.md,58,evaluation|checkpoint,"| 4. Final evaluation and archive | [`final_model/`](final_model/README.md) | Checkpoint integrity verification, one-time frozen test inference, figures, consolidated evaluation report, SHA-256 archive verification |"
+README.md,68,checkpoint,"These are **validation** summaries, not test-set comparisons. DistilBERT led by mean NFR F1 in these runs; the small differences do not establish statistically significant superiority. The final checkpoint is the original DistilBERT **seed 42** run, frozen before test evaluation, rather than the best-performing seed selected after comparing runs."
+cross_dataset_research/codeOut_cross_dataset_research.txt,1017,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1062,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1100,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1131,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1169,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1228,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,128,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1281,evaluation,Classification inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1358,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1397,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1437,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,15,text_column,05. Requirement Text (Original Requirement)
+cross_dataset_research/codeOut_cross_dataset_research.txt,1500,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1533,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1577,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1635,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1663,evaluation,External evaluation protocol               NOT_APPROVED                                          No external classifier inference
+cross_dataset_research/codeOut_cross_dataset_research.txt,1675,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1731,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1762,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1787,model|checkpoint,Checkpoint: /home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42
+cross_dataset_research/codeOut_cross_dataset_research.txt,1790,label_mapping,"Model label2id: {'FR': 0, 'NFR': 1}"
+cross_dataset_research/codeOut_cross_dataset_research.txt,1791,label_mapping,"Model id2label: {'0': 'FR', '1': 'NFR'}"
+cross_dataset_research/codeOut_cross_dataset_research.txt,1799,checkpoint,Checkpoint identity: NOT VERIFIED
+cross_dataset_research/codeOut_cross_dataset_research.txt,1802,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,1811,checkpoint,FROZEN CHECKPOINT IDENTITY AUDIT
+cross_dataset_research/codeOut_cross_dataset_research.txt,1814,checkpoint,CHECKPOINT VERIFICATION
+cross_dataset_research/codeOut_cross_dataset_research.txt,1815,model,Model path: /home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42
+cross_dataset_research/codeOut_cross_dataset_research.txt,1817,model,Architecture: ['DistilBertForSequenceClassification']
+cross_dataset_research/codeOut_cross_dataset_research.txt,1820,label_mapping,"Label2id: {'FR': 0, 'NFR': 1}"
+cross_dataset_research/codeOut_cross_dataset_research.txt,1821,label_mapping,"Id2label: {'0': 'FR', '1': 'NFR'}"
+cross_dataset_research/codeOut_cross_dataset_research.txt,1825,max_length,Tokenizer model_max_length: 512
+cross_dataset_research/codeOut_cross_dataset_research.txt,1834,checkpoint,- Historical checkpoint identity not independently verified.
+cross_dataset_research/codeOut_cross_dataset_research.txt,1835,truncation,- Training sequence truncation length not recovered from inspected records.
+cross_dataset_research/codeOut_cross_dataset_research.txt,1842,checkpoint,/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/34_checkpoint_artifact_inventory.csv
+cross_dataset_research/codeOut_cross_dataset_research.txt,1843,checkpoint,/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/34_frozen_checkpoint_identity.json
+cross_dataset_research/codeOut_cross_dataset_research.txt,1844,checkpoint,/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/34_frozen_checkpoint_identity.txt
+cross_dataset_research/codeOut_cross_dataset_research.txt,1848,checkpoint,Historical checkpoint identity: NOT VERIFIED
+cross_dataset_research/codeOut_cross_dataset_research.txt,1851,evaluation,Classifier inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,21,text_column,text      : Requirement Text (Original Requirement)
+cross_dataset_research/codeOut_cross_dataset_research.txt,222,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,301,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,355,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,395,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,448,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,566,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,617,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,707,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,769,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,815,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,861,evaluation,Inference: NO
+cross_dataset_research/codeOut_cross_dataset_research.txt,983,evaluation,Inference: NO
+cross_dataset_research/configs/32_d1_external_protocol_v1.json,29,model|checkpoint,"""checkpoint_relative_path"": ""final_model/model/distilbert_seed42"","
+cross_dataset_research/configs/32_d1_external_protocol_v1.json,33,checkpoint,"""checkpoint_mutation"": false,"
+cross_dataset_research/configs/32_d1_external_protocol_v1.json,34,checkpoint,"""checkpoint_hash_pending"": true"
+cross_dataset_research/configs/32_d1_external_protocol_v1.json,38,evaluation,"""macro_f1"","
+cross_dataset_research/configs/32_d1_external_protocol_v1.json,47,checkpoint,"""single_frozen_checkpoint"": true,"
+cross_dataset_research/configs/32_d1_external_protocol_v1.json,63,evaluation|checkpoint,"""Model checkpoint identity must be verified before eventual inference"""
+cross_dataset_research/scripts/00_source_inventory.py,10,evaluation,"No dataset filtering, relabeling, model training, or inference."
+cross_dataset_research/scripts/00_source_inventory.py,141,text_column,"""Requirement Text (Original Requirement)"","
+cross_dataset_research/scripts/01_source_label_audit.py,14,evaluation,"No relabeling, training, inference, or dataset modification."
+cross_dataset_research/scripts/01_source_label_audit.py,369,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/01_source_label_audit.py,41,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/01_source_label_audit.py,75,preprocessing,Diagnostic-only normalization.
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,115,preprocessing,"raw[""_normalized""] = raw[TEXT_COL].map(normalize)"
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,118,preprocessing,"frozen[""_normalized""] = frozen[TEXT_COL].map(normalize)"
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,12,evaluation,Read-only audit. No model inference or data modification.
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,399,evaluation,"""- No model inference or training was performed."","
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,431,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,47,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,65,preprocessing,def normalize(value):
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,67,preprocessing,Conservative diagnostic normalization.
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,75,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+cross_dataset_research/scripts/02_cross_source_overlap_audit.py,76,preprocessing,text = text.casefold()
+cross_dataset_research/scripts/03_label_transformation_audit.py,16,evaluation,- Does not perform model training or inference.
+cross_dataset_research/scripts/03_label_transformation_audit.py,706,evaluation,"""- No model training or inference was performed."","
+cross_dataset_research/scripts/03_label_transformation_audit.py,768,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/03_label_transformation_audit.py,84,preprocessing,return str(value).strip().casefold()
+cross_dataset_research/scripts/04_mapping_provenance_reconciliation.py,11,evaluation,"No automatic relabeling, model training, or inference."
+cross_dataset_research/scripts/04_mapping_provenance_reconciliation.py,518,evaluation,"""- No model training or inference occurred."","
+cross_dataset_research/scripts/04_mapping_provenance_reconciliation.py,549,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/05_d3_taxonomy_consistency.py,111,preprocessing,original = categories[0].casefold()
+cross_dataset_research/scripts/05_d3_taxonomy_consistency.py,19,evaluation,No model training or inference is performed.
+cross_dataset_research/scripts/05_d3_taxonomy_consistency.py,433,evaluation,"""- No training or inference was performed."","
+cross_dataset_research/scripts/05_d3_taxonomy_consistency.py,462,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/05_d3_taxonomy_consistency.py,81,preprocessing,token = str(label).strip().casefold()
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,107,preprocessing,item.strip().casefold()
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,17,evaluation,"No training, inference or existing data modification."
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,176,preprocessing,"d3[""normalized_text""] = d3[TEXT].map(normalize)"
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,186,preprocessing,"raw.loc[raw_source.eq(""D2""), TEXT].map(normalize)"
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,198,preprocessing,].map(normalize)
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,391,evaluation,"""- No training or inference was performed."","
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,422,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,51,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,79,preprocessing,def normalize(value):
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,83,preprocessing,"value = unicodedata.normalize(""NFKC"", str(value))"
+cross_dataset_research/scripts/06_d3_binary_feasibility.py,84,preprocessing,value = value.casefold()
+cross_dataset_research/scripts/07_d3_complete_taxonomy_review.py,17,evaluation,No model training or inference.
+cross_dataset_research/scripts/07_d3_complete_taxonomy_review.py,175,preprocessing,"""normalized_category"": category.casefold(),"
+cross_dataset_research/scripts/07_d3_complete_taxonomy_review.py,375,evaluation,"""Model inference: NO"","
+cross_dataset_research/scripts/07_d3_complete_taxonomy_review.py,98,preprocessing,"value.strip().casefold(),"
+cross_dataset_research/scripts/08_d3_original_source_verification.py,101,preprocessing,1. Unicode NFKC normalization.
+cross_dataset_research/scripts/08_d3_original_source_verification.py,111,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/08_d3_original_source_verification.py,127,preprocessing,return text.casefold()
+cross_dataset_research/scripts/08_d3_original_source_verification.py,15,evaluation,"No binary relabeling, training, inference, or modification"
+cross_dataset_research/scripts/08_d3_original_source_verification.py,245,preprocessing,# Original source normalization
+cross_dataset_research/scripts/08_d3_original_source_verification.py,249,preprocessing,"original[""Requirement""].map(normalize)"
+cross_dataset_research/scripts/08_d3_original_source_verification.py,252,preprocessing,"d3[""_normalized""] = d3[TEXT_COL].map(normalize)"
+cross_dataset_research/scripts/08_d3_original_source_verification.py,526,preprocessing,"""normalization"": ("
+cross_dataset_research/scripts/08_d3_original_source_verification.py,528,preprocessing,"""whitespace collapse, casefold"""
+cross_dataset_research/scripts/08_d3_original_source_verification.py,551,preprocessing,"""- Normalization may not recover all edited texts."","
+cross_dataset_research/scripts/08_d3_original_source_verification.py,554,evaluation,"""- No model training or inference was performed."","
+cross_dataset_research/scripts/08_d3_original_source_verification.py,590,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/08_d3_original_source_verification.py,65,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/08_d3_original_source_verification.py,97,preprocessing,def normalize(value):
+cross_dataset_research/scripts/08_d3_original_source_verification.py,99,preprocessing,Conservative text normalization.
+cross_dataset_research/scripts/09_d3_publisher_taxonomy_alignment.py,221,preprocessing,"""- Spelling normalization is diagnostic only."","
+cross_dataset_research/scripts/09_d3_publisher_taxonomy_alignment.py,250,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/09_d3_publisher_taxonomy_alignment.py,47,preprocessing,# Diagnostic normalization of obvious spelling variants.
+cross_dataset_research/scripts/09_d3_publisher_taxonomy_alignment.py,64,preprocessing,key = str(value).strip().casefold()
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,103,preprocessing,Conservative normalization used for overlap screening.
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,106,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,108,preprocessing,).casefold()
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,115,preprocessing,Reproduce the normalization documented in the
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,120,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,135,preprocessing,"return re.sub(r""\s+"", "" "", text).casefold()"
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,18,evaluation,or model inference.
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,60,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,609,evaluation,"""- No model training or inference was performed."","
+cross_dataset_research/scripts/10_d1_promise_taxonomy_verification.py,641,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/11_d1_candidate_screening.py,159,preprocessing,"d1[""_norm""] = d1[TEXT].map(normalize)"
+cross_dataset_research/scripts/11_d1_candidate_screening.py,16,evaluation,"No label mapping, training, inference, or modifications"
+cross_dataset_research/scripts/11_d1_candidate_screening.py,161,preprocessing,d2_norms = set(d2[TEXT].map(normalize))
+cross_dataset_research/scripts/11_d1_candidate_screening.py,449,evaluation,"""- No model inference or training was performed."","
+cross_dataset_research/scripts/11_d1_candidate_screening.py,47,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/11_d1_candidate_screening.py,479,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/11_d1_candidate_screening.py,63,preprocessing,def normalize(value):
+cross_dataset_research/scripts/11_d1_candidate_screening.py,64,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/11_d1_candidate_screening.py,66,preprocessing,).casefold()
+cross_dataset_research/scripts/12_d1_project_independence.py,115,preprocessing,v = str(value).strip().casefold()
+cross_dataset_research/scripts/12_d1_project_independence.py,205,preprocessing,"original[""normalized_text""].map(normalize)"
+cross_dataset_research/scripts/12_d1_project_independence.py,223,preprocessing,"d2[""_norm""] = d2[TEXT].map(normalize)"
+cross_dataset_research/scripts/12_d1_project_independence.py,277,preprocessing,"d1[""_norm""] = d1[TEXT].map(normalize)"
+cross_dataset_research/scripts/12_d1_project_independence.py,509,evaluation,"""No training or inference performed."","
+cross_dataset_research/scripts/12_d1_project_independence.py,534,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/12_d1_project_independence.py,54,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/12_d1_project_independence.py,83,preprocessing,def normalize(text):
+cross_dataset_research/scripts/12_d1_project_independence.py,84,preprocessing,value = unicodedata.normalize(
+cross_dataset_research/scripts/12_d1_project_independence.py,99,preprocessing,"return re.sub(r""\s+"", "" "", value).casefold()"
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,110,preprocessing,"return re.sub(r""\s+"", "" "", text).casefold()"
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,14,evaluation,"No data selection, relabeling, training or inference."
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,229,preprocessing,"key = normalize(row[""normalized_text""])"
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,236,preprocessing,"return ref_index.get(normalize(text), set())"
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,279,preprocessing,normalize(value) for value in frozen[TEXT]
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,289,preprocessing,if normalize(value) in frozen_texts:
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,556,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,63,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,94,preprocessing,def normalize(value):
+cross_dataset_research/scripts/13_d1_split_aware_project_audit.py,95,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/14_d1_binary_taxonomy_audit.py,15,evaluation,"No evaluation manifest, training, or inference."
+cross_dataset_research/scripts/14_d1_binary_taxonomy_audit.py,86,preprocessing,value = str(value).strip().casefold()
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,103,preprocessing,def normalize(text):
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,104,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,108,preprocessing,text = text.casefold()
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,115,preprocessing,value = str(value).strip().casefold()
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,25,evaluation,No model inference or training.
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,282,preprocessing,candidates[TEXT].map(normalize)
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,307,preprocessing,frame[TEXT].map(normalize)
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,354,preprocessing,"lowercase=False,"
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,64,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,642,evaluation,"""- No model training or inference was performed."","
+cross_dataset_research/scripts/15_d1_near_duplicate_audit.py,667,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/16_d1_similarity_pair_review.py,17,evaluation,"No automatic exclusions, training, or inference."
+cross_dataset_research/scripts/16_d1_similarity_pair_review.py,439,evaluation,"""No automatic exclusions or model inference."","
+cross_dataset_research/scripts/16_d1_similarity_pair_review.py,466,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/16_d1_similarity_pair_review.py,48,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,159,preprocessing,"frozen[""_norm""] = frozen[TEXT].map(normalize)"
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,232,preprocessing,key = normalize(expected_text)
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,360,evaluation,"""No model inference or external test approval."","
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,406,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,51,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,82,preprocessing,def normalize(value):
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,83,preprocessing,value = unicodedata.normalize(
+cross_dataset_research/scripts/17_d1_flagged_pair_split_trace.py,85,preprocessing,).casefold()
+cross_dataset_research/scripts/18_d1_semantic_review_protocol.py,18,evaluation,"No model training, inference, or external-test approval."
+cross_dataset_research/scripts/18_d1_semantic_review_protocol.py,47,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/18_d1_semantic_review_protocol.py,532,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/19_d1_blinded_review.py,21,evaluation,"No model inference, exclusions, or annotations are made."
+cross_dataset_research/scripts/19_d1_blinded_review.py,299,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/20_d1_ai_semantic_assessment.py,17,evaluation,"model training, or model inference."
+cross_dataset_research/scripts/20_d1_ai_semantic_assessment.py,329,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/21_d1_contamination_policy_audit.py,100,preprocessing,token = str(value).strip().casefold()
+cross_dataset_research/scripts/21_d1_contamination_policy_audit.py,25,evaluation,"No training, inference, relabeling or model evaluation."
+cross_dataset_research/scripts/21_d1_contamination_policy_audit.py,600,evaluation,"print(""Inference: NO"")"
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,191,preprocessing,"frozen[""_norm""] = frozen[TEXT].map(normalize)"
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,21,evaluation,"No relabeling, training or classification inference."
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,266,preprocessing,key = normalize(reference[TEXT])
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,460,evaluation,"print(""Classification inference: NO"")"
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,54,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,89,preprocessing,def normalize(text):
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,90,preprocessing,value = unicodedata.normalize(
+cross_dataset_research/scripts/22_d1_semantic_label_consistency.py,92,preprocessing,).casefold()
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,229,preprocessing,"frozen[""_norm""] = frozen[TEXT].map(normalize)"
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,230,preprocessing,"d2[""_norm""] = d2[TEXT].map(normalize)"
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,546,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,64,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,93,preprocessing,def normalize(value):
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,94,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/23_d1_embedding_overlap_audit.py,96,preprocessing,).casefold()
+cross_dataset_research/scripts/24_d1_embedding_review_packet.py,16,evaluation,"FR/NFR model inference, or test-set approval."
+cross_dataset_research/scripts/24_d1_embedding_review_packet.py,468,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/24_d1_embedding_review_packet.py,81,preprocessing,token = str(value).strip().casefold()
+cross_dataset_research/scripts/25_d1_embedding_semantic_assessment.py,14,evaluation,"No automatic exclusions, relabeling, training, inference,"
+cross_dataset_research/scripts/25_d1_embedding_semantic_assessment.py,336,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,101,preprocessing,def normalize(value):
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,102,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,104,preprocessing,).casefold()
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,119,preprocessing,token = str(value).strip().casefold()
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,19,evaluation,"- No training, classifier inference or evaluation."
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,325,preprocessing,"normalize(row[TEXT]),"
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,360,preprocessing,"(d2_id, normalize(actual_d2)),"
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,56,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/26_d1_combined_semantic_contamination.py,696,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/27_d1_alternative_neighbor_audit.py,397,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/27_d1_alternative_neighbor_audit.py,48,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,14,evaluation,"inference, training, or external-test approval."
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,146,preprocessing,def normalize(value):
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,147,preprocessing,text = unicodedata.normalize(
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,149,preprocessing,).casefold()
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,332,preprocessing,"frozen[TEXT].map(normalize),"
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,346,preprocessing,"normalize(row[""d2_requirement""]),"
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,47,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/28_d1_alternative_neighbor_assessment.py,533,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/29_d1_candidate_semantic_risk.py,18,evaluation,"No classifier inference, training, or evaluation."
+cross_dataset_research/scripts/29_d1_candidate_semantic_risk.py,652,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/30_d1_evaluation_readiness.py,13,evaluation,"No model training, inference, or test-set modification."
+cross_dataset_research/scripts/30_d1_evaluation_readiness.py,229,evaluation,"""detail"": ""No external classifier inference"","
+cross_dataset_research/scripts/30_d1_evaluation_readiness.py,355,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/31_d1_final_provenance_label_audit.py,119,preprocessing,token = str(value).strip().casefold()
+cross_dataset_research/scripts/31_d1_final_provenance_label_audit.py,20,evaluation,"No model training, inference, relabeling or evaluation."
+cross_dataset_research/scripts/31_d1_final_provenance_label_audit.py,860,evaluation,"""Classifier inference: NO"","
+cross_dataset_research/scripts/31_d1_final_provenance_label_audit.py,902,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,354,evaluation,# No requirement is approved for model inference.
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,412,checkpoint,"""checkpoint_relative_path"": ("
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,413,model,"""final_model/model/distilbert_seed42"""
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,418,checkpoint,"""checkpoint_mutation"": False,"
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,419,checkpoint,"""checkpoint_hash_pending"": True,"
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,423,evaluation,"""macro_f1"","
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,432,checkpoint,"""single_frozen_checkpoint"": True,"
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,449,checkpoint,"""Model checkpoint identity must be verified """
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,450,evaluation,"""before eventual inference"","
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,518,evaluation,"""Classifier inference: NOT ALLOWED"","
+cross_dataset_research/scripts/32_d1_external_protocol_freeze.py,548,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,10,checkpoint,- Intended DistilBERT checkpoint artifacts
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,143,evaluation,"raise ValueError(""Protocol inference state changed"")"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,296,text_column,requirement_text = str(source[TEXT]).strip()
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,299,text_column,if not requirement_text:
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,353,checkpoint,").get(""checkpoint_relative_path"")"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,357,checkpoint,"raise ValueError(""Missing checkpoint path in protocol"")"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,362,checkpoint,"model_status = ""CHECKPOINT_PATH_NOT_FOUND"""
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,383,checkpoint,"""model.safetensors"","
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,406,checkpoint,checkpoint_files = [
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,415,checkpoint,# Inspection does not prove that the checkpoint
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,417,checkpoint,checkpoint_identity_verified = False
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,440,label_mapping,"""label2id"", {}"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,443,label_mapping,"""id2label"", {}"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,445,checkpoint,"""checkpoint_artifacts"": checkpoint_files,"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,446,checkpoint,"""checkpoint_identity_verified"":"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,447,checkpoint,"checkpoint_identity_verified,"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,482,checkpoint,"f""Checkpoint files: {len(checkpoint_files)}"","
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,484,checkpoint,"""Checkpoint identity: NOT VERIFIED"","
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,487,evaluation,"""Classifier inference: NO"","
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,507,checkpoint,"print(""Checkpoint:"", model_path)"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,509,checkpoint,"print(""Files inspected:"", len(checkpoint_files))"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,510,label_mapping,"print(""Model label2id:"", model_metadata.get(""label2id"", {}))"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,511,label_mapping,"print(""Model id2label:"", model_metadata.get(""id2label"", {}))"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,519,checkpoint,"print(""Checkpoint identity: NOT VERIFIED"")"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,522,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/33_d1_model_input_preflight.py,75,text_column,"TEXT = ""Requirement Text (Original Requirement)"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,199,training,"""data_seed"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,200,max_length,"""max_length"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,201,max_length,"""max_seq_length"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,202,max_length,"""model_max_length"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,203,padding,"""padding"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,204,truncation,"""truncation"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,205,training,"""learning_rate"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,208,training,"""num_train_epochs"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,213,label_mapping,"""label2id"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,214,label_mapping,"""id2label"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,307,checkpoint,"print(""FROZEN CHECKPOINT IDENTITY AUDIT"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,323,evaluation,"raise ValueError(""Inference approval state changed"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,338,checkpoint,").get(""checkpoint_relative_path"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,342,checkpoint,"raise ValueError(""Missing checkpoint path"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,350,checkpoint,# 1. Inventory all files in the selected checkpoint
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,359,checkpoint,"raise ValueError(""Checkpoint directory empty"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,378,checkpoint,"""checkpoint_artifacts"", []"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,38,checkpoint,"OUT_JSON = REPORTS / ""34_frozen_checkpoint_identity.json"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,387,checkpoint,checkpoint_unchanged_since_preflight = (
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,39,checkpoint,"OUT_TXT = REPORTS / ""34_frozen_checkpoint_identity.txt"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,391,checkpoint,if not checkpoint_unchanged_since_preflight:
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,393,checkpoint,"""Checkpoint files differ from Script 33"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,40,checkpoint,"OUT_CSV = TABLES / ""34_checkpoint_artifact_inventory.csv"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,411,label_mapping,"label2id = config.get(""label2id"", {})"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,412,label_mapping,id2label = {
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,415,label_mapping,"""id2label"", {}"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,419,label_mapping,if label2id != EXPECTED_LABEL2ID:
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,421,label_mapping,"f""Unexpected label2id: {label2id}"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,424,label_mapping,if id2label != EXPECTED_ID2LABEL:
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,426,label_mapping,"f""Unexpected id2label: {id2label}"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,5,checkpoint,SCRIPT 34: FROZEN CHECKPOINT IDENTITY AUDIT
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,561,checkpoint,historical_checkpoint_identity_verified = False
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,574,max_length,max_length = tokenizer_json.get(
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,575,max_length,"""model_max_length"""
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,578,max_length,# Tokenizer model_max_length may be a very large
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,579,truncation,"# placeholder, not the training truncation length."
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,581,max_length,"isinstance(max_length, int)"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,582,max_length,and 0 < max_length <= 100000
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,595,max_length,"""max_length"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,596,max_length,"""max_seq_length"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,611,checkpoint,if not historical_checkpoint_identity_verified:
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,613,checkpoint,"""Historical checkpoint identity not """
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,619,truncation,"""Training sequence truncation length """
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,651,checkpoint,"""script"": ""34_frozen_checkpoint_identity_audit"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,659,checkpoint,"""checkpoint_artifacts"": inventory,"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,660,checkpoint,"""checkpoint_unchanged_since_script33"": True,"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,664,label_mapping,"""label2id"": label2id,"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,665,label_mapping,"""id2label"": id2label,"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,667,max_length,"""tokenizer_model_max_length"": max_length,"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,67,checkpoint,"""checkpoint_manifest.json"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,678,checkpoint,"""historical_checkpoint_identity_verified"":"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,679,checkpoint,"historical_checkpoint_identity_verified,"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,68,checkpoint,"""checkpoint_hashes.json"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,706,checkpoint,"""SCRIPT 34: FROZEN CHECKPOINT IDENTITY AUDIT"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,709,checkpoint,"""CHECKPOINT"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,715,label_mapping,"f""Label mapping: {label2id}"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,722,max_length,"f""Model max length: {max_length}"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,728,checkpoint,"""Historical checkpoint identity: NOT VERIFIED"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,734,evaluation,"""Classifier inference: NO"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,743,checkpoint,"print(""\nCHECKPOINT VERIFICATION"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,749,label_mapping,"print(""Label2id:"", label2id)"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,750,label_mapping,"print(""Id2label:"", id2label)"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,754,max_length,"print(""Tokenizer model_max_length:"", max_length)"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,76,checkpoint,"""checkpoint_sha256"","
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,778,checkpoint,"print(""Historical checkpoint identity: NOT VERIFIED"")"
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py,781,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,100,label_mapping,"""label_mapping"": ("
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,101,label_mapping,"r""\b(?:label2id|id2label|label_mapping"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,102,label_mapping,"r""|label_map|class_to_id)\b"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,105,model,"r""DistilBertForSequenceClassification"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,106,model,"r""|AutoModelForSequenceClassification"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,107,model,"r""|distilbert_seed42|distilbert-base"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,110,training,"r""\b(?:TrainingArguments|Trainer|train_test_split"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,111,training,"r""|num_train_epochs|learning_rate|data_seed)\b"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,114,evaluation,"r""\b(?:predict|inference|eval_dataset"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,115,evaluation,"r""|classification_report|macro_f1)\b"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,117,checkpoint,"""checkpoint"": ("
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,118,checkpoint,"r""save_pretrained|from_pretrained"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,119,checkpoint,"r""|checkpoint|model\.safetensors"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,12,checkpoint,- Saved checkpoint paths
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,13,evaluation,- Evaluation/inference configuration
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,148,preprocessing,part.casefold() for part in parts
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,16,evaluation,"No model loading, inference, training, or evaluation."
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,270,checkpoint,"""checkpoint_unchanged_since_script33"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,273,checkpoint,"""Script 34 did not verify checkpoint integrity"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,36,checkpoint,"REPORTS / ""34_frozen_checkpoint_identity.json"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,374,max_length,"""max_length"", regex=False"
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,396,checkpoint,"""checkpoint_training_identity_verified"": False,"
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,465,evaluation,"""Classifier inference: NO"","
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,500,evaluation,"print(""Classifier inference: NO"")"
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,82,max_length,"""max_length"": ("
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,83,max_length,"r""\b(?:max_length|max_seq_length|"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,84,max_length,"r""model_max_length|max_token_length)\b"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,87,tokenizer,"r""\b(?:AutoTokenizer|DistilBertTokenizer"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,90,truncation,"""truncation"": r""\btruncation\b"","
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,91,padding,"""padding"": r""\bpadding\b"","
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,92,text_column,"""text_column"": ("
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,94,text_column,"r""|text_column|text_field|requirement_text"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,97,preprocessing,"r""\b(?:normalize|normalization|clean_text"""
+cross_dataset_research/scripts/35_recover_training_preprocessing.py,98,preprocessing,"r""|preprocess|casefold|lowercase)\b"""
+dataset_exploration/Docs/COMPLETE_EXPLORATION_RECORD.txt,115,preprocessing,"Normalization used for text keys during major audits: Unicode NFKC normalization, whitespace collapsing, leading/trailing whitespace removal, and casefolding. These procedures detect normalized exact text matches; they do not equate all semantic paraphrases."
+dataset_exploration/Docs/COMPLETE_EXPLORATION_RECORD.txt,71,text_column,- 6 columns: Requirement ID; Project ID; Project Name; Datasets; Requirement Text (Original Requirement); Class.
+dataset_exploration/README.md,34,checkpoint,"**Only D2 v1.1**, split as follows. Models used the **training partition** to fit parameters, the **validation partition** for checkpoint selection and comparative model development, and the **held-out test partition** for the final evaluation after selecting and freezing the model. The final test partition was not used for tuning."
+dataset_exploration/README.md,47,checkpoint,"**Split methodology:** The D2 candidates underwent duplicate/near-duplicate grouping, label consistency checks, partition feasibility assessment, and cross-partition similarity auditing. The resulting manifest keeps the audited similarity groups within individual partitions. Dataset readiness was verified in Scripts **54–56**. The held-out test split was reserved for evaluation after model selection. The selected seed-42 DistilBERT checkpoint was later evaluated **once** on the 727-test-requirement split under the frozen protocol; those test outputs are in `../final_model/`, not this exploration folder."
+dataset_exploration/code_outputs_scripts_1.txt,15,text_column,"Columns: ['Requirement ID', 'Project ID', 'Project Name', 'Datasets', 'Requirement Text (Original Requirement)', 'Class']"
+dataset_exploration/code_outputs_scripts_1.txt,19,text_column,"Columns: ['Requirement ID', 'Project ID', 'Project Name', 'Datasets', 'Requirement Text (Original Requirement)', 'Class', 'Problem Type', 'Problem Description', 'Improvement Suggestion', 'Improved Requirement', 'Unnamed: 10']"
+dataset_exploration/code_outputs_scripts_3.txt,99,evaluation,These checks do not predict model performance.
+dataset_exploration/scripts_1/07_overlap_analysis.py,78,preprocessing,"'Matches use Unicode NFKC + whitespace normalization + casefold only.',"
+dataset_exploration/scripts_1/common.py,18,text_column,TEXT_COL = 'Requirement Text (Original Requirement)'
+dataset_exploration/scripts_1/common.py,47,preprocessing,"text = unicodedata.normalize('NFKC', str(value))"
+dataset_exploration/scripts_1/common.py,48,preprocessing,"text = re.sub(r'\s+', ' ', text).strip().casefold()"
+dataset_exploration/scripts_2/11_duplicate_diagnostics.py,34,preprocessing,"'Duplicate counts use Unicode NFKC, whitespace normalization, and casefold.',"
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,24,preprocessing,def normalize(value):
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,28,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,31,preprocessing,return text.casefold()
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,37,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,38,preprocessing,"d4[""normalized_text""] = d4[TEXT_COL].map(normalize)"
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,73,preprocessing,str(c).strip().casefold(): c
+dataset_exploration/scripts_2/14_d4_zenodo_provenance.py,93,preprocessing,normalize(value)
+dataset_exploration/scripts_2/15_d4_generation_label_audit.py,23,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_2/15_d4_generation_label_audit.py,26,preprocessing,def normalize(value):
+dataset_exploration/scripts_2/15_d4_generation_label_audit.py,29,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_2/15_d4_generation_label_audit.py,31,preprocessing,"return re.sub(r""\s+"", "" "", text).casefold()"
+dataset_exploration/scripts_2/15_d4_generation_label_audit.py,37,preprocessing,"d4[""normalized_text""] = d4[TEXT_COL].map(normalize)"
+dataset_exploration/scripts_2/15_d4_generation_label_audit.py,57,preprocessing,"""normalized_text"": normalize(row[""text""]),"
+dataset_exploration/scripts_2/16_d4_label_mapping.py,11,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_2/16_d4_label_mapping.py,22,preprocessing,# Use the same normalization used in Script 15.
+dataset_exploration/scripts_2/16_d4_label_mapping.py,26,preprocessing,def normalize(value):
+dataset_exploration/scripts_2/16_d4_label_mapping.py,29,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_2/16_d4_label_mapping.py,31,preprocessing,"return re.sub(r""\s+"", "" "", text).casefold()"
+dataset_exploration/scripts_2/16_d4_label_mapping.py,33,preprocessing,"d4[""normalized_text""] = d4[TEXT_COL].map(normalize)"
+dataset_exploration/scripts_2/17_d5_provenance.py,12,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_2/18_promise_overlap.py,102,preprocessing,"""normalized_text"": normalize(requirement),"
+dataset_exploration/scripts_2/18_promise_overlap.py,120,preprocessing,"combined[""normalized_text""] = combined[TEXT_COL].map(normalize)"
+dataset_exploration/scripts_2/18_promise_overlap.py,17,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_2/18_promise_overlap.py,20,preprocessing,def normalize(value):
+dataset_exploration/scripts_2/18_promise_overlap.py,219,label_mapping,label_mapping = (
+dataset_exploration/scripts_2/18_promise_overlap.py,226,label_mapping,print(label_mapping.head(30).to_string(index=False))
+dataset_exploration/scripts_2/18_promise_overlap.py,229,preprocessing,# through standard normalization.
+dataset_exploration/scripts_2/18_promise_overlap.py,24,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_2/18_promise_overlap.py,268,label_mapping,label_mapping.to_csv(
+dataset_exploration/scripts_2/18_promise_overlap.py,287,preprocessing,"""Exact matches use Unicode and whitespace normalization."","
+dataset_exploration/scripts_2/18_promise_overlap.py,38,preprocessing,return text.casefold()
+dataset_exploration/scripts_2/18_promise_overlap.py,42,preprocessing,text = normalize(value)
+dataset_exploration/scripts_2/common.py,18,text_column,TEXT_COL = 'Requirement Text (Original Requirement)'
+dataset_exploration/scripts_2/common.py,47,preprocessing,"text = unicodedata.normalize('NFKC', str(value))"
+dataset_exploration/scripts_2/common.py,48,preprocessing,"text = re.sub(r'\s+', ' ', text).strip().casefold()"
+dataset_exploration/scripts_3/24_validation_summary.py,18,evaluation,"'', 'These checks do not predict model performance.']"
+dataset_exploration/scripts_3/validation_common.py,23,preprocessing,"x = unicodedata.normalize('NFKC', str(x))"
+dataset_exploration/scripts_3/validation_common.py,24,preprocessing,"return re.sub(r'\s+', ' ', x).strip().casefold()"
+dataset_exploration/scripts_4/25_label_taxonomy_audit.py,24,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/25_label_taxonomy_audit.py,31,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/25_label_taxonomy_audit.py,33,preprocessing,return text.casefold()
+dataset_exploration/scripts_4/26_original_label_conflict_verification.py,20,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/26_original_label_conflict_verification.py,24,preprocessing,"s = unicodedata.normalize(""NFKC"", str(value)).strip()"
+dataset_exploration/scripts_4/26_original_label_conflict_verification.py,32,preprocessing,"return re.sub(r""\s+"", "" "", s).strip().casefold()"
+dataset_exploration/scripts_4/26_original_label_conflict_verification.py,55,preprocessing,"temp[""key""] = temp[text_col].map(normalize)"
+dataset_exploration/scripts_4/27_conflict_review_packet.py,11,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/27_conflict_review_packet.py,48,text_column,"""requirement_text"": group[TEXT_COL].iloc[0],"
+dataset_exploration/scripts_4/27_conflict_review_packet.py,91,text_column,"print(row[""requirement_text""])"
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,111,text_column|preprocessing,"key = normalize(item[""requirement_text""])"
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,120,text_column,"""requirement_text"": item[""requirement_text""],"
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,27,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,30,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,31,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,45,preprocessing,normalize(text)
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,46,text_column,"for text in review[""requirement_text""]"
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,69,preprocessing,key = normalize(text)
+dataset_exploration/scripts_4/29_d4_conflict_provenance.py,84,text_column,"""requirement_text"": str(text),"
+dataset_exploration/scripts_4/30_near_duplicate_audit.py,27,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/30_near_duplicate_audit.py,36,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/30_near_duplicate_audit.py,40,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/30_near_duplicate_audit.py,42,preprocessing,return text.casefold()
+dataset_exploration/scripts_4/30_near_duplicate_audit.py,60,preprocessing,"df[""normalized_text""] = df[TEXT_COL].map(normalize)"
+dataset_exploration/scripts_4/32_label_disagreement_review.py,19,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/32_label_disagreement_review.py,20,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/32_label_disagreement_review.py,21,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/32_label_disagreement_review.py,39,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/32_label_disagreement_review.py,40,preprocessing,].map(normalize)
+dataset_exploration/scripts_4/32_label_disagreement_review.py,59,preprocessing,"a = lookup.get((source, normalize(row[""text_a""])), {})"
+dataset_exploration/scripts_4/32_label_disagreement_review.py,60,preprocessing,"b = lookup.get((source, normalize(row[""text_b""])), {})"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,130,preprocessing,"a = normalize(row[""text_a""])"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,131,preprocessing,"b = normalize(row[""text_b""])"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,142,preprocessing,"flagged_keys.add(normalize(row[""text_a""]))"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,143,preprocessing,"flagged_keys.add(normalize(row[""text_b""]))"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,36,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,39,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,40,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,92,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/33_duplicate_aware_class_support.py,93,preprocessing,].map(normalize)
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,145,preprocessing,"a = normalize(row[""text_a""])"
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,146,preprocessing,"b = normalize(row[""text_b""])"
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,20,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,21,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,22,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,50,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/35_d3_project_split_readiness.py,51,preprocessing,].map(normalize)
+dataset_exploration/scripts_4/36_d3_grouped_split_feasibility.py,31,preprocessing,"s = unicodedata.normalize(""NFKC"", str(x))"
+dataset_exploration/scripts_4/36_d3_grouped_split_feasibility.py,32,preprocessing,"return re.sub(r""\s+"", "" "", s).strip().casefold()"
+dataset_exploration/scripts_4/36_d3_grouped_split_feasibility.py,77,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,25,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,26,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,27,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,39,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,40,preprocessing,].map(normalize)
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,42,preprocessing,"d2[""project_name""] = d2[""Project Name""].map(normalize)"
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,69,preprocessing,"a = normalize(row[""text_a""])"
+dataset_exploration/scripts_4/37_d2_grouping_diagnostics.py,70,preprocessing,"b = normalize(row[""text_b""])"
+dataset_exploration/scripts_4/38_d4_generation_dependency.py,32,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/38_d4_generation_dependency.py,35,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/38_d4_generation_dependency.py,36,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/38_d4_generation_dependency.py,49,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/38_d4_generation_dependency.py,50,preprocessing,].map(normalize)
+dataset_exploration/scripts_4/38_d4_generation_dependency.py,75,preprocessing,key = normalize(text)
+dataset_exploration/scripts_4/39_d2_split_feasibility.py,27,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/39_d2_split_feasibility.py,28,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/39_d2_split_feasibility.py,89,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/41_d2_final_label_reliability.py,28,preprocessing,"s = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/41_d2_final_label_reliability.py,29,preprocessing,"return re.sub(r""\s+"", "" "", s).strip().casefold()"
+dataset_exploration/scripts_4/41_d2_final_label_reliability.py,42,text_column,"d2[""key""] = d2[""Requirement Text (Original Requirement)""].map(norm)"
+dataset_exploration/scripts_4/43_d2_candidate_split_validation.py,115,preprocessing,"a = normalize(pair[""text_a""])"
+dataset_exploration/scripts_4/43_d2_candidate_split_validation.py,116,preprocessing,"b = normalize(pair[""text_b""])"
+dataset_exploration/scripts_4/43_d2_candidate_split_validation.py,32,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/43_d2_candidate_split_validation.py,33,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/43_d2_candidate_split_validation.py,34,preprocessing,"return re.sub(r""\s+"", "" "", text).strip().casefold()"
+dataset_exploration/scripts_4/43_d2_candidate_split_validation.py,84,preprocessing,"df[""key""] = df[""key""].map(normalize)"
+dataset_exploration/scripts_4/46_d2_research_protocol.py,279,preprocessing,"""strip, casefold"""
+dataset_exploration/scripts_4/46_d2_research_protocol.py,426,preprocessing,## 3. Text normalization and duplicate handling
+dataset_exploration/scripts_4/46_d2_research_protocol.py,430,preprocessing,1. Unicode NFKC normalization.
+dataset_exploration/scripts_4/46_d2_research_protocol.py,439,preprocessing,Normalization supports duplicate detection. It does not
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,116,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,117,preprocessing,].map(normalize)
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,155,preprocessing,"a = normalize(row[""text_a""])"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,156,preprocessing,"b = normalize(row[""text_b""])"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,195,preprocessing,"normalize(row[""text_a""]),"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,196,preprocessing,"normalize(row[""text_b""])"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,232,preprocessing,"flagged_keys.add(normalize(row[""text_a""]))"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,233,preprocessing,"flagged_keys.add(normalize(row[""text_b""]))"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,44,preprocessing,def normalize(value):
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,47,preprocessing,"text = unicodedata.normalize(""NFKC"", str(value))"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,50,preprocessing,).strip().casefold()
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,97,preprocessing,"candidate_keys = set(candidate[""key""].map(normalize))"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,98,preprocessing,"withheld_keys = set(withheld[""key""].map(normalize))"
+dataset_exploration/scripts_4/47_d2_annotation_review_closure.py,99,preprocessing,"manifest_keys = set(manifest[""key""].map(normalize))"
+dataset_exploration/scripts_4/48_d2_cross_partition_similarity_audit.py,73,preprocessing,"lowercase=False,"
+dataset_exploration/scripts_4/49_d2_cross_partition_pair_review.py,101,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/49_d2_cross_partition_pair_review.py,35,text_column,"""Requirement Text (Original Requirement)"","
+dataset_exploration/scripts_4/49_d2_cross_partition_pair_review.py,98,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/52_d2_review_decision_validation.py,303,text_column,text_column = (
+dataset_exploration/scripts_4/52_d2_review_decision_validation.py,304,text_column,"""Requirement Text (Original Requirement)"""
+dataset_exploration/scripts_4/52_d2_review_decision_validation.py,307,text_column,if text_column in manifest.columns:
+dataset_exploration/scripts_4/52_d2_review_decision_validation.py,311,text_column,"row[""text_a""] == source_a[text_column]"
+dataset_exploration/scripts_4/52_d2_review_decision_validation.py,312,text_column,"and row[""text_b""] == source_b[text_column]"
+dataset_exploration/scripts_4/55_d2_v11_cross_partition_audit.py,182,preprocessing,"lowercase=False,"
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,125,checkpoint,"checkpoint hashes, and epoch histories are therefore summarized from the"
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,162,text_column,Requirement Text (Original Requirement)
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,198,model,DistilBERT tokenizer: distilbert/distilbert-base-uncased.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,215,preprocessing,"Training-only lowercase whitespace-based vocabulary, minimum frequency 2."
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,220,checkpoint,"Best checkpoint chosen by validation NFR F1, early-stop patience 4."
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,234,checkpoint,Checkpoint: checkpoints/03_C01_TextCNN_best.pt
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,246,checkpoint,Checkpoint: checkpoints/03_C02_BalancedTextCNN_best.pt
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,262,padding,Packed sequences used to avoid treating padding tokens as content.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,276,checkpoint,Checkpoint: checkpoints/04_L01_BiLSTM_best.pt
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,288,checkpoint,Checkpoint: checkpoints/04_L02_BalancedBiLSTM_best.pt
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,303,checkpoint,"Maximum four epochs, best checkpoint chosen by validation NFR F1."
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,307,model|checkpoint,Checkpoint base: distilbert/distilbert-base-uncased
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,308,checkpoint,"Approximate parameters in finalized checkpoint: 66,955,010."
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,319,checkpoint,Selected original checkpoint: checkpoints/05_distilbert_best
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,323,checkpoint,Checkpoint base: google-bert/bert-base-uncased
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,326,checkpoint,Gradient checkpointing enabled; FP16; early-stop patience 2.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,335,checkpoint,Best checkpoint: checkpoints/06_bert_base_best
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,338,checkpoint,Checkpoint base: FacebookAI/roberta-base
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,341,checkpoint,Gradient checkpointing enabled; FP16; early-stop patience 2.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,350,checkpoint,Best checkpoint: checkpoints/07_roberta_base_best
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,39,checkpoint,"The selected final model is the existing DistilBERT seed-42 checkpoint, with"
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,400,evaluation,validation data and single training seeds limit broader inference.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,409,checkpoint,Nine total runs; six new checkpoints were trained sequentially on the GPU.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,410,checkpoint,Existing seed-42 checkpoints and the sealed test split were preserved.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,42,checkpoint,checkpoint and its selection metadata. A separate final_model workspace has
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,43,checkpoint,"since verified a copied checkpoint and tokenizer, but final test evaluation"
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,709,checkpoint,16. SCRIPT 18: FINAL SELECTION AND CHECKPOINT FREEZE
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,715,checkpoint,"For a single deployment checkpoint, retain the ORIGINAL seed-42 run, rather"
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,723,checkpoint,Original checkpoint:
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,724,checkpoint,deep_learning_research/checkpoints/05_distilbert_best
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,725,model,Tokenizer identifier: distilbert/distilbert-base-uncased
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,735,checkpoint,Frozen checkpoint model_type: distilbert.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,736,checkpoint,Files hashed in original checkpoint: 4.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,761,model|checkpoint,model/distilbert_seed42/   copy of frozen checkpoint
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,772,checkpoint,Copied checkpoint file count: 4.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,776,checkpoint,Tokenizer source: COPIED_CHECKPOINT.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,842,checkpoint,"Validation data influenced checkpoint selection, model comparisons,"
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,865,checkpoint,Script 18 records the actual checkpoint hashes. Refer to its original
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,866,checkpoint,JSON rather than restating an unverified hash. The external checkpoint
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,907,checkpoint,18_*       Frozen final model selection and checkpoint inventory
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,92,checkpoint,checkpoints/              neural/transformer checkpoints
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,924,checkpoint,"2. Preserve original checkpoints, training logs, frozen manifests and hashes."
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,927,checkpoint,"4. Use the verified, frozen DistilBERT seed-42 checkpoint in final_model/."
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,932,checkpoint,7. Do not retune or choose another checkpoint after seeing final test scores.
+deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt,947,checkpoint,Original checkpoint integrity:         VERIFIED
+deep_learning_research/README.md,12,checkpoint,"| Validation | 489 | 239 | 728 | Model comparison, checkpoint selection, diagnostics |"
+deep_learning_research/README.md,28,checkpoint,"| `17`–`18` | Consolidation and freeze | Experiment inventory, reproducibility records, selection rationale, and frozen final checkpoint |"
+deep_learning_research/README.md,42,checkpoint,"DistilBERT had the strongest **mean validation NFR F1** of the three transformer families, but the observed differences were small and did **not** establish statistically significant overall superiority. The **original seed-42 DistilBERT checkpoint**, a **0.50 classification threshold**, and a **maximum sequence length of 96** were frozen for final use; the best-performing individual seed was not selected after inspecting all runs. See [`18_final_model_selection_report.txt`](outputs/reports/18_final_model_selection_report.txt) and [`18_final_model_freeze.json`](outputs/reports/18_final_model_freeze.json)."
+deep_learning_research/README.md,57,checkpoint,├── checkpoints/    # Trained weights and tokenizer/config snapshots (large; local)
+deep_learning_research/README.md,68,checkpoint,"The scripts rely on the frozen D2 v1.1 dataset manifest in `../dataset_exploration/`; original datasets may be unavailable in a public clone. This repository can retain scripts, configuration/metadata, summary tables, and reports while excluding **multi-gigabyte checkpoints**, training logs, and per-example prediction files with `.gitignore`. Because some tables contain original requirement text, review dataset redistribution permission before making those files public."
+deep_learning_research/README.md,70,evaluation|checkpoint,"**Checkpoint files are not included in a normal Git clone when ignored.** As a result, reproducing training requires the underlying dataset and software environment; reproducing inference from the frozen model additionally requires its checkpoint. The separately packaged model and single held-out test results are described in [`../final_model/`](../final_model/)."
+deep_learning_research/checkpoints/05_distilbert_best/config.json,13,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/05_distilbert_best/config.json,18,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/05_distilbert_best/config.json,4,model,"""DistilBertForSequenceClassification"""
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,10518,training,"""trainer"": 10365,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,16167,evaluation,"""predict"": 16014,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,26673,checkpoint,"""checkpoint"": 26520,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,29090,evaluation,"""inference"": 28937,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,3,truncation,"""truncation"": {"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,5,max_length,"""max_length"": 96,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,59,preprocessing,"""clean_text"": true,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,62,preprocessing,"""lowercase"": true"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json,9,padding,"""padding"": null,"
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer_config.json,8,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/06_bert_base_best/config.json,11,checkpoint,"""gradient_checkpointing"": false,"
+deep_learning_research/checkpoints/06_bert_base_best/config.json,15,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/06_bert_base_best/config.json,22,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,10518,training,"""trainer"": 10365,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,16167,evaluation,"""predict"": 16014,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,26673,checkpoint,"""checkpoint"": 26520,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,29090,evaluation,"""inference"": 28937,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,3,truncation,"""truncation"": {"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,5,max_length,"""max_length"": 96,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,59,preprocessing,"""clean_text"": true,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,62,preprocessing,"""lowercase"": true"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json,9,padding,"""padding"": null,"
+deep_learning_research/checkpoints/06_bert_base_best/tokenizer_config.json,8,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/07_roberta_base_best/config.json,14,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/07_roberta_base_best/config.json,21,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/07_roberta_base_best/tokenizer_config.json,11,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/config.json,11,checkpoint,"""gradient_checkpointing"": false,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/config.json,15,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/config.json,22,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,10518,training,"""trainer"": 10365,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,16167,evaluation,"""predict"": 16014,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,26673,checkpoint,"""checkpoint"": 26520,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,29090,evaluation,"""inference"": 28937,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,3,truncation,"""truncation"": {"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,5,max_length,"""max_length"": 96,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,59,preprocessing,"""clean_text"": true,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,62,preprocessing,"""lowercase"": true"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json,9,padding,"""padding"": null,"
+deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer_config.json,8,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/config.json,11,checkpoint,"""gradient_checkpointing"": false,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/config.json,15,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/config.json,22,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,10518,training,"""trainer"": 10365,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,16167,evaluation,"""predict"": 16014,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,26673,checkpoint,"""checkpoint"": 26520,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,29090,evaluation,"""inference"": 28937,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,3,truncation,"""truncation"": {"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,5,max_length,"""max_length"": 96,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,59,preprocessing,"""clean_text"": true,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,62,preprocessing,"""lowercase"": true"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json,9,padding,"""padding"": null,"
+deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer_config.json,8,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/config.json,13,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/config.json,18,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/config.json,4,model,"""DistilBertForSequenceClassification"""
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,10518,training,"""trainer"": 10365,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,16167,evaluation,"""predict"": 16014,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,26673,checkpoint,"""checkpoint"": 26520,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,29090,evaluation,"""inference"": 28937,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,3,truncation,"""truncation"": {"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,5,max_length,"""max_length"": 96,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,59,preprocessing,"""clean_text"": true,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,62,preprocessing,"""lowercase"": true"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json,9,padding,"""padding"": null,"
+deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer_config.json,8,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/config.json,13,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/config.json,18,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/config.json,4,model,"""DistilBertForSequenceClassification"""
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,10518,training,"""trainer"": 10365,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,16167,evaluation,"""predict"": 16014,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,26673,checkpoint,"""checkpoint"": 26520,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,29090,evaluation,"""inference"": 28937,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,3,truncation,"""truncation"": {"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,5,max_length,"""max_length"": 96,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,59,preprocessing,"""clean_text"": true,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,62,preprocessing,"""lowercase"": true"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json,9,padding,"""padding"": null,"
+deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer_config.json,8,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/09_roberta_seed17_base_best/config.json,14,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/09_roberta_seed17_base_best/config.json,21,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/09_roberta_seed17_base_best/tokenizer_config.json,11,max_length,"""model_max_length"": 512,"
+deep_learning_research/checkpoints/09_roberta_seed29_base_best/config.json,14,label_mapping,"""id2label"": {"
+deep_learning_research/checkpoints/09_roberta_seed29_base_best/config.json,21,label_mapping,"""label2id"": {"
+deep_learning_research/checkpoints/09_roberta_seed29_base_best/tokenizer_config.json,11,max_length,"""model_max_length"": 512,"
+deep_learning_research/code_outputs_deep_learning_research.txt,1206,checkpoint,SCRIPT 18: FINAL MODEL SELECTION AND CHECKPOINT FREEZE
+deep_learning_research/code_outputs_deep_learning_research.txt,1212,checkpoint,Checkpoint: /home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best
+deep_learning_research/code_outputs_deep_learning_research.txt,1214,checkpoint,Checkpoint files hashed: 4
+deep_learning_research/code_outputs_deep_learning_research.txt,162,model,Tokenizer: distilbert/distilbert-base-uncased
+deep_learning_research/code_outputs_deep_learning_research.txt,178,truncation,TRUNCATION ANALYSIS
+deep_learning_research/code_outputs_deep_learning_research.txt,179,max_length,split label  max_length  requirements  truncated_count  truncated_percent  coverage_percent
+deep_learning_research/code_outputs_deep_learning_research.txt,267,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn  training_seconds
+deep_learning_research/code_outputs_deep_learning_research.txt,283,checkpoint,Best checkpoints: SAVED
+deep_learning_research/code_outputs_deep_learning_research.txt,344,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn  training_seconds
+deep_learning_research/code_outputs_deep_learning_research.txt,360,checkpoint,Best checkpoints: SAVED
+deep_learning_research/code_outputs_deep_learning_research.txt,387,model,Model: distilbert/distilbert-base-uncased
+deep_learning_research/code_outputs_deep_learning_research.txt,392,model,[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+deep_learning_research/code_outputs_deep_learning_research.txt,407,checkpoint,- MISSING:      those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+deep_learning_research/code_outputs_deep_learning_research.txt,426,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precisionroc_auc  fp  fn  training_seconds
+deep_learning_research/code_outputs_deep_learning_research.txt,436,checkpoint,Best checkpoint: SAVED
+deep_learning_research/code_outputs_deep_learning_research.txt,447,checkpoint,/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best
+deep_learning_research/code_outputs_deep_learning_research.txt,470,checkpoint,"model.safetensors: downloading bytes: ██████████████████████████████████████████████████████████████████|  415MB, 1.92MB/s"
+deep_learning_research/code_outputs_deep_learning_research.txt,471,checkpoint,"model.safetensors: reconstructing file: 100%|██████████████████████████████████████████████████|  440MB /  440MB, 4.23MB/s"
+deep_learning_research/code_outputs_deep_learning_research.txt,488,checkpoint,- MISSING:      those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+deep_learning_research/code_outputs_deep_learning_research.txt,496,checkpoint,Gradient checkpointing: True
+deep_learning_research/code_outputs_deep_learning_research.txt,499,checkpoint,[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+deep_learning_research/code_outputs_deep_learning_research.txt,512,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/code_outputs_deep_learning_research.txt,522,checkpoint,Best checkpoint: SAVED
+deep_learning_research/code_outputs_deep_learning_research.txt,533,checkpoint,/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/06_bert_base_best
+deep_learning_research/code_outputs_deep_learning_research.txt,568,checkpoint,- MISSING:      those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+deep_learning_research/code_outputs_deep_learning_research.txt,576,checkpoint,Gradient checkpointing: True
+deep_learning_research/code_outputs_deep_learning_research.txt,587,checkpoint,[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+deep_learning_research/code_outputs_deep_learning_research.txt,599,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/code_outputs_deep_learning_research.txt,609,checkpoint,Best checkpoint: SAVED
+deep_learning_research/code_outputs_deep_learning_research.txt,620,checkpoint,/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/07_roberta_base_best
+deep_learning_research/code_outputs_deep_learning_research.txt,759,evaluation,architecture  seed  best_epoch  nfr_f1  nfr_recall  macro_f1  fp  fn
+deep_learning_research/code_outputs_deep_learning_research.txt,778,checkpoint,Original seed-42 checkpoints: PRESERVED
+deep_learning_research/models/03_textcnn_vocabulary.json,1798,preprocessing,"""normalize"": 1796,"
+deep_learning_research/models/04_bilstm_vocabulary.json,1798,preprocessing,"""normalize"": 1796,"
+deep_learning_research/outputs/reports/02_tokenization_report.json,6,model,"""tokenizer"": ""distilbert/distilbert-base-uncased"","
+deep_learning_research/outputs/reports/02_tokenization_report.txt,28,truncation,TRUNCATION ANALYSIS
+deep_learning_research/outputs/reports/02_tokenization_report.txt,29,max_length,split label  max_length  requirements  truncated_count  truncated_percent  coverage_percent
+deep_learning_research/outputs/reports/02_tokenization_report.txt,4,model,Tokenizer: distilbert/distilbert-base-uncased
+deep_learning_research/outputs/reports/03_textcnn_baseline_metadata.json,12,max_length,"""max_length"": 64,"
+deep_learning_research/outputs/reports/03_textcnn_baseline_metadata.json,23,training,"""learning_rate"": 0.001,"
+deep_learning_research/outputs/reports/03_textcnn_baseline_report.txt,13,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn  training_seconds
+deep_learning_research/outputs/reports/03_textcnn_baseline_report.txt,19,checkpoint,- Validation selects the best checkpoint.
+deep_learning_research/outputs/reports/04_bilstm_baseline_metadata.json,14,training,"""learning_rate"": 0.001,"
+deep_learning_research/outputs/reports/04_bilstm_baseline_metadata.json,9,max_length,"""max_length"": 64,"
+deep_learning_research/outputs/reports/04_bilstm_baseline_report.txt,12,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn  training_seconds
+deep_learning_research/outputs/reports/04_bilstm_baseline_report.txt,20,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/05_distilbert_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/05_distilbert_baseline_metadata.json,19,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best"","
+deep_learning_research/outputs/reports/05_distilbert_baseline_metadata.json,5,model,"""pretrained_model"": ""distilbert/distilbert-base-uncased"","
+deep_learning_research/outputs/reports/05_distilbert_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/05_distilbert_baseline_report.txt,22,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/05_distilbert_baseline_report.txt,29,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/05_distilbert_baseline_report.txt,34,checkpoint,- Validation selects the checkpoint.
+deep_learning_research/outputs/reports/05_distilbert_baseline_report.txt,4,model,Pretrained model: distilbert/distilbert-base-uncased
+deep_learning_research/outputs/reports/06_bert_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/06_bert_baseline_metadata.json,18,checkpoint,"""gradient_checkpointing"": true,"
+deep_learning_research/outputs/reports/06_bert_baseline_metadata.json,20,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/06_bert_base_best"","
+deep_learning_research/outputs/reports/06_bert_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/06_bert_baseline_report.txt,18,checkpoint,Gradient checkpointing: True
+deep_learning_research/outputs/reports/06_bert_baseline_report.txt,21,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/06_bert_baseline_report.txt,28,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/06_bert_baseline_report.txt,33,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/07_roberta_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/07_roberta_baseline_metadata.json,18,checkpoint,"""gradient_checkpointing"": true,"
+deep_learning_research/outputs/reports/07_roberta_baseline_metadata.json,20,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/07_roberta_base_best"","
+deep_learning_research/outputs/reports/07_roberta_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/07_roberta_baseline_report.txt,18,checkpoint,Gradient checkpointing: True
+deep_learning_research/outputs/reports/07_roberta_baseline_report.txt,21,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/07_roberta_baseline_report.txt,28,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/07_roberta_baseline_report.txt,33,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_metadata.json,18,checkpoint,"""gradient_checkpointing"": true,"
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_metadata.json,20,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/09_bert_seed17_base_best"","
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_report.txt,18,checkpoint,Gradient checkpointing: True
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_report.txt,21,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_report.txt,28,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_bert_seed17_baseline_report.txt,33,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_metadata.json,18,checkpoint,"""gradient_checkpointing"": true,"
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_metadata.json,20,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/09_bert_seed29_base_best"","
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_report.txt,18,checkpoint,Gradient checkpointing: True
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_report.txt,21,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_report.txt,28,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_bert_seed29_baseline_report.txt,33,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_metadata.json,19,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/09_distilbert_seed17_best"","
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_metadata.json,5,model,"""pretrained_model"": ""distilbert/distilbert-base-uncased"","
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_report.txt,22,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_report.txt,29,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_report.txt,34,checkpoint,- Validation selects the checkpoint.
+deep_learning_research/outputs/reports/09_distilbert_seed17_baseline_report.txt,4,model,Pretrained model: distilbert/distilbert-base-uncased
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_metadata.json,19,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/09_distilbert_seed29_best"","
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_metadata.json,5,model,"""pretrained_model"": ""distilbert/distilbert-base-uncased"","
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_report.txt,22,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_report.txt,29,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_report.txt,34,checkpoint,- Validation selects the checkpoint.
+deep_learning_research/outputs/reports/09_distilbert_seed29_baseline_report.txt,4,model,Pretrained model: distilbert/distilbert-base-uncased
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_metadata.json,18,checkpoint,"""gradient_checkpointing"": true,"
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_metadata.json,20,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/09_roberta_seed17_base_best"","
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_report.txt,18,checkpoint,Gradient checkpointing: True
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_report.txt,21,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_report.txt,28,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_roberta_seed17_baseline_report.txt,33,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_metadata.json,13,training,"""learning_rate"": 2e-05,"
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_metadata.json,18,checkpoint,"""gradient_checkpointing"": true,"
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_metadata.json,20,checkpoint,"""checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/09_roberta_seed29_base_best"","
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_metadata.json,9,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_report.txt,18,checkpoint,Gradient checkpointing: True
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_report.txt,21,evaluation,epoch  train_loss  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  tn  fp  fn  tp
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_report.txt,28,evaluation,model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_roberta_seed29_baseline_report.txt,33,checkpoint,- Validation used for checkpoint selection.
+deep_learning_research/outputs/reports/09_transformer_multiseed_report.txt,11,evaluation,architecture  seed                  model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn  training_seconds
+deep_learning_research/outputs/reports/09_transformer_multiseed_report.txt,31,checkpoint,- Checkpoint selection uses validation NFR F1.
+deep_learning_research/outputs/reports/17_research_consolidation.txt,112,checkpoint,2. Record selected model and checkpoint SHA256.
+deep_learning_research/outputs/reports/17_research_consolidation.txt,19,evaluation,architecture  seed                  model  best_epoch  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn  training_seconds
+deep_learning_research/outputs/reports/17_research_consolidation.txt,97,checkpoint,Final seed/checkpoint rule: NOT FROZEN
+deep_learning_research/outputs/reports/18_final_model_freeze.json,16,checkpoint,"""relative_path"": ""model.safetensors"","
+deep_learning_research/outputs/reports/18_final_model_freeze.json,31,model|checkpoint,"""tokenizer_checkpoint"": ""distilbert/distilbert-base-uncased"","
+deep_learning_research/outputs/reports/18_final_model_freeze.json,32,max_length,"""max_length"": 96,"
+deep_learning_research/outputs/reports/18_final_model_freeze.json,40,checkpoint,"""model_selection_rule"": ""Architecture chosen using highest mean validation NFR F1 over seeds 42, 17, and 29. Original seed-42 checkpoint used to avoid selecting a random seed by maximum validation score."","
+deep_learning_research/outputs/reports/18_final_model_freeze.json,8,checkpoint,"""checkpoint_directory"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best"","
+deep_learning_research/outputs/reports/18_final_model_freeze.json,9,checkpoint,"""checkpoint_files"": ["
+deep_learning_research/outputs/reports/18_final_model_selection_report.txt,12,evaluation,Inference configuration:
+deep_learning_research/outputs/reports/18_final_model_selection_report.txt,13,model,Tokenizer: distilbert/distilbert-base-uncased
+deep_learning_research/outputs/reports/18_final_model_selection_report.txt,19,checkpoint,Checkpoint files hashed: 4
+deep_learning_research/outputs/reports/18_final_model_selection_report.txt,22,checkpoint,"Architecture chosen using highest mean validation NFR F1 over seeds 42, 17, and 29. Original seed-42 checkpoint used to avoid selecting a random seed by maximum validation score."
+deep_learning_research/outputs/reports/18_final_model_selection_report.txt,6,checkpoint,Selected checkpoint: original seed 42
+deep_learning_research/outputs/reports/18_final_model_selection_report.txt,7,checkpoint,Checkpoint: /home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best
+deep_learning_research/scripts/02_text_tokenization_analysis.py,20,truncation,# - Evaluates potential truncation
+deep_learning_research/scripts/02_text_tokenization_analysis.py,234,tokenizer,from transformers import AutoTokenizer
+deep_learning_research/scripts/02_text_tokenization_analysis.py,236,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/02_text_tokenization_analysis.py,252,max_length,"print(""Model maximum length:"", tokenizer.model_max_length)"
+deep_learning_research/scripts/02_text_tokenization_analysis.py,254,truncation|padding,# Tokenize without truncation or padding so lengths
+deep_learning_research/scripts/02_text_tokenization_analysis.py,259,truncation,"truncation=False,"
+deep_learning_research/scripts/02_text_tokenization_analysis.py,260,padding,"padding=False,"
+deep_learning_research/scripts/02_text_tokenization_analysis.py,316,truncation,# 5. Truncation analysis
+deep_learning_research/scripts/02_text_tokenization_analysis.py,334,max_length,for max_length in CANDIDATE_LENGTHS:
+deep_learning_research/scripts/02_text_tokenization_analysis.py,337,max_length,np.sum(lengths > max_length)
+deep_learning_research/scripts/02_text_tokenization_analysis.py,341,max_length,np.mean(lengths <= max_length)
+deep_learning_research/scripts/02_text_tokenization_analysis.py,347,max_length,"""max_length"": max_length,"
+deep_learning_research/scripts/02_text_tokenization_analysis.py,360,truncation,truncation = pd.DataFrame(truncation_rows)
+deep_learning_research/scripts/02_text_tokenization_analysis.py,364,truncation,overall = truncation[
+deep_learning_research/scripts/02_text_tokenization_analysis.py,365,truncation,"truncation[""label""] == ""ALL"""
+deep_learning_research/scripts/02_text_tokenization_analysis.py,400,truncation,"""Inspect truncation results before deciding."""
+deep_learning_research/scripts/02_text_tokenization_analysis.py,43,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/02_text_tokenization_analysis.py,433,truncation,truncation.to_csv(
+deep_learning_research/scripts/02_text_tokenization_analysis.py,45,model,"TOKENIZER_NAME = ""distilbert/distilbert-base-uncased"""
+deep_learning_research/scripts/02_text_tokenization_analysis.py,504,truncation,"""TRUNCATION ANALYSIS"","
+deep_learning_research/scripts/02_text_tokenization_analysis.py,505,truncation,"truncation.to_string(index=False),"
+deep_learning_research/scripts/03_textcnn_baseline.py,111,max_length,tokens = tokenize(text)[:MAX_LENGTH]
+deep_learning_research/scripts/03_textcnn_baseline.py,114,max_length,ids += [0] * (MAX_LENGTH - len(ids))
+deep_learning_research/scripts/03_textcnn_baseline.py,172,padding,# Do not pool windows containing padding
+deep_learning_research/scripts/03_textcnn_baseline.py,204,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/03_textcnn_baseline.py,359,max_length,"print(""Maximum word-token length:"", MAX_LENGTH)"
+deep_learning_research/scripts/03_textcnn_baseline.py,417,checkpoint,checkpoint_path = (
+deep_learning_research/scripts/03_textcnn_baseline.py,418,checkpoint,"CHECKPOINTS / f""03_{name}_best.pt"""
+deep_learning_research/scripts/03_textcnn_baseline.py,46,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/03_textcnn_baseline.py,48,checkpoint,"for directory in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/03_textcnn_baseline.py,480,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/03_textcnn_baseline.py,490,checkpoint,"}, checkpoint_path)"
+deep_learning_research/scripts/03_textcnn_baseline.py,501,checkpoint,checkpoint = torch.load(
+deep_learning_research/scripts/03_textcnn_baseline.py,502,checkpoint,"checkpoint_path,"
+deep_learning_research/scripts/03_textcnn_baseline.py,507,checkpoint,"checkpoint[""model_state_dict""]"
+deep_learning_research/scripts/03_textcnn_baseline.py,51,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/03_textcnn_baseline.py,54,max_length,MAX_LENGTH = 64
+deep_learning_research/scripts/03_textcnn_baseline.py,563,evaluation,"""balanced_accuracy"", ""macro_f1"","
+deep_learning_research/scripts/03_textcnn_baseline.py,608,checkpoint,"""- Validation selects the best checkpoint."","
+deep_learning_research/scripts/03_textcnn_baseline.py,635,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/03_textcnn_baseline.py,642,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/03_textcnn_baseline.py,654,checkpoint,"print(""Best checkpoints: SAVED"")"
+deep_learning_research/scripts/04_bilstm_baseline.py,115,max_length,tokens = tokenize(text)[:MAX_LENGTH]
+deep_learning_research/scripts/04_bilstm_baseline.py,122,max_length,ids += [0] * (MAX_LENGTH - length)
+deep_learning_research/scripts/04_bilstm_baseline.py,145,label_mapping,"frame[""label""].map(LABEL_MAP).tolist(),"
+deep_learning_research/scripts/04_bilstm_baseline.py,223,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/04_bilstm_baseline.py,33,checkpoint,# Best checkpoint selected by validation NFR F1.
+deep_learning_research/scripts/04_bilstm_baseline.py,406,max_length,"print(""Max word-token length:"", MAX_LENGTH)"
+deep_learning_research/scripts/04_bilstm_baseline.py,422,checkpoint,"checkpoint_path = CHECKPOINTS / f""04_{name}_best.pt"""
+deep_learning_research/scripts/04_bilstm_baseline.py,424,checkpoint,if checkpoint_path.exists():
+deep_learning_research/scripts/04_bilstm_baseline.py,426,checkpoint,"f""Checkpoint already exists: {checkpoint_path}"""
+deep_learning_research/scripts/04_bilstm_baseline.py,47,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/04_bilstm_baseline.py,50,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS, MODELS):"
+deep_learning_research/scripts/04_bilstm_baseline.py,53,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/04_bilstm_baseline.py,533,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/04_bilstm_baseline.py,541,checkpoint,"}, checkpoint_path)"
+deep_learning_research/scripts/04_bilstm_baseline.py,552,checkpoint,checkpoint = torch.load(
+deep_learning_research/scripts/04_bilstm_baseline.py,553,checkpoint,"checkpoint_path,"
+deep_learning_research/scripts/04_bilstm_baseline.py,559,checkpoint,"checkpoint[""model_state_dict""]"
+deep_learning_research/scripts/04_bilstm_baseline.py,56,max_length,MAX_LENGTH = 64
+deep_learning_research/scripts/04_bilstm_baseline.py,617,evaluation,"""macro_f1"","
+deep_learning_research/scripts/04_bilstm_baseline.py,670,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/04_bilstm_baseline.py,687,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/04_bilstm_baseline.py,692,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/04_bilstm_baseline.py,70,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/04_bilstm_baseline.py,704,checkpoint,"print(""Best checkpoints: SAVED"")"
+deep_learning_research/scripts/05_distilbert_baseline.py,113,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/05_distilbert_baseline.py,229,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/05_distilbert_baseline.py,233,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/05_distilbert_baseline.py,238,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/05_distilbert_baseline.py,24,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/05_distilbert_baseline.py,241,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/05_distilbert_baseline.py,242,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/05_distilbert_baseline.py,25,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/05_distilbert_baseline.py,262,label_mapping,LABEL_MAP
+deep_learning_research/scripts/05_distilbert_baseline.py,267,truncation,"truncation=True,"
+deep_learning_research/scripts/05_distilbert_baseline.py,268,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/05_distilbert_baseline.py,269,padding,"padding=False,"
+deep_learning_research/scripts/05_distilbert_baseline.py,288,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/05_distilbert_baseline.py,289,padding,"padding=True,"
+deep_learning_research/scripts/05_distilbert_baseline.py,447,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/05_distilbert_baseline.py,455,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/05_distilbert_baseline.py,456,checkpoint,"CHECKPOINT_DIR,"
+deep_learning_research/scripts/05_distilbert_baseline.py,460,checkpoint,tokenizer.save_pretrained(
+deep_learning_research/scripts/05_distilbert_baseline.py,461,checkpoint,CHECKPOINT_DIR
+deep_learning_research/scripts/05_distilbert_baseline.py,474,checkpoint,# 5. Reload best checkpoint and evaluate
+deep_learning_research/scripts/05_distilbert_baseline.py,482,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/05_distilbert_baseline.py,483,checkpoint,CHECKPOINT_DIR
+deep_learning_research/scripts/05_distilbert_baseline.py,50,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/05_distilbert_baseline.py,52,checkpoint,"for folder in [TABLES, REPORTS, PREDS, CHECKPOINTS]:"
+deep_learning_research/scripts/05_distilbert_baseline.py,543,evaluation,"""macro_f1"","
+deep_learning_research/scripts/05_distilbert_baseline.py,55,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/05_distilbert_baseline.py,57,model,"MODEL_NAME = ""distilbert/distilbert-base-uncased"""
+deep_learning_research/scripts/05_distilbert_baseline.py,584,max_length,"f""Max sequence length: {MAX_LENGTH}"","
+deep_learning_research/scripts/05_distilbert_baseline.py,602,checkpoint,"""- Validation selects the checkpoint."","
+deep_learning_research/scripts/05_distilbert_baseline.py,61,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/05_distilbert_baseline.py,627,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/05_distilbert_baseline.py,633,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/05_distilbert_baseline.py,639,checkpoint,"""checkpoint"": str(CHECKPOINT_DIR),"
+deep_learning_research/scripts/05_distilbert_baseline.py,648,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/05_distilbert_baseline.py,660,checkpoint,"CHECKPOINT_DIR,"
+deep_learning_research/scripts/05_distilbert_baseline.py,74,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/05_distilbert_baseline.py,76,checkpoint,"CHECKPOINT_DIR = CHECKPOINTS / ""05_distilbert_best"""
+deep_learning_research/scripts/05_distilbert_baseline.py,78,checkpoint,if CHECKPOINT_DIR.exists():
+deep_learning_research/scripts/05_distilbert_baseline.py,80,checkpoint,"f""Checkpoint directory already exists: {CHECKPOINT_DIR}"""
+deep_learning_research/scripts/06_bert_baseline.py,102,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/06_bert_baseline.py,21,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/06_bert_baseline.py,217,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/06_bert_baseline.py,22,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/06_bert_baseline.py,222,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/06_bert_baseline.py,225,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/06_bert_baseline.py,226,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/06_bert_baseline.py,229,checkpoint,"if not hasattr(model, ""gradient_checkpointing_enable""):"
+deep_learning_research/scripts/06_bert_baseline.py,231,checkpoint,"""Gradient checkpointing unavailable"""
+deep_learning_research/scripts/06_bert_baseline.py,234,checkpoint,model.gradient_checkpointing_enable()
+deep_learning_research/scripts/06_bert_baseline.py,242,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/06_bert_baseline.py,246,checkpoint,"print(""Gradient checkpointing: True"")"
+deep_learning_research/scripts/06_bert_baseline.py,253,label_mapping,LABEL_MAP
+deep_learning_research/scripts/06_bert_baseline.py,258,truncation,"truncation=True,"
+deep_learning_research/scripts/06_bert_baseline.py,259,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/06_bert_baseline.py,260,padding,padding=False
+deep_learning_research/scripts/06_bert_baseline.py,279,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/06_bert_baseline.py,431,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/06_bert_baseline.py,439,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/06_bert_baseline.py,44,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/06_bert_baseline.py,440,checkpoint,"CHECKPOINT,"
+deep_learning_research/scripts/06_bert_baseline.py,443,checkpoint,tokenizer.save_pretrained(CHECKPOINT)
+deep_learning_research/scripts/06_bert_baseline.py,454,checkpoint,# 4. Reload best checkpoint
+deep_learning_research/scripts/06_bert_baseline.py,46,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/06_bert_baseline.py,462,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/06_bert_baseline.py,463,checkpoint,CHECKPOINT
+deep_learning_research/scripts/06_bert_baseline.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/06_bert_baseline.py,503,evaluation,"""macro_f1"", ""nfr_precision"","
+deep_learning_research/scripts/06_bert_baseline.py,54,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/06_bert_baseline.py,541,max_length,"f""Max length: {MAX_LENGTH}"","
+deep_learning_research/scripts/06_bert_baseline.py,547,checkpoint,"""Gradient checkpointing: True"","
+deep_learning_research/scripts/06_bert_baseline.py,560,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/06_bert_baseline.py,581,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/06_bert_baseline.py,585,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/06_bert_baseline.py,590,checkpoint,"""gradient_checkpointing"": True,"
+deep_learning_research/scripts/06_bert_baseline.py,592,checkpoint,"""checkpoint"": str(CHECKPOINT),"
+deep_learning_research/scripts/06_bert_baseline.py,601,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/06_bert_baseline.py,610,checkpoint,"metadata_path, CHECKPOINT"
+deep_learning_research/scripts/06_bert_baseline.py,66,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/06_bert_baseline.py,68,checkpoint,"CHECKPOINT = CHECKPOINTS / ""06_bert_base_best"""
+deep_learning_research/scripts/06_bert_baseline.py,70,checkpoint,if CHECKPOINT.exists():
+deep_learning_research/scripts/06_bert_baseline.py,72,checkpoint,"f""Checkpoint already exists: {CHECKPOINT}"""
+deep_learning_research/scripts/07_roberta_baseline.py,102,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/07_roberta_baseline.py,21,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/07_roberta_baseline.py,217,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/07_roberta_baseline.py,22,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/07_roberta_baseline.py,222,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/07_roberta_baseline.py,225,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/07_roberta_baseline.py,226,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/07_roberta_baseline.py,229,checkpoint,"if not hasattr(model, ""gradient_checkpointing_enable""):"
+deep_learning_research/scripts/07_roberta_baseline.py,231,checkpoint,"""Gradient checkpointing unavailable"""
+deep_learning_research/scripts/07_roberta_baseline.py,234,checkpoint,model.gradient_checkpointing_enable()
+deep_learning_research/scripts/07_roberta_baseline.py,242,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/07_roberta_baseline.py,246,checkpoint,"print(""Gradient checkpointing: True"")"
+deep_learning_research/scripts/07_roberta_baseline.py,253,label_mapping,LABEL_MAP
+deep_learning_research/scripts/07_roberta_baseline.py,258,truncation,"truncation=True,"
+deep_learning_research/scripts/07_roberta_baseline.py,259,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/07_roberta_baseline.py,260,padding,padding=False
+deep_learning_research/scripts/07_roberta_baseline.py,284,truncation,"truncation=False,"
+deep_learning_research/scripts/07_roberta_baseline.py,285,padding,"padding=False,"
+deep_learning_research/scripts/07_roberta_baseline.py,293,truncation,"truncation=False,"
+deep_learning_research/scripts/07_roberta_baseline.py,294,padding,"padding=False,"
+deep_learning_research/scripts/07_roberta_baseline.py,304,max_length,sum(length > MAX_LENGTH for length in train_lengths)
+deep_learning_research/scripts/07_roberta_baseline.py,309,max_length,sum(length > MAX_LENGTH for length in val_lengths)
+deep_learning_research/scripts/07_roberta_baseline.py,319,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/07_roberta_baseline.py,44,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/07_roberta_baseline.py,46,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/07_roberta_baseline.py,471,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/07_roberta_baseline.py,479,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/07_roberta_baseline.py,480,checkpoint,"CHECKPOINT,"
+deep_learning_research/scripts/07_roberta_baseline.py,483,checkpoint,tokenizer.save_pretrained(CHECKPOINT)
+deep_learning_research/scripts/07_roberta_baseline.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/07_roberta_baseline.py,494,checkpoint,# 4. Reload best checkpoint
+deep_learning_research/scripts/07_roberta_baseline.py,502,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/07_roberta_baseline.py,503,checkpoint,CHECKPOINT
+deep_learning_research/scripts/07_roberta_baseline.py,54,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/07_roberta_baseline.py,543,evaluation,"""macro_f1"", ""nfr_precision"","
+deep_learning_research/scripts/07_roberta_baseline.py,581,max_length,"f""Max length: {MAX_LENGTH}"","
+deep_learning_research/scripts/07_roberta_baseline.py,587,checkpoint,"""Gradient checkpointing: True"","
+deep_learning_research/scripts/07_roberta_baseline.py,600,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/07_roberta_baseline.py,621,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/07_roberta_baseline.py,625,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/07_roberta_baseline.py,630,checkpoint,"""gradient_checkpointing"": True,"
+deep_learning_research/scripts/07_roberta_baseline.py,632,checkpoint,"""checkpoint"": str(CHECKPOINT),"
+deep_learning_research/scripts/07_roberta_baseline.py,641,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/07_roberta_baseline.py,650,checkpoint,"metadata_path, CHECKPOINT"
+deep_learning_research/scripts/07_roberta_baseline.py,66,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/07_roberta_baseline.py,68,checkpoint,"CHECKPOINT = CHECKPOINTS / ""07_roberta_base_best"""
+deep_learning_research/scripts/07_roberta_baseline.py,70,checkpoint,if CHECKPOINT.exists():
+deep_learning_research/scripts/07_roberta_baseline.py,72,checkpoint,"f""Checkpoint already exists: {CHECKPOINT}"""
+deep_learning_research/scripts/08_transformer_paired_comparison.py,188,label_mapping,"if not set(frame[""true_label""]).issubset(LABEL_MAP):"
+deep_learning_research/scripts/08_transformer_paired_comparison.py,191,label_mapping,"if not set(frame[""predicted_label""]).issubset(LABEL_MAP):"
+deep_learning_research/scripts/08_transformer_paired_comparison.py,262,label_mapping,LABEL_MAP
+deep_learning_research/scripts/08_transformer_paired_comparison.py,270,label_mapping,LABEL_MAP
+deep_learning_research/scripts/08_transformer_paired_comparison.py,316,label_mapping,LABEL_MAP
+deep_learning_research/scripts/08_transformer_paired_comparison.py,320,label_mapping,LABEL_MAP
+deep_learning_research/scripts/08_transformer_paired_comparison.py,56,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_bert_seed17.py,102,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/09_bert_seed17.py,21,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/09_bert_seed17.py,217,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/09_bert_seed17.py,22,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/09_bert_seed17.py,222,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_bert_seed17.py,225,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/09_bert_seed17.py,226,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/09_bert_seed17.py,229,checkpoint,"if not hasattr(model, ""gradient_checkpointing_enable""):"
+deep_learning_research/scripts/09_bert_seed17.py,231,checkpoint,"""Gradient checkpointing unavailable"""
+deep_learning_research/scripts/09_bert_seed17.py,234,checkpoint,model.gradient_checkpointing_enable()
+deep_learning_research/scripts/09_bert_seed17.py,242,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/09_bert_seed17.py,246,checkpoint,"print(""Gradient checkpointing: True"")"
+deep_learning_research/scripts/09_bert_seed17.py,253,label_mapping,LABEL_MAP
+deep_learning_research/scripts/09_bert_seed17.py,258,truncation,"truncation=True,"
+deep_learning_research/scripts/09_bert_seed17.py,259,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/09_bert_seed17.py,260,padding,padding=False
+deep_learning_research/scripts/09_bert_seed17.py,279,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/09_bert_seed17.py,431,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/09_bert_seed17.py,439,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/09_bert_seed17.py,44,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/09_bert_seed17.py,440,checkpoint,"CHECKPOINT,"
+deep_learning_research/scripts/09_bert_seed17.py,443,checkpoint,tokenizer.save_pretrained(CHECKPOINT)
+deep_learning_research/scripts/09_bert_seed17.py,454,checkpoint,# 4. Reload best checkpoint
+deep_learning_research/scripts/09_bert_seed17.py,46,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/09_bert_seed17.py,462,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_bert_seed17.py,463,checkpoint,CHECKPOINT
+deep_learning_research/scripts/09_bert_seed17.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/09_bert_seed17.py,503,evaluation,"""macro_f1"", ""nfr_precision"","
+deep_learning_research/scripts/09_bert_seed17.py,54,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/09_bert_seed17.py,541,max_length,"f""Max length: {MAX_LENGTH}"","
+deep_learning_research/scripts/09_bert_seed17.py,547,checkpoint,"""Gradient checkpointing: True"","
+deep_learning_research/scripts/09_bert_seed17.py,560,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/09_bert_seed17.py,581,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/09_bert_seed17.py,585,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/09_bert_seed17.py,590,checkpoint,"""gradient_checkpointing"": True,"
+deep_learning_research/scripts/09_bert_seed17.py,592,checkpoint,"""checkpoint"": str(CHECKPOINT),"
+deep_learning_research/scripts/09_bert_seed17.py,601,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/09_bert_seed17.py,610,checkpoint,"metadata_path, CHECKPOINT"
+deep_learning_research/scripts/09_bert_seed17.py,66,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_bert_seed17.py,68,checkpoint,"CHECKPOINT = CHECKPOINTS / ""09_bert_seed17_base_best"""
+deep_learning_research/scripts/09_bert_seed17.py,70,checkpoint,if CHECKPOINT.exists():
+deep_learning_research/scripts/09_bert_seed17.py,72,checkpoint,"f""Checkpoint already exists: {CHECKPOINT}"""
+deep_learning_research/scripts/09_bert_seed29.py,102,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/09_bert_seed29.py,21,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/09_bert_seed29.py,217,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/09_bert_seed29.py,22,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/09_bert_seed29.py,222,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_bert_seed29.py,225,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/09_bert_seed29.py,226,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/09_bert_seed29.py,229,checkpoint,"if not hasattr(model, ""gradient_checkpointing_enable""):"
+deep_learning_research/scripts/09_bert_seed29.py,231,checkpoint,"""Gradient checkpointing unavailable"""
+deep_learning_research/scripts/09_bert_seed29.py,234,checkpoint,model.gradient_checkpointing_enable()
+deep_learning_research/scripts/09_bert_seed29.py,242,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/09_bert_seed29.py,246,checkpoint,"print(""Gradient checkpointing: True"")"
+deep_learning_research/scripts/09_bert_seed29.py,253,label_mapping,LABEL_MAP
+deep_learning_research/scripts/09_bert_seed29.py,258,truncation,"truncation=True,"
+deep_learning_research/scripts/09_bert_seed29.py,259,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/09_bert_seed29.py,260,padding,padding=False
+deep_learning_research/scripts/09_bert_seed29.py,279,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/09_bert_seed29.py,431,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/09_bert_seed29.py,439,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/09_bert_seed29.py,44,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/09_bert_seed29.py,440,checkpoint,"CHECKPOINT,"
+deep_learning_research/scripts/09_bert_seed29.py,443,checkpoint,tokenizer.save_pretrained(CHECKPOINT)
+deep_learning_research/scripts/09_bert_seed29.py,454,checkpoint,# 4. Reload best checkpoint
+deep_learning_research/scripts/09_bert_seed29.py,46,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/09_bert_seed29.py,462,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_bert_seed29.py,463,checkpoint,CHECKPOINT
+deep_learning_research/scripts/09_bert_seed29.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/09_bert_seed29.py,503,evaluation,"""macro_f1"", ""nfr_precision"","
+deep_learning_research/scripts/09_bert_seed29.py,54,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/09_bert_seed29.py,541,max_length,"f""Max length: {MAX_LENGTH}"","
+deep_learning_research/scripts/09_bert_seed29.py,547,checkpoint,"""Gradient checkpointing: True"","
+deep_learning_research/scripts/09_bert_seed29.py,560,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/09_bert_seed29.py,581,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/09_bert_seed29.py,585,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/09_bert_seed29.py,590,checkpoint,"""gradient_checkpointing"": True,"
+deep_learning_research/scripts/09_bert_seed29.py,592,checkpoint,"""checkpoint"": str(CHECKPOINT),"
+deep_learning_research/scripts/09_bert_seed29.py,601,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/09_bert_seed29.py,610,checkpoint,"metadata_path, CHECKPOINT"
+deep_learning_research/scripts/09_bert_seed29.py,66,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_bert_seed29.py,68,checkpoint,"CHECKPOINT = CHECKPOINTS / ""09_bert_seed29_base_best"""
+deep_learning_research/scripts/09_bert_seed29.py,70,checkpoint,if CHECKPOINT.exists():
+deep_learning_research/scripts/09_bert_seed29.py,72,checkpoint,"f""Checkpoint already exists: {CHECKPOINT}"""
+deep_learning_research/scripts/09_distilbert_seed17.py,113,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/09_distilbert_seed17.py,229,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/09_distilbert_seed17.py,233,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/09_distilbert_seed17.py,238,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_distilbert_seed17.py,24,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/09_distilbert_seed17.py,241,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/09_distilbert_seed17.py,242,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/09_distilbert_seed17.py,25,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/09_distilbert_seed17.py,262,label_mapping,LABEL_MAP
+deep_learning_research/scripts/09_distilbert_seed17.py,267,truncation,"truncation=True,"
+deep_learning_research/scripts/09_distilbert_seed17.py,268,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/09_distilbert_seed17.py,269,padding,"padding=False,"
+deep_learning_research/scripts/09_distilbert_seed17.py,288,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/09_distilbert_seed17.py,289,padding,"padding=True,"
+deep_learning_research/scripts/09_distilbert_seed17.py,447,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/09_distilbert_seed17.py,455,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/09_distilbert_seed17.py,456,checkpoint,"CHECKPOINT_DIR,"
+deep_learning_research/scripts/09_distilbert_seed17.py,460,checkpoint,tokenizer.save_pretrained(
+deep_learning_research/scripts/09_distilbert_seed17.py,461,checkpoint,CHECKPOINT_DIR
+deep_learning_research/scripts/09_distilbert_seed17.py,474,checkpoint,# 5. Reload best checkpoint and evaluate
+deep_learning_research/scripts/09_distilbert_seed17.py,482,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_distilbert_seed17.py,483,checkpoint,CHECKPOINT_DIR
+deep_learning_research/scripts/09_distilbert_seed17.py,50,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/09_distilbert_seed17.py,52,checkpoint,"for folder in [TABLES, REPORTS, PREDS, CHECKPOINTS]:"
+deep_learning_research/scripts/09_distilbert_seed17.py,543,evaluation,"""macro_f1"","
+deep_learning_research/scripts/09_distilbert_seed17.py,55,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/09_distilbert_seed17.py,57,model,"MODEL_NAME = ""distilbert/distilbert-base-uncased"""
+deep_learning_research/scripts/09_distilbert_seed17.py,584,max_length,"f""Max sequence length: {MAX_LENGTH}"","
+deep_learning_research/scripts/09_distilbert_seed17.py,602,checkpoint,"""- Validation selects the checkpoint."","
+deep_learning_research/scripts/09_distilbert_seed17.py,61,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/09_distilbert_seed17.py,627,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/09_distilbert_seed17.py,633,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/09_distilbert_seed17.py,639,checkpoint,"""checkpoint"": str(CHECKPOINT_DIR),"
+deep_learning_research/scripts/09_distilbert_seed17.py,648,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/09_distilbert_seed17.py,660,checkpoint,"CHECKPOINT_DIR,"
+deep_learning_research/scripts/09_distilbert_seed17.py,74,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_distilbert_seed17.py,76,checkpoint,"CHECKPOINT_DIR = CHECKPOINTS / ""09_distilbert_seed17_best"""
+deep_learning_research/scripts/09_distilbert_seed17.py,78,checkpoint,if CHECKPOINT_DIR.exists():
+deep_learning_research/scripts/09_distilbert_seed17.py,80,checkpoint,"f""Checkpoint directory already exists: {CHECKPOINT_DIR}"""
+deep_learning_research/scripts/09_distilbert_seed29.py,113,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/09_distilbert_seed29.py,229,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/09_distilbert_seed29.py,233,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/09_distilbert_seed29.py,238,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_distilbert_seed29.py,24,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/09_distilbert_seed29.py,241,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/09_distilbert_seed29.py,242,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/09_distilbert_seed29.py,25,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/09_distilbert_seed29.py,262,label_mapping,LABEL_MAP
+deep_learning_research/scripts/09_distilbert_seed29.py,267,truncation,"truncation=True,"
+deep_learning_research/scripts/09_distilbert_seed29.py,268,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/09_distilbert_seed29.py,269,padding,"padding=False,"
+deep_learning_research/scripts/09_distilbert_seed29.py,288,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/09_distilbert_seed29.py,289,padding,"padding=True,"
+deep_learning_research/scripts/09_distilbert_seed29.py,447,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/09_distilbert_seed29.py,455,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/09_distilbert_seed29.py,456,checkpoint,"CHECKPOINT_DIR,"
+deep_learning_research/scripts/09_distilbert_seed29.py,460,checkpoint,tokenizer.save_pretrained(
+deep_learning_research/scripts/09_distilbert_seed29.py,461,checkpoint,CHECKPOINT_DIR
+deep_learning_research/scripts/09_distilbert_seed29.py,474,checkpoint,# 5. Reload best checkpoint and evaluate
+deep_learning_research/scripts/09_distilbert_seed29.py,482,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_distilbert_seed29.py,483,checkpoint,CHECKPOINT_DIR
+deep_learning_research/scripts/09_distilbert_seed29.py,50,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/09_distilbert_seed29.py,52,checkpoint,"for folder in [TABLES, REPORTS, PREDS, CHECKPOINTS]:"
+deep_learning_research/scripts/09_distilbert_seed29.py,543,evaluation,"""macro_f1"","
+deep_learning_research/scripts/09_distilbert_seed29.py,55,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/09_distilbert_seed29.py,57,model,"MODEL_NAME = ""distilbert/distilbert-base-uncased"""
+deep_learning_research/scripts/09_distilbert_seed29.py,584,max_length,"f""Max sequence length: {MAX_LENGTH}"","
+deep_learning_research/scripts/09_distilbert_seed29.py,602,checkpoint,"""- Validation selects the checkpoint."","
+deep_learning_research/scripts/09_distilbert_seed29.py,61,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/09_distilbert_seed29.py,627,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/09_distilbert_seed29.py,633,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/09_distilbert_seed29.py,639,checkpoint,"""checkpoint"": str(CHECKPOINT_DIR),"
+deep_learning_research/scripts/09_distilbert_seed29.py,648,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/09_distilbert_seed29.py,660,checkpoint,"CHECKPOINT_DIR,"
+deep_learning_research/scripts/09_distilbert_seed29.py,74,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_distilbert_seed29.py,76,checkpoint,"CHECKPOINT_DIR = CHECKPOINTS / ""09_distilbert_seed29_best"""
+deep_learning_research/scripts/09_distilbert_seed29.py,78,checkpoint,if CHECKPOINT_DIR.exists():
+deep_learning_research/scripts/09_distilbert_seed29.py,80,checkpoint,"f""Checkpoint directory already exists: {CHECKPOINT_DIR}"""
+deep_learning_research/scripts/09_roberta_seed17.py,102,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/09_roberta_seed17.py,21,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/09_roberta_seed17.py,217,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/09_roberta_seed17.py,22,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/09_roberta_seed17.py,222,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_roberta_seed17.py,225,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/09_roberta_seed17.py,226,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/09_roberta_seed17.py,229,checkpoint,"if not hasattr(model, ""gradient_checkpointing_enable""):"
+deep_learning_research/scripts/09_roberta_seed17.py,231,checkpoint,"""Gradient checkpointing unavailable"""
+deep_learning_research/scripts/09_roberta_seed17.py,234,checkpoint,model.gradient_checkpointing_enable()
+deep_learning_research/scripts/09_roberta_seed17.py,242,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/09_roberta_seed17.py,246,checkpoint,"print(""Gradient checkpointing: True"")"
+deep_learning_research/scripts/09_roberta_seed17.py,253,label_mapping,LABEL_MAP
+deep_learning_research/scripts/09_roberta_seed17.py,258,truncation,"truncation=True,"
+deep_learning_research/scripts/09_roberta_seed17.py,259,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/09_roberta_seed17.py,260,padding,padding=False
+deep_learning_research/scripts/09_roberta_seed17.py,284,truncation,"truncation=False,"
+deep_learning_research/scripts/09_roberta_seed17.py,285,padding,"padding=False,"
+deep_learning_research/scripts/09_roberta_seed17.py,293,truncation,"truncation=False,"
+deep_learning_research/scripts/09_roberta_seed17.py,294,padding,"padding=False,"
+deep_learning_research/scripts/09_roberta_seed17.py,304,max_length,sum(length > MAX_LENGTH for length in train_lengths)
+deep_learning_research/scripts/09_roberta_seed17.py,309,max_length,sum(length > MAX_LENGTH for length in val_lengths)
+deep_learning_research/scripts/09_roberta_seed17.py,319,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/09_roberta_seed17.py,44,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/09_roberta_seed17.py,46,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/09_roberta_seed17.py,471,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/09_roberta_seed17.py,479,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/09_roberta_seed17.py,480,checkpoint,"CHECKPOINT,"
+deep_learning_research/scripts/09_roberta_seed17.py,483,checkpoint,tokenizer.save_pretrained(CHECKPOINT)
+deep_learning_research/scripts/09_roberta_seed17.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/09_roberta_seed17.py,494,checkpoint,# 4. Reload best checkpoint
+deep_learning_research/scripts/09_roberta_seed17.py,502,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_roberta_seed17.py,503,checkpoint,CHECKPOINT
+deep_learning_research/scripts/09_roberta_seed17.py,54,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/09_roberta_seed17.py,543,evaluation,"""macro_f1"", ""nfr_precision"","
+deep_learning_research/scripts/09_roberta_seed17.py,581,max_length,"f""Max length: {MAX_LENGTH}"","
+deep_learning_research/scripts/09_roberta_seed17.py,587,checkpoint,"""Gradient checkpointing: True"","
+deep_learning_research/scripts/09_roberta_seed17.py,600,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/09_roberta_seed17.py,621,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/09_roberta_seed17.py,625,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/09_roberta_seed17.py,630,checkpoint,"""gradient_checkpointing"": True,"
+deep_learning_research/scripts/09_roberta_seed17.py,632,checkpoint,"""checkpoint"": str(CHECKPOINT),"
+deep_learning_research/scripts/09_roberta_seed17.py,641,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/09_roberta_seed17.py,650,checkpoint,"metadata_path, CHECKPOINT"
+deep_learning_research/scripts/09_roberta_seed17.py,66,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_roberta_seed17.py,68,checkpoint,"CHECKPOINT = CHECKPOINTS / ""09_roberta_seed17_base_best"""
+deep_learning_research/scripts/09_roberta_seed17.py,70,checkpoint,if CHECKPOINT.exists():
+deep_learning_research/scripts/09_roberta_seed17.py,72,checkpoint,"f""Checkpoint already exists: {CHECKPOINT}"""
+deep_learning_research/scripts/09_roberta_seed29.py,102,evaluation,"""macro_f1"": f1_score("
+deep_learning_research/scripts/09_roberta_seed29.py,21,tokenizer,"AutoTokenizer,"
+deep_learning_research/scripts/09_roberta_seed29.py,217,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+deep_learning_research/scripts/09_roberta_seed29.py,22,model,"AutoModelForSequenceClassification,"
+deep_learning_research/scripts/09_roberta_seed29.py,222,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_roberta_seed29.py,225,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},"
+deep_learning_research/scripts/09_roberta_seed29.py,226,label_mapping,"label2id=LABEL_MAP,"
+deep_learning_research/scripts/09_roberta_seed29.py,229,checkpoint,"if not hasattr(model, ""gradient_checkpointing_enable""):"
+deep_learning_research/scripts/09_roberta_seed29.py,231,checkpoint,"""Gradient checkpointing unavailable"""
+deep_learning_research/scripts/09_roberta_seed29.py,234,checkpoint,model.gradient_checkpointing_enable()
+deep_learning_research/scripts/09_roberta_seed29.py,242,max_length,"print(""Max length:"", MAX_LENGTH)"
+deep_learning_research/scripts/09_roberta_seed29.py,246,checkpoint,"print(""Gradient checkpointing: True"")"
+deep_learning_research/scripts/09_roberta_seed29.py,253,label_mapping,LABEL_MAP
+deep_learning_research/scripts/09_roberta_seed29.py,258,truncation,"truncation=True,"
+deep_learning_research/scripts/09_roberta_seed29.py,259,max_length,"max_length=MAX_LENGTH,"
+deep_learning_research/scripts/09_roberta_seed29.py,260,padding,padding=False
+deep_learning_research/scripts/09_roberta_seed29.py,284,truncation,"truncation=False,"
+deep_learning_research/scripts/09_roberta_seed29.py,285,padding,"padding=False,"
+deep_learning_research/scripts/09_roberta_seed29.py,293,truncation,"truncation=False,"
+deep_learning_research/scripts/09_roberta_seed29.py,294,padding,"padding=False,"
+deep_learning_research/scripts/09_roberta_seed29.py,304,max_length,sum(length > MAX_LENGTH for length in train_lengths)
+deep_learning_research/scripts/09_roberta_seed29.py,309,max_length,sum(length > MAX_LENGTH for length in val_lengths)
+deep_learning_research/scripts/09_roberta_seed29.py,319,tokenizer,"tokenizer=tokenizer,"
+deep_learning_research/scripts/09_roberta_seed29.py,44,checkpoint,"CHECKPOINTS = PROJECT / ""checkpoints"""
+deep_learning_research/scripts/09_roberta_seed29.py,46,checkpoint,"for folder in (TABLES, REPORTS, PREDS, CHECKPOINTS):"
+deep_learning_research/scripts/09_roberta_seed29.py,471,evaluation,"f""macro F1={val_metrics['macro_f1']:.4f}"""
+deep_learning_research/scripts/09_roberta_seed29.py,479,checkpoint,model.save_pretrained(
+deep_learning_research/scripts/09_roberta_seed29.py,480,checkpoint,"CHECKPOINT,"
+deep_learning_research/scripts/09_roberta_seed29.py,483,checkpoint,tokenizer.save_pretrained(CHECKPOINT)
+deep_learning_research/scripts/09_roberta_seed29.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/09_roberta_seed29.py,494,checkpoint,# 4. Reload best checkpoint
+deep_learning_research/scripts/09_roberta_seed29.py,502,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+deep_learning_research/scripts/09_roberta_seed29.py,503,checkpoint,CHECKPOINT
+deep_learning_research/scripts/09_roberta_seed29.py,54,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/09_roberta_seed29.py,543,evaluation,"""macro_f1"", ""nfr_precision"","
+deep_learning_research/scripts/09_roberta_seed29.py,581,max_length,"f""Max length: {MAX_LENGTH}"","
+deep_learning_research/scripts/09_roberta_seed29.py,587,checkpoint,"""Gradient checkpointing: True"","
+deep_learning_research/scripts/09_roberta_seed29.py,600,checkpoint,"""- Validation used for checkpoint selection."","
+deep_learning_research/scripts/09_roberta_seed29.py,621,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/09_roberta_seed29.py,625,training,"""learning_rate"": LR,"
+deep_learning_research/scripts/09_roberta_seed29.py,630,checkpoint,"""gradient_checkpointing"": True,"
+deep_learning_research/scripts/09_roberta_seed29.py,632,checkpoint,"""checkpoint"": str(CHECKPOINT),"
+deep_learning_research/scripts/09_roberta_seed29.py,641,checkpoint,"print(""Best checkpoint: SAVED"")"
+deep_learning_research/scripts/09_roberta_seed29.py,650,checkpoint,"metadata_path, CHECKPOINT"
+deep_learning_research/scripts/09_roberta_seed29.py,66,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/09_roberta_seed29.py,68,checkpoint,"CHECKPOINT = CHECKPOINTS / ""09_roberta_seed29_base_best"""
+deep_learning_research/scripts/09_roberta_seed29.py,70,checkpoint,if CHECKPOINT.exists():
+deep_learning_research/scripts/09_roberta_seed29.py,72,checkpoint,"f""Checkpoint already exists: {CHECKPOINT}"""
+deep_learning_research/scripts/09_transformer_multiseed.py,19,checkpoint,# Preserves existing checkpoints.
+deep_learning_research/scripts/09_transformer_multiseed.py,280,evaluation,"""macro_f1"": row[""macro_f1""],"
+deep_learning_research/scripts/09_transformer_multiseed.py,295,evaluation,"""macro_f1"","
+deep_learning_research/scripts/09_transformer_multiseed.py,343,evaluation,"""nfr_recall"", ""macro_f1"","
+deep_learning_research/scripts/09_transformer_multiseed.py,386,checkpoint,"""- Checkpoint selection uses validation NFR F1."","
+deep_learning_research/scripts/09_transformer_multiseed.py,396,checkpoint,"print(""Original seed-42 checkpoints: PRESERVED"")"
+deep_learning_research/scripts/10_multiseed_error_stability.py,170,label_mapping,LABEL_MAP
+deep_learning_research/scripts/10_multiseed_error_stability.py,177,label_mapping,LABEL_MAP
+deep_learning_research/scripts/10_multiseed_error_stability.py,365,label_mapping,].map(LABEL_MAP).to_numpy()
+deep_learning_research/scripts/10_multiseed_error_stability.py,369,label_mapping,].map(LABEL_MAP).to_numpy()
+deep_learning_research/scripts/10_multiseed_error_stability.py,373,label_mapping,].map(LABEL_MAP).to_numpy()
+deep_learning_research/scripts/10_multiseed_error_stability.py,62,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}"
+deep_learning_research/scripts/11_persistent_error_analysis.py,37,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/11_persistent_error_analysis.py,381,model,"""distilbert_seed42"","
+deep_learning_research/scripts/12_error_review_preparation.py,30,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/13_blind_review_preparation.py,19,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/14_annotation_review_validator.py,32,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/14_annotation_review_validator.py,97,preprocessing,# Normalize review-field formatting for validation only.
+deep_learning_research/scripts/15_annotation_comparison.py,75,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/16_annotation_disagreement_audit.py,44,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+deep_learning_research/scripts/17_research_consolidation.py,103,evaluation,"""macro_f1"","
+deep_learning_research/scripts/17_research_consolidation.py,14,checkpoint,# No model checkpoint modifications.
+deep_learning_research/scripts/17_research_consolidation.py,235,evaluation,"macro_f1_mean_check=(""macro_f1"", ""mean""),"
+deep_learning_research/scripts/17_research_consolidation.py,425,checkpoint,"""Final seed/checkpoint rule: NOT FROZEN"","
+deep_learning_research/scripts/17_research_consolidation.py,440,checkpoint,"""2. Record selected model and checkpoint SHA256."","
+deep_learning_research/scripts/18_freeze_final_model.py,106,checkpoint,"CHECKPOINT.is_dir(),"
+deep_learning_research/scripts/18_freeze_final_model.py,107,checkpoint,"f""Missing checkpoint directory: {CHECKPOINT}"","
+deep_learning_research/scripts/18_freeze_final_model.py,12,checkpoint,# SCRIPT 18: FINAL MODEL SELECTION AND CHECKPOINT FREEZE
+deep_learning_research/scripts/18_freeze_final_model.py,122,checkpoint,# 2. Verify checkpoint structure
+deep_learning_research/scripts/18_freeze_final_model.py,125,checkpoint,"config_path = CHECKPOINT / ""config.json"""
+deep_learning_research/scripts/18_freeze_final_model.py,133,checkpoint,"CHECKPOINT / ""model.safetensors"","
+deep_learning_research/scripts/18_freeze_final_model.py,134,checkpoint,"CHECKPOINT / ""pytorch_model.bin"","
+deep_learning_research/scripts/18_freeze_final_model.py,142,checkpoint,# Also support an explicitly indexed sharded checkpoint.
+deep_learning_research/scripts/18_freeze_final_model.py,144,checkpoint,"CHECKPOINT / ""model.safetensors.index.json"","
+deep_learning_research/scripts/18_freeze_final_model.py,145,checkpoint,"CHECKPOINT / ""pytorch_model.bin.index.json"","
+deep_learning_research/scripts/18_freeze_final_model.py,166,checkpoint,"f""Unexpected checkpoint model type: {model_type}"","
+deep_learning_research/scripts/18_freeze_final_model.py,169,checkpoint,# Check mapping if checkpoint declares it.
+deep_learning_research/scripts/18_freeze_final_model.py,17,checkpoint,# Deployment checkpoint: original seed-42 checkpoint
+deep_learning_research/scripts/18_freeze_final_model.py,170,label_mapping,"label2id = config.get(""label2id"")"
+deep_learning_research/scripts/18_freeze_final_model.py,172,label_mapping,"if isinstance(label2id, dict):"
+deep_learning_research/scripts/18_freeze_final_model.py,173,label_mapping,"if ""FR"" in label2id or ""NFR"" in label2id:"
+deep_learning_research/scripts/18_freeze_final_model.py,175,label_mapping,"label2id.get(""FR"") == 0"
+deep_learning_research/scripts/18_freeze_final_model.py,176,label_mapping,"and label2id.get(""NFR"") == 1,"
+deep_learning_research/scripts/18_freeze_final_model.py,180,checkpoint,inventory = checkpoint_inventory(CHECKPOINT)
+deep_learning_research/scripts/18_freeze_final_model.py,21,evaluation,# NO new inference.
+deep_learning_research/scripts/18_freeze_final_model.py,27,checkpoint,"CHECKPOINT = PROJECT / ""checkpoints/05_distilbert_best"""
+deep_learning_research/scripts/18_freeze_final_model.py,336,checkpoint,"""checkpoint_directory"": str(CHECKPOINT),"
+deep_learning_research/scripts/18_freeze_final_model.py,337,checkpoint,"""checkpoint_files"": inventory,"
+deep_learning_research/scripts/18_freeze_final_model.py,339,checkpoint,"""tokenizer_checkpoint"": ("
+deep_learning_research/scripts/18_freeze_final_model.py,340,model,"""distilbert/distilbert-base-uncased"""
+deep_learning_research/scripts/18_freeze_final_model.py,342,max_length,"""max_length"": MAX_LENGTH,"
+deep_learning_research/scripts/18_freeze_final_model.py,355,checkpoint,"""Original seed-42 checkpoint used to avoid """
+deep_learning_research/scripts/18_freeze_final_model.py,402,checkpoint,"""Selected checkpoint: original seed 42"","
+deep_learning_research/scripts/18_freeze_final_model.py,403,checkpoint,"f""Checkpoint: {CHECKPOINT}"","
+deep_learning_research/scripts/18_freeze_final_model.py,408,evaluation,"""Inference configuration:"","
+deep_learning_research/scripts/18_freeze_final_model.py,409,checkpoint,"f""Tokenizer: {freeze['tokenizer_checkpoint']}"","
+deep_learning_research/scripts/18_freeze_final_model.py,410,max_length,"f""Maximum length: {MAX_LENGTH}"","
+deep_learning_research/scripts/18_freeze_final_model.py,415,checkpoint,"""Checkpoint files hashed: """
+deep_learning_research/scripts/18_freeze_final_model.py,444,checkpoint,"print(""Checkpoint:"", CHECKPOINT)"
+deep_learning_research/scripts/18_freeze_final_model.py,446,checkpoint,"print(""Checkpoint files hashed:"", len(inventory))"
+deep_learning_research/scripts/18_freeze_final_model.py,51,max_length,MAX_LENGTH = 96
+deep_learning_research/scripts/18_freeze_final_model.py,74,checkpoint,def checkpoint_inventory(directory):
+deep_learning_research/scripts/18_freeze_final_model.py,80,checkpoint,"require(files, ""Checkpoint directory contains no files"")"
+deep_learning_research/scripts/18_freeze_final_model.py,95,checkpoint,"print(""SCRIPT 18: FINAL MODEL SELECTION AND CHECKPOINT FREEZE"")"
+final_model/README.md,102,tokenizer|checkpoint,├── model/                    # Final checkpoint and tokenizer (local; Git-ignored)
+final_model/README.md,136,evaluation|checkpoint,"The project `.gitignore` intentionally excludes `model/`, `logs/`, and `outputs/predictions/`. Thus, **cloning the repository alone is insufficient to rerun model inference** or recreate every checksum-verified artifact. The full checkpoint and original input data must be obtained separately under their applicable sharing terms. The included figures, aggregate tables, and reports document the completed evaluation."
+final_model/README.md,14,checkpoint,| Validation | 489 | 239 | 728 | Development and checkpoint selection |
+final_model/README.md,22,checkpoint,"DistilBERT was selected based on **validation evidence**, including comparison across three random seeds (42, 17, and 29). The original **seed-42** checkpoint was frozen rather than selecting whichever seed produced the highest validation score. The held-out test set was not used for model choice or threshold tuning."
+final_model/README.md,26,model,| Architecture | DistilBERT (`distilbert/distilbert-base-uncased`) |
+final_model/README.md,27,model|checkpoint,| Checkpoint | `model/distilbert_seed42/` (copied from the selected training checkpoint) |
+final_model/README.md,3,checkpoint,"This folder contains the **frozen final model evaluation** for a thesis on automated classification of software requirements as **Functional Requirements (FR)** or **Non-Functional Requirements (NFR)**. It documents the selected DistilBERT checkpoint, the one-time held-out test evaluation, final figures, reports, and integrity-verified research archive."
+final_model/README.md,34,evaluation,| Final inference policy | One held-out test evaluation; no post-test tuning |
+final_model/README.md,5,checkpoint,"> **Scope:** Model training, architecture comparisons, and checkpoint selection were completed in [`../deep_learning_research/`](../deep_learning_research/). This folder does **not** retrain or reselect the model."
+final_model/README.md,87,evaluation,| Script | Purpose | Training or new inference? |
+final_model/README.md,89,checkpoint,"| [`00_verify_final_model.py`](scripts/00_verify_final_model.py) | Check frozen checkpoint and tokenizer hashes, model configuration, and local loadability | No training; model load only |"
+final_model/README.md,90,evaluation,| [`01_evaluate_final_model.py`](scripts/01_evaluate_final_model.py) | Run the **single planned** held-out test inference and save metrics/predictions | **One test inference** |
+final_model/code_outputs_final_model.txt,100,evaluation,Inference completed: 400/727
+final_model/code_outputs_final_model.txt,101,evaluation,Inference completed: 480/727
+final_model/code_outputs_final_model.txt,102,evaluation,Inference completed: 560/727
+final_model/code_outputs_final_model.txt,103,evaluation,Inference completed: 640/727
+final_model/code_outputs_final_model.txt,104,evaluation,Inference completed: 720/727
+final_model/code_outputs_final_model.txt,105,evaluation,Inference completed: 727/727
+final_model/code_outputs_final_model.txt,15,checkpoint,STEP 2: CHECKPOINT INTEGRITY
+final_model/code_outputs_final_model.txt,16,checkpoint,Checkpoint files: 4
+final_model/code_outputs_final_model.txt,163,evaluation,New inference: NO
+final_model/code_outputs_final_model.txt,184,evaluation,New inference: NO
+final_model/code_outputs_final_model.txt,189,evaluation,macro_f1: 0.8804
+final_model/code_outputs_final_model.txt,20,evaluation,STEP 3: INFERENCE CONFIGURATION
+final_model/code_outputs_final_model.txt,201,evaluation,Test inference: NO
+final_model/code_outputs_final_model.txt,223,checkpoint,Checkpoint hashes: PASS
+final_model/code_outputs_final_model.txt,23,model,Tokenizer: distilbert/distilbert-base-uncased
+final_model/code_outputs_final_model.txt,235,evaluation,Inference: NO
+final_model/code_outputs_final_model.txt,31,checkpoint,Tokenizer source: COPIED_CHECKPOINT
+final_model/code_outputs_final_model.txt,41,evaluation,Inference mode: EVAL
+final_model/code_outputs_final_model.txt,48,checkpoint,Checkpoint integrity: PASS
+final_model/code_outputs_final_model.txt,95,evaluation,STEP 6: FINAL TEST INFERENCE
+final_model/code_outputs_final_model.txt,96,evaluation,Inference completed: 80/727
+final_model/code_outputs_final_model.txt,97,evaluation,Inference completed: 160/727
+final_model/code_outputs_final_model.txt,98,evaluation,Inference completed: 240/727
+final_model/code_outputs_final_model.txt,99,evaluation,Inference completed: 320/727
+final_model/configs/18_final_model_freeze.json,16,checkpoint,"""relative_path"": ""model.safetensors"","
+final_model/configs/18_final_model_freeze.json,31,model|checkpoint,"""tokenizer_checkpoint"": ""distilbert/distilbert-base-uncased"","
+final_model/configs/18_final_model_freeze.json,32,max_length,"""max_length"": 96,"
+final_model/configs/18_final_model_freeze.json,40,checkpoint,"""model_selection_rule"": ""Architecture chosen using highest mean validation NFR F1 over seeds 42, 17, and 29. Original seed-42 checkpoint used to avoid selecting a random seed by maximum validation score."","
+final_model/configs/18_final_model_freeze.json,8,checkpoint,"""checkpoint_directory"": ""/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best"","
+final_model/configs/18_final_model_freeze.json,9,checkpoint,"""checkpoint_files"": ["
+final_model/outputs/reports/00_model_integrity.json,10,checkpoint,"""checkpoint_files"": ["
+final_model/outputs/reports/00_model_integrity.json,17,checkpoint,"""relative_path"": ""model.safetensors"","
+final_model/outputs/reports/00_model_integrity.json,32,checkpoint,"""checkpoint_sha256_verified"": true,"
+final_model/outputs/reports/00_model_integrity.json,34,checkpoint,"""tokenizer_source"": ""COPIED_CHECKPOINT"","
+final_model/outputs/reports/00_model_integrity.json,47,max_length,"""max_length"": 96,"
+final_model/outputs/reports/00_model_integrity.json,8,model|checkpoint,"""checkpoint_directory"": ""/home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42"","
+final_model/outputs/reports/00_model_integrity.json,9,checkpoint,"""checkpoint_file_count"": 4,"
+final_model/outputs/reports/00_model_integrity_report.txt,12,checkpoint,CHECKPOINT INTEGRITY
+final_model/outputs/reports/00_model_integrity_report.txt,13,checkpoint,Checkpoint files verified: 4
+final_model/outputs/reports/00_model_integrity_report.txt,17,checkpoint,Source: COPIED_CHECKPOINT
+final_model/outputs/reports/00_model_integrity_report.txt,21,evaluation,INFERENCE CONFIGURATION
+final_model/outputs/reports/00_model_integrity_report.txt,38,checkpoint,The frozen checkpoint remains unchanged.
+final_model/outputs/reports/00_model_integrity_report.txt,9,model|checkpoint,Checkpoint: /home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42
+final_model/outputs/reports/01_final_test_metrics.json,10,checkpoint,"""checkpoint_integrity"": ""VERIFIED"","
+final_model/outputs/reports/01_final_test_metrics.json,13,max_length,"""max_length"": 96,"
+final_model/outputs/reports/01_final_test_metrics.json,28,evaluation,"""macro_f1"": 0.8804276315789473,"
+final_model/outputs/reports/01_final_test_metrics.json,9,model|checkpoint,"""model_checkpoint"": ""/home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42"","
+final_model/outputs/reports/01_final_test_report.txt,22,evaluation,macro_f1: 0.880428
+final_model/outputs/reports/01_final_test_report.txt,49,checkpoint,Original checkpoint verified: YES
+final_model/outputs/reports/01_final_test_report.txt,9,checkpoint,Checkpoint: FROZEN
+final_model/outputs/reports/02_figure_generation_report.txt,25,evaluation,No retraining or repeated model inference performed.
+final_model/outputs/reports/03_final_evaluation_full_report.txt,122,checkpoint,Selected checkpoint: SHA256 verified
+final_model/outputs/reports/03_final_evaluation_full_report.txt,127,evaluation,No additional test inference performed by
+final_model/outputs/reports/03_final_evaluation_full_report.txt,22,model,Pretrained model: distilbert/distilbert-base-uncased
+final_model/outputs/reports/03_final_evaluation_full_report.txt,23,checkpoint,Checkpoint: original seed 42
+final_model/outputs/reports/03_final_evaluation_full_report.txt,35,checkpoint,The original seed-42 checkpoint was selected
+final_model/outputs/reports/03_final_evaluation_full_report.txt,49,evaluation,macro_f1: 0.880428
+final_model/outputs/reports/03_final_evaluation_full_report.txt,70,evaluation,macro_f1            0.89400    0.880428              -0.013572
+final_model/outputs/reports/04_archive_integrity_report.txt,10,checkpoint,Frozen checkpoint: VERIFIED
+final_model/outputs/reports/04_archive_integrity_report.txt,26,evaluation,Additional inference: NO
+final_model/outputs/reports/04_final_research_archive.json,26,model,"""relative_path"": ""model/distilbert_seed42/config.json"","
+final_model/outputs/reports/04_final_research_archive.json,31,model|checkpoint,"""relative_path"": ""model/distilbert_seed42/model.safetensors"","
+final_model/outputs/reports/04_final_research_archive.json,36,model,"""relative_path"": ""model/distilbert_seed42/tokenizer.json"","
+final_model/outputs/reports/04_final_research_archive.json,41,model,"""relative_path"": ""model/distilbert_seed42/tokenizer_config.json"","
+final_model/outputs/reports/04_final_research_archive.json,9,checkpoint,"""checkpoint_frozen"": true,"
+final_model/outputs/reports/18_final_model_selection_report.txt,12,evaluation,Inference configuration:
+final_model/outputs/reports/18_final_model_selection_report.txt,13,model,Tokenizer: distilbert/distilbert-base-uncased
+final_model/outputs/reports/18_final_model_selection_report.txt,19,checkpoint,Checkpoint files hashed: 4
+final_model/outputs/reports/18_final_model_selection_report.txt,22,checkpoint,"Architecture chosen using highest mean validation NFR F1 over seeds 42, 17, and 29. Original seed-42 checkpoint used to avoid selecting a random seed by maximum validation score."
+final_model/outputs/reports/18_final_model_selection_report.txt,6,checkpoint,Selected checkpoint: original seed 42
+final_model/outputs/reports/18_final_model_selection_report.txt,7,checkpoint,Checkpoint: /home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/checkpoints/05_distilbert_best
+final_model/scripts/00_verify_final_model.py,100,checkpoint,"""Frozen checkpoint inventory is missing"","
+final_model/scripts/00_verify_final_model.py,114,checkpoint,"f""Missing frozen checkpoint file: {name}"","
+final_model/scripts/00_verify_final_model.py,12,tokenizer,"AutoTokenizer,"
+final_model/scripts/00_verify_final_model.py,13,model,"AutoModelForSequenceClassification,"
+final_model/scripts/00_verify_final_model.py,138,checkpoint,"""Copied checkpoint file inventory differs """
+final_model/scripts/00_verify_final_model.py,195,checkpoint,"freeze.get(""checkpoint_directory"")"
+final_model/scripts/00_verify_final_model.py,197,checkpoint,"""Unexpected original checkpoint provenance"","
+final_model/scripts/00_verify_final_model.py,206,checkpoint,# STEP 2. Verify all frozen checkpoint hashes
+final_model/scripts/00_verify_final_model.py,209,checkpoint,"print(""\nSTEP 2: CHECKPOINT INTEGRITY"")"
+final_model/scripts/00_verify_final_model.py,211,checkpoint,inventory = verify_checkpoint_hashes(freeze)
+final_model/scripts/00_verify_final_model.py,213,checkpoint,"print(""Checkpoint files:"", len(inventory))"
+final_model/scripts/00_verify_final_model.py,218,evaluation,# STEP 3. Verify inference configuration
+final_model/scripts/00_verify_final_model.py,221,evaluation,"print(""\nSTEP 3: INFERENCE CONFIGURATION"")"
+final_model/scripts/00_verify_final_model.py,224,max_length,"int(freeze[""max_length""]) == EXPECTED_MAX_LENGTH,"
+final_model/scripts/00_verify_final_model.py,229,checkpoint,"freeze[""tokenizer_checkpoint""] == EXPECTED_TOKENIZER,"
+final_model/scripts/00_verify_final_model.py,261,checkpoint,config = AutoConfig.from_pretrained(
+final_model/scripts/00_verify_final_model.py,27,checkpoint,# 2. Copied checkpoint SHA256 hashes
+final_model/scripts/00_verify_final_model.py,276,checkpoint,"# Verify explicit checkpoint label declarations,"
+final_model/scripts/00_verify_final_model.py,278,label_mapping,"label2id = getattr(config, ""label2id"", {})"
+final_model/scripts/00_verify_final_model.py,280,label_mapping,"if ""FR"" in label2id or ""NFR"" in label2id:"
+final_model/scripts/00_verify_final_model.py,282,label_mapping,"label2id.get(""FR"") == 0"
+final_model/scripts/00_verify_final_model.py,283,label_mapping,"and label2id.get(""NFR"") == 1,"
+final_model/scripts/00_verify_final_model.py,284,checkpoint,"""Checkpoint label mapping mismatch"","
+final_model/scripts/00_verify_final_model.py,304,checkpoint,# checkpoint to preserve its original file hashes.
+final_model/scripts/00_verify_final_model.py,311,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+final_model/scripts/00_verify_final_model.py,321,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+final_model/scripts/00_verify_final_model.py,326,checkpoint,"tokenizer_source = ""COPIED_CHECKPOINT"""
+final_model/scripts/00_verify_final_model.py,330,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+final_model/scripts/00_verify_final_model.py,342,checkpoint,tokenizer.save_pretrained(str(TOKENIZER_DIR))
+final_model/scripts/00_verify_final_model.py,347,tokenizer|checkpoint,packaged_tokenizer = AutoTokenizer.from_pretrained(
+final_model/scripts/00_verify_final_model.py,359,truncation,"truncation=True,"
+final_model/scripts/00_verify_final_model.py,360,max_length,"max_length=EXPECTED_MAX_LENGTH,"
+final_model/scripts/00_verify_final_model.py,361,padding,"padding=False,"
+final_model/scripts/00_verify_final_model.py,391,evaluation,# STEP 5. Load model without test inference
+final_model/scripts/00_verify_final_model.py,396,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+final_model/scripts/00_verify_final_model.py,42,model,"MODEL_DIR = ROOT / ""model"" / ""distilbert_seed42"""
+final_model/scripts/00_verify_final_model.py,434,evaluation,"print(""Inference mode: EVAL"")"
+final_model/scripts/00_verify_final_model.py,457,checkpoint,"""checkpoint_directory"": str(MODEL_DIR),"
+final_model/scripts/00_verify_final_model.py,458,checkpoint,"""checkpoint_file_count"": len(inventory),"
+final_model/scripts/00_verify_final_model.py,459,checkpoint,"""checkpoint_files"": inventory,"
+final_model/scripts/00_verify_final_model.py,461,checkpoint,"""checkpoint_sha256_verified"": True,"
+final_model/scripts/00_verify_final_model.py,467,max_length,"""max_length"": EXPECTED_MAX_LENGTH,"
+final_model/scripts/00_verify_final_model.py,498,checkpoint,"f""Checkpoint: {MODEL_DIR}"","
+final_model/scripts/00_verify_final_model.py,501,checkpoint,"""CHECKPOINT INTEGRITY"","
+final_model/scripts/00_verify_final_model.py,502,checkpoint,"f""Checkpoint files verified: {len(inventory)}"","
+final_model/scripts/00_verify_final_model.py,510,evaluation,"""INFERENCE CONFIGURATION"","
+final_model/scripts/00_verify_final_model.py,527,checkpoint,"""The frozen checkpoint remains unchanged."","
+final_model/scripts/00_verify_final_model.py,540,checkpoint,"print(""Checkpoint integrity: PASS"")"
+final_model/scripts/00_verify_final_model.py,55,checkpoint,"/ ""checkpoints"" / ""05_distilbert_best"""
+final_model/scripts/00_verify_final_model.py,64,model,"""distilbert/distilbert-base-uncased"""
+final_model/scripts/00_verify_final_model.py,94,checkpoint,def verify_checkpoint_hashes(freeze):
+final_model/scripts/00_verify_final_model.py,95,checkpoint,"expected_files = freeze.get(""checkpoint_files"")"
+final_model/scripts/01_evaluate_final_model.py,103,max_length,MAX_LENGTH = 96
+final_model/scripts/01_evaluate_final_model.py,13,tokenizer,"AutoTokenizer,"
+final_model/scripts/01_evaluate_final_model.py,14,model,"AutoModelForSequenceClassification,"
+final_model/scripts/01_evaluate_final_model.py,24,evaluation,"classification_report,"
+final_model/scripts/01_evaluate_final_model.py,252,max_length,"int(freeze.get(""max_length"")) == MAX_LENGTH,"
+final_model/scripts/01_evaluate_final_model.py,282,checkpoint,"integrity.get(""checkpoint_sha256_verified"") is True,"
+final_model/scripts/01_evaluate_final_model.py,283,checkpoint,"""Checkpoint integrity not confirmed"","
+final_model/scripts/01_evaluate_final_model.py,306,checkpoint,"freeze[""checkpoint_files""],"
+final_model/scripts/01_evaluate_final_model.py,43,checkpoint,# No checkpoint selection.
+final_model/scripts/01_evaluate_final_model.py,466,tokenizer|checkpoint,tokenizer = AutoTokenizer.from_pretrained(
+final_model/scripts/01_evaluate_final_model.py,471,model|checkpoint,model = AutoModelForSequenceClassification.from_pretrained(
+final_model/scripts/01_evaluate_final_model.py,494,evaluation,# 6. Frozen inference
+final_model/scripts/01_evaluate_final_model.py,497,evaluation,"print(""\nSTEP 6: FINAL TEST INFERENCE"")"
+final_model/scripts/01_evaluate_final_model.py,513,padding,"padding=True,"
+final_model/scripts/01_evaluate_final_model.py,514,truncation,"truncation=True,"
+final_model/scripts/01_evaluate_final_model.py,515,max_length,"max_length=MAX_LENGTH,"
+final_model/scripts/01_evaluate_final_model.py,52,model,"MODEL_DIR = ROOT / ""model"" / ""distilbert_seed42"""
+final_model/scripts/01_evaluate_final_model.py,545,evaluation,"f""Inference completed: """
+final_model/scripts/01_evaluate_final_model.py,556,evaluation,"""Incomplete inference results"","
+final_model/scripts/01_evaluate_final_model.py,617,evaluation,macro_f1 = f1_score(
+final_model/scripts/01_evaluate_final_model.py,652,evaluation,"""macro_f1"": float(macro_f1),"
+final_model/scripts/01_evaluate_final_model.py,667,evaluation,"print(f""Macro F1:          {macro_f1:.4f}"")"
+final_model/scripts/01_evaluate_final_model.py,719,evaluation,class_report = classification_report(
+final_model/scripts/01_evaluate_final_model.py,759,checkpoint,"""model_checkpoint"": str(MODEL_DIR),"
+final_model/scripts/01_evaluate_final_model.py,760,checkpoint,"""checkpoint_integrity"": ""VERIFIED"","
+final_model/scripts/01_evaluate_final_model.py,765,max_length,"""max_length"": MAX_LENGTH,"
+final_model/scripts/01_evaluate_final_model.py,819,checkpoint,"""Checkpoint: FROZEN"","
+final_model/scripts/01_evaluate_final_model.py,838,evaluation,classification_report(
+final_model/scripts/01_evaluate_final_model.py,851,checkpoint,"""Original checkpoint verified: YES"","
+final_model/scripts/01_evaluate_final_model.py,97,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+final_model/scripts/02_generate_final_figures.py,225,evaluation,"""No retraining or repeated model inference performed."","
+final_model/scripts/02_generate_final_figures.py,242,evaluation,"print(""New inference: NO"")"
+final_model/scripts/03_final_evaluation_report.py,201,evaluation,"""macro_f1"": f1_score(y, p, average=""macro""),"
+final_model/scripts/03_final_evaluation_report.py,238,evaluation,"""macro_f1"": 0.8940,"
+final_model/scripts/03_final_evaluation_report.py,25,evaluation,# No model loading or inference.
+final_model/scripts/03_final_evaluation_report.py,343,model,"""Pretrained model: distilbert/distilbert-base-uncased"","
+final_model/scripts/03_final_evaluation_report.py,344,checkpoint,"""Checkpoint: original seed 42"","
+final_model/scripts/03_final_evaluation_report.py,356,checkpoint,"""The original seed-42 checkpoint was selected"","
+final_model/scripts/03_final_evaluation_report.py,429,checkpoint,"""Selected checkpoint: SHA256 verified"","
+final_model/scripts/03_final_evaluation_report.py,434,evaluation,"""No additional test inference performed by"","
+final_model/scripts/03_final_evaluation_report.py,494,evaluation,"print(""New inference: NO"")"
+final_model/scripts/03_final_evaluation_report.py,504,evaluation,"print(""Test inference: NO"")"
+final_model/scripts/04_finalize_research_archive.py,12,evaluation,# No training or inference.
+final_model/scripts/04_finalize_research_archive.py,142,checkpoint,# 2. Verify frozen checkpoint hashes
+final_model/scripts/04_finalize_research_archive.py,145,checkpoint,"for record in freeze[""checkpoint_files""]:"
+final_model/scripts/04_finalize_research_archive.py,148,checkpoint,"require(file.is_file(), f""Missing checkpoint file: {file}"")"
+final_model/scripts/04_finalize_research_archive.py,152,checkpoint,"f""Checkpoint size mismatch: {file}"","
+final_model/scripts/04_finalize_research_archive.py,157,checkpoint,"f""Checkpoint SHA256 mismatch: {file}"","
+final_model/scripts/04_finalize_research_archive.py,19,model,"MODEL = ROOT / ""model/distilbert_seed42"""
+final_model/scripts/04_finalize_research_archive.py,193,checkpoint,"print(""Checkpoint hashes: PASS"")"
+final_model/scripts/04_finalize_research_archive.py,234,checkpoint,"""checkpoint_frozen"": True,"
+final_model/scripts/04_finalize_research_archive.py,257,checkpoint,"""Frozen checkpoint: VERIFIED"","
+final_model/scripts/04_finalize_research_archive.py,273,evaluation,"""Additional inference: NO"","
+final_model/scripts/04_finalize_research_archive.py,294,evaluation,"print(""Inference: NO"")"
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,148,preprocessing,sublinear_tf=True; lowercase=True; strip_accents='unicode';
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,156,preprocessing,"Combined representation: horizontally concatenated word + char_wb TF-IDF, then L2 normalization."
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,178,training,"T03  HistGradientBoosting            max_iter=150, max_leaf_nodes=15, learning_rate=0.05,"
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,195,evaluation,MODEL                                  ACC     BAL_ACC   MACRO_F1  NFR_PREC  NFR_REC  NFR_F1    FP   FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,259,evaluation,MODEL/OBJECTIVE                           THRESH  NFR_PREC  NFR_REC  NFR_F1  MACRO_F1  BAL_ACC  FP   FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,334,evaluation,OBJECTIVE          MODEL              THRESH  NFR_PREC  NFR_REC  NFR_F1  MACRO_F1  BAL_ACC  FP  FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,372,evaluation,MODEL                  ACC     BAL_ACC  MACRO_F1  NFR_PREC  NFR_REC  NFR_F1  AP      ROC_AUC FP FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,451,evaluation,MODEL                  ACC     BAL_ACC MACRO_F1 NFR_PREC NFR_REC NFR_F1 AP      ROC_AUC FP FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,489,evaluation,MODEL                    ACC     BAL_ACC MACRO_F1 NFR_PREC NFR_REC NFR_F1 AP      ROC_AUC FP FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,530,evaluation,MODEL                      ACC     BAL_ACC MACRO_F1 NFR_PREC NFR_REC NFR_F1 AP      ROC_AUC FP FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,601,evaluation,MODEL                       ACC     BAL_ACC MACRO_F1 NFR_PREC NFR_REC NFR_F1 AP      ROC_AUC FP FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,663,evaluation,MODEL                         ACC     BAL_ACC  MACRO_F1  NFR_PREC  NFR_REC  NFR_F1  AP      ROC_AUC  FP  FN
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,782,truncation|checkpoint,"- Record pretrained checkpoint, tokenizer, max length, truncation, learning rate, batch size,"
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,783,checkpoint,"effective batch size, epochs, seeds, checkpoint choice and hardware for neural experiments."
+research_modeling/Docs/RESEARCH_MODELING_FULL_REPORT.txt,849,checkpoint,checkpoints/
+research_modeling/code_outputs_research_modeling.txt,152,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/code_outputs_research_modeling.txt,157,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/code_outputs_research_modeling.txt,162,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/code_outputs_research_modeling.txt,224,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/code_outputs_research_modeling.txt,229,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/code_outputs_research_modeling.txt,263,evaluation,objective                          model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/code_outputs_research_modeling.txt,332,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/code_outputs_research_modeling.txt,375,evaluation,"b02 {'nfr_f1': 0.8086785009861933, 'nfr_recall': 0.8577405857740585, 'macro_f1': 0.8532328226743401}"
+research_modeling/code_outputs_research_modeling.txt,376,evaluation,"s01 {'nfr_f1': 0.8400852878464818, 'nfr_recall': 0.8242677824267782, 'macro_f1': 0.8820487229505966}"
+research_modeling/code_outputs_research_modeling.txt,377,evaluation,"s02 {'nfr_f1': 0.8421052631578947, 'nfr_recall': 0.8702928870292888, 'macro_f1': 0.8805120910384068}"
+research_modeling/code_outputs_research_modeling.txt,385,evaluation,"macro_f1 difference: 0.0273 95% bootstrap CI: (0.0105, 0.0441)"
+research_modeling/code_outputs_research_modeling.txt,393,evaluation,"macro_f1 difference: 0.0288 95% bootstrap CI: (0.0091, 0.0494)"
+research_modeling/code_outputs_research_modeling.txt,401,evaluation,"macro_f1 difference: -0.0015 95% bootstrap CI: (-0.0167, 0.0139)"
+research_modeling/code_outputs_research_modeling.txt,471,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/code_outputs_research_modeling.txt,577,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/code_outputs_research_modeling.txt,655,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/code_outputs_research_modeling.txt,71,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn
+research_modeling/code_outputs_research_modeling.txt,772,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/code_outputs_research_modeling.txt,831,evaluation,validation_rank                          model  nfr_f1  nfr_recall  macro_f1  balanced_accuracy  mean_nfr_f1
+research_modeling/outputs/reports/57_d2_baseline_report.txt,14,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  fp  fn
+research_modeling/outputs/reports/59_d2_threshold_analysis.txt,13,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/outputs/reports/59_d2_threshold_analysis.txt,18,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/outputs/reports/59_d2_threshold_analysis.txt,8,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/outputs/reports/60_d2_grouped_cv_report.txt,16,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/outputs/reports/60_d2_grouped_cv_report.txt,21,evaluation,model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/outputs/reports/61_d2_oof_threshold_validation.txt,10,evaluation,objective                          model  threshold  nfr_precision  nfr_recall  nfr_f1  macro_f1  balanced_accuracy  fp  fn
+research_modeling/outputs/reports/62_d2_svm_baseline_report.txt,16,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/outputs/reports/64_d2_ml_baseline_report.txt,17,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/outputs/reports/65_d2_rbf_baseline_report.txt,15,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/outputs/reports/66_d2_feature_experiment.txt,23,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/outputs/reports/68_d2_tree_baseline_report.txt,15,evaluation,model  accuracy  balanced_accuracy  macro_f1  nfr_precision  nfr_recall  nfr_f1  average_precision  roc_auc  fp  fn
+research_modeling/outputs/reports/69_d2_classical_ml_summary.txt,17,evaluation,validation_rank                          model  nfr_f1  nfr_recall  macro_f1  balanced_accuracy  mean_nfr_f1
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,107,text_column,"text_col = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,14,evaluation,"classification_report,"
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,141,label_mapping,"label_map = {""FR"": 0, ""NFR"": 1}"
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,143,label_mapping,"y_train = train[""label""].map(label_map).to_numpy()"
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,144,label_mapping,"y_val = val[""label""].map(label_map).to_numpy()"
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,181,preprocessing,"lowercase=True,"
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,235,evaluation,report = classification_report(
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,255,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,303,evaluation,print(classification_report(
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,312,evaluation,"print(""Macro-F1:"", round(row[""macro_f1""], 4))"
+research_modeling/scripts/57_d2_baseline_logistic_regression.py,359,evaluation,"""macro_f1"","
+research_modeling/scripts/59_d2_threshold_analysis.py,172,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/59_d2_threshold_analysis.py,288,evaluation,"""macro_f1"","
+research_modeling/scripts/60_d2_grouped_cv_baseline.py,151,text_column,"text_col = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/60_d2_grouped_cv_baseline.py,221,preprocessing,"lowercase=True,"
+research_modeling/scripts/60_d2_grouped_cv_baseline.py,317,evaluation,"mean_macro_f1=(""macro_f1"", ""mean""),"
+research_modeling/scripts/60_d2_grouped_cv_baseline.py,421,evaluation,"""nfr_recall"", ""nfr_f1"", ""macro_f1"","
+research_modeling/scripts/60_d2_grouped_cv_baseline.py,91,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/61_d2_oof_threshold_validation.py,205,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/61_d2_oof_threshold_validation.py,248,evaluation,"""macro_f1"","
+research_modeling/scripts/62_d2_linear_svm_baseline.py,105,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/62_d2_linear_svm_baseline.py,210,label_mapping,"label_map = {""FR"": 0, ""NFR"": 1}"
+research_modeling/scripts/62_d2_linear_svm_baseline.py,212,label_mapping,"y_train = train[""label""].map(label_map)"
+research_modeling/scripts/62_d2_linear_svm_baseline.py,213,label_mapping,"y_val = val[""label""].map(label_map)"
+research_modeling/scripts/62_d2_linear_svm_baseline.py,339,evaluation,"mean_macro_f1=(""macro_f1"", ""mean""),"
+research_modeling/scripts/62_d2_linear_svm_baseline.py,429,evaluation,"""macro_f1"","
+research_modeling/scripts/62_d2_linear_svm_baseline.py,59,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/62_d2_linear_svm_baseline.py,84,preprocessing,"lowercase=True,"
+research_modeling/scripts/63_d2_paired_model_comparison.py,232,evaluation,"for key in (""nfr_f1"", ""nfr_recall"", ""macro_f1"")"
+research_modeling/scripts/63_d2_paired_model_comparison.py,56,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/64_d2_additional_ml_baselines.py,140,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/64_d2_additional_ml_baselines.py,244,label_mapping,"label_map = {""FR"": 0, ""NFR"": 1}"
+research_modeling/scripts/64_d2_additional_ml_baselines.py,246,label_mapping,"y_train_series = train[""label""].map(label_map)"
+research_modeling/scripts/64_d2_additional_ml_baselines.py,247,label_mapping,"y_val_series = val[""label""].map(label_map)"
+research_modeling/scripts/64_d2_additional_ml_baselines.py,317,evaluation,predictions = model.predict(X_hold)
+research_modeling/scripts/64_d2_additional_ml_baselines.py,380,evaluation,"mean_macro_f1=(""macro_f1"", ""mean""),"
+research_modeling/scripts/64_d2_additional_ml_baselines.py,405,evaluation,pred = model.predict(X_val)
+research_modeling/scripts/64_d2_additional_ml_baselines.py,457,evaluation,"""macro_f1"","
+research_modeling/scripts/64_d2_additional_ml_baselines.py,52,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/64_d2_additional_ml_baselines.py,82,preprocessing,"lowercase=True,"
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,109,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,210,label_mapping,"label_map = {""FR"": 0, ""NFR"": 1}"
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,212,label_mapping,"y_train = train[""label""].map(label_map)"
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,213,label_mapping,"y_val = val[""label""].map(label_map)"
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,343,evaluation,"mean_macro_f1=(""macro_f1"", ""mean""),"
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,420,evaluation,"""macro_f1"","
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,49,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/65_d2_rbf_svm_baseline.py,78,preprocessing,"lowercase=True,"
+research_modeling/scripts/66_d2_word_character_tfidf.py,109,preprocessing,# followed by row normalization.
+research_modeling/scripts/66_d2_word_character_tfidf.py,110,preprocessing,combined_train = normalize(
+research_modeling/scripts/66_d2_word_character_tfidf.py,118,preprocessing,combined_eval = normalize(
+research_modeling/scripts/66_d2_word_character_tfidf.py,147,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/66_d2_word_character_tfidf.py,369,evaluation,"mean_macro_f1=(""macro_f1"", ""mean""),"
+research_modeling/scripts/66_d2_word_character_tfidf.py,444,evaluation,"""macro_f1"", ""nfr_precision"", ""nfr_recall"","
+research_modeling/scripts/66_d2_word_character_tfidf.py,50,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/66_d2_word_character_tfidf.py,77,preprocessing,"lowercase=True,"
+research_modeling/scripts/66_d2_word_character_tfidf.py,9,preprocessing,from sklearn.preprocessing import normalize
+research_modeling/scripts/66_d2_word_character_tfidf.py,91,preprocessing,"lowercase=True,"
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,116,training,"learning_rate=0.05,"
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,166,evaluation,"""macro_f1"": f1_score("
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,209,evaluation,predictions = model.predict(X_eval)
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,296,label_mapping,"label_map = {""FR"": 0, ""NFR"": 1}"
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,298,label_mapping,"train_labels = train[""label""].map(label_map)"
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,299,label_mapping,"val_labels = val[""label""].map(label_map)"
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,417,evaluation,"mean_macro_f1=(""macro_f1"", ""mean""),"
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,491,evaluation,"""macro_f1"","
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,54,text_column,"TEXT_COL = ""Requirement Text (Original Requirement)"""
+research_modeling/scripts/68_d2_tree_ensemble_baselines.py,86,preprocessing,"lowercase=True,"
+research_modeling/scripts/69_d2_classical_ml_summary.py,172,evaluation,"""macro_f1"","
+research_modeling/scripts/69_d2_classical_ml_summary.py,198,evaluation,"[""nfr_f1"", ""macro_f1""],"
+research_modeling/scripts/69_d2_classical_ml_summary.py,273,evaluation,"""macro_f1"","
+research_modeling/scripts/69_d2_classical_ml_summary.py,334,evaluation,"f""Macro-F1: {best['macro_f1']:.4f}"","

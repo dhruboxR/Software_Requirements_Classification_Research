@@ -1,0 +1,43 @@
+candidate_id,proposed_label,raw_d2_reference_id,raw_d2_row_position,neighbor_rank,cosine_similarity,frozen_text_match,frozen_text_splits,frozen_id_text_match,frozen_id_text_splits,id_check_status,raw_d2_text,manual_semantic_review
+RQP0340756,NFR,RQP0482005,1025,1,0.847767,True,train,True,train,CHECKED,System shall use SSL (secured socket layer) in all transactions involving confidential customer information.,PENDING
+RQP0340756,NFR,RQP0483455,2475,2,0.78013,True,validation,True,validation,CHECKED,The system shall use SSL in all transactions that include any confidential customer information.,PENDING
+RQP0340756,NFR,RQP0481199,219,3,0.621348,True,train,True,train,CHECKED,System shall use secure sockets in all transactions involving confidential customer information.,PENDING
+RQP0340757,NFR,RQP0483456,2476,1,0.971596,True,test,True,test,CHECKED,The system shall automatically log out all customers after a period of inactivity.,PENDING
+RQP0340757,NFR,RQP0483740,2760,2,0.965303,True,test,True,test,CHECKED,System shall automatically log out customers after a period of inactivity.,PENDING
+RQP0340757,NFR,RQP0482031,1051,3,0.894084,True,test,True,test,CHECKED,System shall automatically log out customers after a period of inactivity for security.,PENDING
+RQP0340758,NFR,RQP0483457,2477,1,0.797365,True,train,True,train,CHECKED,The system shall not leave any cookies on the customers computer containing the users password.,PENDING
+RQP0340758,NFR,RQP0482007,1027,2,0.78063,True,test,True,test,CHECKED,System shall not store any cookies containing user passwords on the customer’s computer.,PENDING
+RQP0340758,NFR,RQP0481201,221,3,0.752718,True,train,True,train,CHECKED,System shall not store any cookies containing the user’s password or confidential information on the customer’s computer.,PENDING
+RQP0340759,NFR,RQP0482008,1028,1,0.998562,True,train,True,train,CHECKED,System’s back-end servers shall only be accessible to authenticated administrators.,PENDING
+RQP0340759,NFR,RQP0483458,2478,2,0.896384,True,train,True,train,CHECKED,The systems back-end servers shall only be accessible to authenticated administrators.,PENDING
+RQP0340759,NFR,RQP0481202,222,3,0.84118,True,train,True,train,CHECKED,System’s back-end servers shall not display a customer’s password and shall only be accessible to authenticated administrators.,PENDING
+RQP0340760,NFR,RQP0481007,27,1,0.841731,True,test,True,test,CHECKED,The system shall encrypt sensitive data before sending it over insecure connections like the internet.,PENDING
+RQP0340760,NFR,RQP0494305,3325,2,0.35934,True,train,True,train,CHECKED,User shall/will have sensitive data encrypted during transmission and storage.,PENDING
+RQP0340760,NFR,RQP0481751,771,3,0.322886,True,validation,True,validation,CHECKED,System shall encrypt sensitive data to prevent unauthorized access.,PENDING
+RQP0340761,NFR,RQP0483459,2479,1,0.898578,True,train,True,train,CHECKED,The system shall store all databases on redundant computers with automatic switchover.,PENDING
+RQP0340761,NFR,RQP0482351,1371,2,0.837973,True,train,True,train,CHECKED,The system shall provide redundant storage of all databases on automatic switchover computers to ensure reliability.,PENDING
+RQP0340761,NFR,RQP0482024,1044,3,0.790638,True,train,True,train,CHECKED,System shall store all databases on redundant computers with automatic switchover for reliability.,PENDING
+RQP0370780,NFR,RQP0482913,1933,1,0.791542,True,train,True,train,CHECKED,The system shall be reliable and the network connectivity in the supermarket shall be stable for smooth operations and data flow.,PENDING
+RQP0370780,NFR,RQP0482914,1934,2,0.319442,True,train,True,train,CHECKED,The system shall be available for use from the supermarket's opening time to its closing time.,PENDING
+RQP0370780,NFR,RQP0495118,4138,3,0.2887,True,train,True,train,CHECKED,User shall be able to connect to both Wi-Fi and mobile networks for seamless connectivity.,PENDING
+RQP0370782,NFR,RQP0482914,1934,1,0.813942,True,train,True,train,CHECKED,The system shall be available for use from the supermarket's opening time to its closing time.,PENDING
+RQP0370782,NFR,RQP0482913,1933,2,0.301888,True,train,True,train,CHECKED,The system shall be reliable and the network connectivity in the supermarket shall be stable for smooth operations and data flow.,PENDING
+RQP0370782,NFR,RQP0481542,562,3,0.298281,True,train,True,train,CHECKED,The system shall be available and accessible to users most of the time.,PENDING
+RQP0380783,NFR,RQP0494684,3704,1,0.752931,True,validation,True,validation,CHECKED,User shall be able to accommodate a high number of books and users without any faults.,PENDING
+RQP0380783,NFR,RQP0481980,1000,2,0.55061,True,validation,True,validation,CHECKED,"User shall be able to use the system without experiencing any faults, even with a high number of items and users.",PENDING
+RQP0380783,NFR,RQP0481981,1001,3,0.540549,True,validation,True,validation,CHECKED,System shall accommodate a large volume of items and users without encountering faults.,PENDING
+RQP0380784,NFR,RQP0483381,2401,1,0.8151,True,train,True,train,CHECKED,System shall not cause harm to human users during its use.,PENDING
+RQP0380784,NFR,RQP0481982,1002,2,0.789902,True,validation,True,validation,CHECKED,System use shall not pose any harm to human users.,PENDING
+RQP0380784,NFR,RQP0481983,1003,3,0.297054,True,train,True,train,CHECKED,System shall prioritize the safety of human users during operation.,PENDING
+RQP0380788,FR,RQP0495332,4352,1,0.813067,True,train,True,train,CHECKED,User shall have control over the database and manage all records of customers and employee details.,PENDING
+RQP0380788,FR,RQP0481956,976,2,0.595609,True,validation,True,validation,CHECKED,System shall enable the administrator to manage the database and track all customer and employee records.,PENDING
+RQP0380788,FR,RQP0495103,4123,3,0.348061,True,train,True,train,CHECKED,The Employee menu allows the user to access staff entry and attendance details.,PENDING
+RQP0380794,FR,RQP0494370,3390,1,0.768054,True,train,True,train,CHECKED,User shall be able to purchase products using a valid credit card.,PENDING
+RQP0380794,FR,RQP0481964,984,2,0.521813,True,train,True,train,CHECKED,System shall facilitate product purchases using valid credit card information provided by customers.,PENDING
+RQP0380794,FR,RQP0494603,3623,3,0.454554,True,train,True,train,CHECKED,User shall be able to purchase credits using credit card or PayPal account.,PENDING
+RQP0380799,FR,RQP0495862,4882,1,0.827604,True,validation,True,validation,CHECKED,Shop owners shall consult with the administrator regarding product quality and advertisements.,PENDING
+RQP0380799,FR,RQP0481970,990,2,0.555113,True,test,True,test,CHECKED,"System shall allow shop owners to advertise their products, with no liability for the site regarding advertisements.",PENDING
+RQP0380799,FR,RQP0481969,989,3,0.490458,True,validation,True,validation,CHECKED,System shall facilitate communication between shop owners and the administrator for discussing product quality and advertisements.,PENDING
+RQP0460957,NFR,RQP0494053,3073,1,0.794083,False,,False,,CHECKED,The Disputes application shall support 350 concurrent users without any degradation of performance in the application.,PENDING
+RQP0460957,NFR,RQP0483081,2101,2,0.716309,True,train,True,train,CHECKED,The system shall support concurrent user access without experiencing performance degradation.,PENDING
+RQP0460957,NFR,RQP0482715,1735,3,0.638074,True,train,True,train,CHECKED,The system shall handle high volumes of concurrent users without performance degradation.,PENDING

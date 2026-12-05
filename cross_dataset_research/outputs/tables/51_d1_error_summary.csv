@@ -1,0 +1,3 @@
+proposed_class,total_records,apparent_errors,error_rate,mean_error_confidence,median_error_confidence,errors_confidence_ge_0_90
+FR,148,19,0.12837837837837837,0.8426150773700914,0.8846918940544128,9
+NFR,220,45,0.20454545454545456,0.9470545808474223,0.9745514988899231,39

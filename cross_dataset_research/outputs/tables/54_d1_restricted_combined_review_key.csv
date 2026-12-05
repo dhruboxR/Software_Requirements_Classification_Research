@@ -1,0 +1,145 @@
+review_item_id,requirement_id,requirement_text,proposed_binary_label,predicted_label,error_direction,confidence,review_stratum,selection_probability,sampling_weight
+D1R-001,RQP0140603,Users shall be able to view at least 25 NFL player statistics and points on each page.,NFR,FR,NFR_TO_FR,0.994504988193512,DISAGREEMENT,1.0,1.0
+D1R-002,RQP0310720,The IP addresses where the transaction was made from will be logged.,NFR,FR,NFR_TO_FR,0.9937732815742493,DISAGREEMENT,1.0,1.0
+D1R-003,RQP0310722,Most of the system functions will be controlled using the administrative interface.,FR,NFR,FR_TO_NFR,0.930573582649231,DISAGREEMENT,1.0,1.0
+D1R-004,RQP0140602,Users shall be able to reach the \91add\92  \91drop\92  and \91trade player\92 pages with one click from the team owner\92s page.,NFR,FR,NFR_TO_FR,0.9946474432945251,DISAGREEMENT,1.0,1.0
+D1R-005,RQP0080414,Website must interface with the CyberSource API to process credit card transactions.,NFR,FR,NFR_TO_FR,0.9677911996841431,DISAGREEMENT,1.0,1.0
+D1R-006,RQP0250681,The campus map shall provide visual clues regarding what areas have prepared audio and therefore may be selected.,NFR,FR,NFR_TO_FR,0.9901210069656372,DISAGREEMENT,1.0,1.0
+D1R-007,RQP0140604,The application shall ask the user to confirm dropping a player or trading a player before performing the action.,NFR,FR,NFR_TO_FR,0.9961431622505188,DISAGREEMENT,1.0,1.0
+D1R-008,RQP0140609,A secondary database will be used to store historical statistics and data.,NFR,FR,NFR_TO_FR,0.8827717304229736,DISAGREEMENT,1.0,1.0
+D1R-009,RQP0160625,The system shall be evoked by typing “pine” into a command or shell prompt.,NFR,FR,NFR_TO_FR,0.9662619829177856,DISAGREEMENT,1.0,1.0
+D1R-010,RQP0080464,The owner shall have free access to all of the streaming movies.,FR,NFR,FR_TO_NFR,0.8846918940544128,DISAGREEMENT,1.0,1.0
+D1R-011,RQP0100493,When a shot is marked as a miss  the product shall simulate the sound of a shot missing its target.,NFR,FR,NFR_TO_FR,0.9764542579650879,DISAGREEMENT,1.0,1.0
+D1R-012,RQP0380801,Responsible for properly allocating the selected product according to the customer’s choice and delivering product to the customer.,FR,NFR,FR_TO_NFR,0.5642096996307373,DISAGREEMENT,1.0,1.0
+D1R-013,RQP0180645,The meeting scheduler shall be accessed from the Web.,NFR,FR,NFR_TO_FR,0.9733737707138062,DISAGREEMENT,1.0,1.0
+D1R-014,RQP0130591,The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats).  Brio will provide buttons in the user interface that produce/export reports in .xls or .123 file formats.,NFR,FR,NFR_TO_FR,0.9920904636383057,DISAGREEMENT,1.0,1.0
+D1R-015,RQP0410821,Backspace/reset capability is implemented for typing errors.,FR,NFR,FR_TO_NFR,0.6451234221458435,DISAGREEMENT,1.0,1.0
+D1R-016,RQP0250683,The system shall provide a way to return to the startup screen.,NFR,FR,NFR_TO_FR,0.9949901700019836,DISAGREEMENT,1.0,1.0
+D1R-017,RQP0080422,The website will provide a help section with answers and solutions to common problems.,NFR,FR,NFR_TO_FR,0.9834268093109131,DISAGREEMENT,1.0,1.0
+D1R-018,RQP0080434,The system shall notify customers of changes to its information policy.,NFR,FR,NFR_TO_FR,0.9745514988899231,DISAGREEMENT,1.0,1.0
+D1R-019,RQP0350765,The system should be able to manage all the information incoming from the database and the catalogue.,NFR,FR,NFR_TO_FR,0.9924472570419312,DISAGREEMENT,1.0,1.0
+D1R-020,RQP0250680,The system shall allow the user to scroll the campus map from the campus map tab.,NFR,FR,NFR_TO_FR,0.9952835440635681,DISAGREEMENT,1.0,1.0
+D1R-021,RQP0410817,The physician/pharmacist must have a valid user login to access the system.,FR,NFR,FR_TO_NFR,0.8310904502868652,DISAGREEMENT,1.0,1.0
+D1R-022,RQP0120559,The product shall provide Portals.The product shall help System Administrators to analyze the transactions with ad-hoc reporting and KPIs (Key Performance Indicators),NFR,FR,NFR_TO_FR,0.9421977400779724,DISAGREEMENT,1.0,1.0
+D1R-023,RQP0080442,The website should use Flash to provide animation on the home page.,NFR,FR,NFR_TO_FR,0.9782920479774475,DISAGREEMENT,1.0,1.0
+D1R-024,RQP0450953,The system will use a single password per user to login to the E-Store System.,NFR,FR,NFR_TO_FR,0.9532694220542908,DISAGREEMENT,1.0,1.0
+D1R-025,RQP0070369,PME Subsystem shall allow for a product to exist in more than one submenu,FR,NFR,FR_TO_NFR,0.9765979051589966,DISAGREEMENT,1.0,1.0
+D1R-026,RQP0140597,The Commissioner will be the only authorized user per league to adjust league settings.,NFR,FR,NFR_TO_FR,0.9922943115234375,DISAGREEMENT,1.0,1.0
+D1R-027,RQP0250682,The campus map shall have a pause/resume button. The pause and resume button will allow the user to scroll and select other buildings without being interrupted by the automatic search and announce feature.,NFR,FR,NFR_TO_FR,0.9940671920776367,DISAGREEMENT,1.0,1.0
+D1R-028,RQP0310718,All transactions at the Flea Market require a valid user ID and password.,NFR,FR,NFR_TO_FR,0.9106282591819763,DISAGREEMENT,1.0,1.0
+D1R-029,RQP0210670,The online registration system is “self-service style” system that shall initially address the student registration needs.,FR,NFR,FR_TO_NFR,0.9700741767883301,DISAGREEMENT,1.0,1.0
+D1R-030,RQP0100492,When the offensive player takes a shot  the product shall simulate the sound of a ship at sea.,NFR,FR,NFR_TO_FR,0.9061118960380554,DISAGREEMENT,1.0,1.0
+D1R-031,RQP0080432,Data integrity scripts will be run on a weekly basis to verify the integrity of the database.,NFR,FR,NFR_TO_FR,0.911443293094635,DISAGREEMENT,1.0,1.0
+D1R-032,RQP0140596,Each team owner will need to use a username and password in order to be authenticated to reach the team owner\92s page,NFR,FR,NFR_TO_FR,0.9447084665298462,DISAGREEMENT,1.0,1.0
+D1R-033,RQP0100521,The product shall maintain the status of each player for a turn  either offensive or defensive.,FR,NFR,FR_TO_NFR,0.8804831504821777,DISAGREEMENT,1.0,1.0
+D1R-034,RQP0070370,The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.,FR,NFR,FR_TO_NFR,0.9860914349555969,DISAGREEMENT,1.0,1.0
+D1R-035,RQP0080423,Velkat staff will be available for phone support between 7am-7pm  M-F to provide technical support to the Izogn administrators.,NFR,FR,NFR_TO_FR,0.8151718974113464,DISAGREEMENT,1.0,1.0
+D1R-036,RQP0080428,Only administrators can activate a pre-paid card.,NFR,FR,NFR_TO_FR,0.9924833178520203,DISAGREEMENT,1.0,1.0
+D1R-037,RQP0140599,Each page shall contain a similar format with action items in one location and navigation buttons in a different location.,NFR,FR,NFR_TO_FR,0.9706441760063171,DISAGREEMENT,1.0,1.0
+D1R-038,RQP0100491,The product shall display each type of ship in a grid using an image of the specific type of ship.,NFR,FR,NFR_TO_FR,0.993530809879303,DISAGREEMENT,1.0,1.0
+D1R-039,RQP0320733,The system should have to keep the location where the doughnut will be send.,NFR,FR,NFR_TO_FR,0.9173325300216675,DISAGREEMENT,1.0,1.0
+D1R-040,RQP0320747,All information must be viewable on the website.,FR,NFR,FR_TO_NFR,0.7856954336166382,DISAGREEMENT,1.0,1.0
+D1R-041,RQP0320740,The application must log the user out when it is exited.,NFR,FR,NFR_TO_FR,0.9836998581886292,DISAGREEMENT,1.0,1.0
+D1R-042,RQP0160630,The system shall use a text-based interface to display a listing of available mail.,NFR,FR,NFR_TO_FR,0.915758490562439,DISAGREEMENT,1.0,1.0
+D1R-043,RQP0080426,A customer can only stream a movie if they purchased it  and are within the 2 day viewing period.,NFR,FR,NFR_TO_FR,0.9794504046440125,DISAGREEMENT,1.0,1.0
+D1R-044,RQP0140598,Each page shall contain a navigation menu which shows the index into which the current page is contained.,NFR,FR,NFR_TO_FR,0.9912731051445007,DISAGREEMENT,1.0,1.0
+D1R-045,RQP0140600,The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.,NFR,FR,NFR_TO_FR,0.8876082301139832,DISAGREEMENT,1.0,1.0
+D1R-046,RQP0320752,A user must be logged on to be able to view or edit any medical information.,FR,NFR,FR_TO_NFR,0.7827889919281006,DISAGREEMENT,1.0,1.0
+D1R-047,RQP0080425,Only registered customers can purchase streaming movies.,NFR,FR,NFR_TO_FR,0.9411419630050659,DISAGREEMENT,1.0,1.0
+D1R-048,RQP0080429,Only authorized personnel can access sales information.,NFR,FR,NFR_TO_FR,0.7416490912437439,DISAGREEMENT,1.0,1.0
+D1R-049,RQP0410825,The font will be larger enough for easy reading.,FR,NFR,FR_TO_NFR,0.9769486784934998,DISAGREEMENT,1.0,1.0
+D1R-050,RQP0250679,The system shall show a tabbed display (or equivalent functionality) with the campus map on one tab and info on the most recently announced building on the other.,NFR,FR,NFR_TO_FR,0.9933199882507324,DISAGREEMENT,1.0,1.0
+D1R-051,RQP0100494,When a shot is marked as a hit  the product shall simulate the sound of a shot hitting its target.,NFR,FR,NFR_TO_FR,0.9806627631187439,DISAGREEMENT,1.0,1.0
+D1R-052,RQP0080460,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,FR,NFR,FR_TO_NFR,0.9688075184822083,DISAGREEMENT,1.0,1.0
+D1R-053,RQP0100490,The product shall display the grids within a circle as a view from a periscope.,NFR,FR,NFR_TO_FR,0.9885962605476379,DISAGREEMENT,1.0,1.0
+D1R-054,RQP0200665,Patrons shall log in according to the restricted computer system access policy.,NFR,FR,NFR_TO_FR,0.908859133720398,DISAGREEMENT,1.0,1.0
+D1R-055,RQP0070353,The System shall be able to automatically backup business data and restore them on demand.,NFR,FR,NFR_TO_FR,0.9725785851478577,DISAGREEMENT,1.0,1.0
+D1R-056,RQP0080462,All registered customer information shall be stored and maintained in the database  even after the customer cancels their account.,FR,NFR,FR_TO_NFR,0.9484760761260986,DISAGREEMENT,1.0,1.0
+D1R-057,RQP0080416,Movies shall be encoded and streamed via Windows Media Player 9.0.,NFR,FR,NFR_TO_FR,0.7566420435905457,DISAGREEMENT,1.0,1.0
+D1R-058,RQP0320734,Information recorded must include an optional field for context.,FR,NFR,FR_TO_NFR,0.9071938395500183,DISAGREEMENT,1.0,1.0
+D1R-059,RQP0320739,It must be able to change and update information on the server.,NFR,FR,NFR_TO_FR,0.7210502624511719,DISAGREEMENT,1.0,1.0
+D1R-060,RQP0160634,The system search feature should support the use of regular expressions in search.,FR,NFR,FR_TO_NFR,0.659921407699585,DISAGREEMENT,1.0,1.0
+D1R-061,RQP0320748,All information must be updatable on the website.,FR,NFR,FR_TO_NFR,0.6200383305549622,DISAGREEMENT,1.0,1.0
+D1R-062,RQP0080392,The product shall retain the customer\92s buying preferences and information.,NFR,FR,NFR_TO_FR,0.9643580317497253,DISAGREEMENT,1.0,1.0
+D1R-063,RQP0260685,The system should maintain correct schedules of labs and the documentation of all the lab equipment.,FR,NFR,FR_TO_NFR,0.9860889315605164,DISAGREEMENT,1.0,1.0
+D1R-064,RQP0410826,Icons will clearly illustrate the feature it represents.,FR,NFR,FR_TO_NFR,0.7047915458679199,DISAGREEMENT,1.0,1.0
+D1R-065,RQP0070351,The System shall allow for a minimum of  6 users to work at the same time.,NFR,NFR,AGREEMENT,0.9922226071357727,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-066,RQP0070352,The System shall utilize currently owned computer equipment.,NFR,NFR,AGREEMENT,0.9902359843254089,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-067,RQP0070358,The System shall allow generation of Inventory Quantity Adjustment documents on demand.,FR,FR,AGREEMENT,0.9936659932136536,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-068,RQP0070361,The System shall allow entering  storing and modifying product formulas.,FR,FR,AGREEMENT,0.9950142502784729,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-069,RQP0070366,Product shall allow entering  storing and modifying product menus used by POS terminals.,FR,FR,AGREEMENT,0.9934923052787781,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-070,RQP0070367,PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.,FR,FR,AGREEMENT,0.9953049421310425,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-071,RQP0080374, Customer shall be able to check the status of their prepaid card  by entering in the PIN number  in under 5 seconds.,NFR,NFR,AGREEMENT,0.9888224601745605,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-072,RQP0080377,System shall let existing customers log into the website with their email address and password in under 5 seconds.,NFR,NFR,AGREEMENT,0.9926511645317078,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-073,RQP0080378,System shall let customers cancel their account  process shall take no longer than 2 minutes.  Database will mark the account as inactive  and user will not be able to log into the website.,NFR,NFR,AGREEMENT,0.9920390844345093,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-074,RQP0080380,System shall let administrator add/remove movies on the website in under 5 minutes.  Entered movie information will be stored in the database and will now be available on the website.,NFR,NFR,AGREEMENT,0.9650182127952576,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-075,RQP0080384,The website shall be attractive to all audiences.  The website shall appear to be fun and the colors should be bright and vibrant.,NFR,NFR,AGREEMENT,0.9824073314666748,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-076,RQP0080402,The website shall achieve 99.5% up time.,NFR,NFR,AGREEMENT,0.9916930794715881,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-077,RQP0080404,The website shall continue to operate if the streaming server goes down.,NFR,NFR,AGREEMENT,0.9827905893325806,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-078,RQP0080418,Promotional updates to the website should take a day to update.,NFR,NFR,AGREEMENT,0.9826744198799133,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-079,RQP0080430,The website shall prevent its data from being corrupted when incorrect data is entered in.,NFR,NFR,AGREEMENT,0.9729989171028137,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-080,RQP0080437,All credit card information will be encrypted in the database.,NFR,NFR,AGREEMENT,0.9879310131072998,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-081,RQP0080439,The website should cater to all tribes in Nigeria.,NFR,NFR,AGREEMENT,0.8241481184959412,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-082,RQP0080449,shall be able to stream purchased movie via Windows Media Player  for up to 2 days aftere purchase date.,FR,FR,AGREEMENT,0.9713746905326843,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-083,RQP0080452,Website shall allow customers to add their own movie review for a selected movie.,FR,FR,AGREEMENT,0.9955058097839355,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-084,RQP0080456,System shall automatically update the main page of the website every Friday  and show the 4 latest movies that have been added to the website.,FR,FR,AGREEMENT,0.9796253442764282,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-085,RQP0090466,No lead evaluation will complete in a time period longer than 25 seconds for 97% of all leads processed.,NFR,NFR,AGREEMENT,0.9911120533943176,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-086,RQP0090468,The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.,NFR,NFR,AGREEMENT,0.9882345199584961,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-087,RQP0090471,Defect reports will be available to technical units on a 24x7 basis.,NFR,NFR,AGREEMENT,0.8996561169624329,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-088,RQP0090475,If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.,FR,FR,AGREEMENT,0.9936461448669434,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-089,RQP0090478,If the leads score falls within the high average score then it will be process by the ARA functionality.,FR,FR,AGREEMENT,0.9938961863517761,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-090,RQP0090484,The leads washing functionality will have an interface in which lead data parameters can be maintained.,FR,FR,AGREEMENT,0.9919145107269287,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-091,RQP0090485,The leads washing functionality will verify the users authentication and rights to make parameter updates.,FR,FR,AGREEMENT,0.9954572916030884,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-092,RQP0090488,The leads washing functionality shall receive a period list of available reps from the enterprise system.,FR,FR,AGREEMENT,0.9959551095962524,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-093,RQP0100495,When a ship is sunk  the product shall simulate the sound of a sinking ship.,NFR,NFR,AGREEMENT,0.7774582505226135,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-094,RQP0100502,The product shall provide players no access to information that might reveal the identity of another player,NFR,NFR,AGREEMENT,0.9557608962059021,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-095,RQP0100509,The product shall remove players who have been inactive for 24 hours from the list of players.,FR,FR,AGREEMENT,0.9441346526145935,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-096,RQP0100512,Once a game is initiated  the product shall display an offensive grid to each player.,FR,FR,AGREEMENT,0.9919233918190002,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-097,RQP0100513,The product shall prevent a player from viewing the offensive or defensive grids of the other player.,FR,FR,AGREEMENT,0.9884342551231384,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-098,RQP0100518,The product shall prevent the player from overlapping ships on their grid.,FR,FR,AGREEMENT,0.985231876373291,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-099,RQP0100523,For each turn  the product shall allow the offensive player to define a shot.,FR,FR,AGREEMENT,0.9949840307235718,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-100,RQP0100529,When the hit results in sinking a ship  the product shall mark the ship as sunk on the defensive grid of the defensive player.,FR,FR,AGREEMENT,0.9834422469139099,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-101,RQP0100530,When the hit results in sinking a ship  the product shall indicate the type of ship sunk on the defensive grid of the defensive player.,FR,FR,AGREEMENT,0.9920107126235962,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-102,RQP0100536,The product shall end a game when a hit by the offensive player results in sinking the last of the defensive player\92s ships  which had not been previously marked as sunk.,FR,FR,AGREEMENT,0.5623199343681335,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-103,RQP0110542,The system shall be easy to use by callers and supervisors. Callers and supervisors must be able to accomplish any system task within 2 minutes.,NFR,NFR,AGREEMENT,0.9930853843688965,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-104,RQP0110550,The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.,NFR,NFR,AGREEMENT,0.939095139503479,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-105,RQP0110553,The interface shall have a simple look. In the interface and usability survey  90% of beta testers must report that the interface is adequately simple.,NFR,NFR,AGREEMENT,0.9880602955818176,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-106,RQP0120555,The product shall provide GUI based Monitoring Services.System Administrators shall monitor message exchanges will predict and determine problems and will also provide internal and external support.,NFR,NFR,AGREEMENT,0.940518856048584,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-107,RQP0120565,The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.,NFR,NFR,AGREEMENT,0.9907705783843994,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-108,RQP0120568,The product shall be able to process all transactions.The product shall process minimum of 1 million transactions per year.,NFR,NFR,AGREEMENT,0.9813096523284912,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-109,RQP0120572,The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.,NFR,NFR,AGREEMENT,0.9859694242477417,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-110,RQP0120573,The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.,NFR,NFR,AGREEMENT,0.9890025854110718,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-111,RQP0130577,The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.,NFR,NFR,AGREEMENT,0.9865154027938843,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-112,RQP0130579,The system interface will use CCR nomenclature. The system must use the same nomenclature used in the existing WCS system and reports,NFR,NFR,AGREEMENT,0.9856052994728088,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-113,RQP0130584,A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.,NFR,NFR,AGREEMENT,0.9921453595161438,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-114,RQP0130588,The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.,NFR,NFR,AGREEMENT,0.9857381582260132,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-115,RQP0130589,The WCS system shall have the ability to include data for regions outside the United States and be accessed by users outside of the United States if approved by CCR management.,NFR,NFR,AGREEMENT,0.9687291383743286,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-116,RQP0130594,The system shall only be accessed by authorized Corporate Community Grants (CCR) employees. Users must be authenticated using their IBM intranet user name and password.,NFR,NFR,AGREEMENT,0.9892768859863281,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-117,RQP0130595,The WCS system shall not allow automatic logins by any user. Cookies containing WCS login information about a user will not be stored on a user\92s computer.,NFR,NFR,AGREEMENT,0.9659999012947083,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-118,RQP0150616,Changes to revenue and expense formulae must be applied to the RFS system  every year  prior to the budgeting process start. Revenue and expense formulae will be updated within one week of their receipt  after which 2 weeks will be allotted to testing of the budget calculations  to be conducted jointly by the project development team and PCG Finance.,NFR,NFR,AGREEMENT,0.9618160724639893,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-119,RQP0150618,Only authorized user shall access the RFS system. ONLY users that exist in the UAS system  with the RFS system assigned to their role(s)  shall access the RFS system and use it.,NFR,NFR,AGREEMENT,0.9811257123947144,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-120,RQP0160632,The system shall display and embed in each message a date/timestamp of when the message was sent.,FR,FR,AGREEMENT,0.992371678352356,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-121,RQP0180644,The meeting scheduler system shall reschedule a meeting to support conflict resolutions.,FR,FR,AGREEMENT,0.9052637219429016,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-122,RQP0180648,The meeting scheduler system may be able to include an agenda for a meeting proposal.,FR,FR,AGREEMENT,0.995060384273529,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-123,RQP0190654,The system must be quickly accessible by both managers and chefs.,NFR,NFR,AGREEMENT,0.9897423982620239,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-124,RQP0190658,The calculations performed by the system must comply according to the norms set by the user and should not vary unless explicitly changed by the user.,NFR,NFR,AGREEMENT,0.9913457632064819,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-125,RQP0200661,Responses to queries shall take no longer than 7 seconds to load onto the screen after the user submits the query.,NFR,NFR,AGREEMENT,0.9862080812454224,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-126,RQP0300709,Enable a user to view questions and their corresponding answers.,FR,FR,AGREEMENT,0.9954437017440796,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-127,RQP0300710,Enable a logged in user to ask questions.,FR,FR,AGREEMENT,0.9953155517578125,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-128,RQP0300713,Provide an interface for the admin to approve posts so that posts are not visible without admin approval.,FR,FR,AGREEMENT,0.9955436587333679,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-129,RQP0320725,The system shall allow user to choose their preferable topping.,FR,FR,AGREEMENT,0.9955371618270874,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-130,RQP0320728,The system should take the customer name.,FR,FR,AGREEMENT,0.5501652359962463,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-131,RQP0320730,The system should keep the customer email.,FR,FR,AGREEMENT,0.7909195423126221,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-132,RQP0320731,The system should ask the user to key in the pickup date.,FR,FR,AGREEMENT,0.9929625391960144,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-133,RQP0320742,It should give a drill-down view of all data in the medical record after logging in.,NFR,NFR,AGREEMENT,0.6586551070213318,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-134,RQP0320750,Logout must be automatic after 1 hour of inactivity.,NFR,NFR,AGREEMENT,0.9892669916152954,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-135,RQP0320751,Full data backups must be created daily.,NFR,NFR,AGREEMENT,0.9894320964813232,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-136,RQP0350764,The logo and the current basic design of registration system should be displayed. The system should be attractive according to the clients. The design and the color should make users feel comfortable when using the system instead of flashing useless colors on the screen. The design should also reflect the seriousness of the environment.,NFR,NFR,AGREEMENT,0.9843353033065796,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-137,RQP0350770,Everyone (stakeholders and guests) can have access to the system and the catalogue. Every client must have secure and private access to his/her data. The  and the service man can have access to every part of the system. All these accesses (except the “guest tour” access) require identification through ID and password.,NFR,NFR,AGREEMENT,0.5850571990013123,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-138,RQP0390810,The system should require the user to state time when should the doughnut be delivered,FR,FR,AGREEMENT,0.9916948676109314,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-139,RQP0410818,A failed login will alert the physician/pharmacist.,FR,FR,AGREEMENT,0.9883005619049072,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-140,RQP0410823,Return to List is available if the patient loaded is not correct.,FR,FR,AGREEMENT,0.9922162294387817,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-141,RQP0410829,Each entry is shown in full.,FR,FR,AGREEMENT,0.955249011516571,AGREEMENT,0.26356589147286824,3.7941176470588234
+D1R-142,RQP0460956,The system may be throttled or slowed down on heavy loads to ensure service for everybody. By throttling is meant that certain functionality may be unavailable during heavy server load.,NFR,NFR,AGREEMENT,0.9924920201301575,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-143,RQP0460959,The MTBF (if any) should not be less than 2 months.,NFR,NFR,AGREEMENT,0.9902114272117615,AGREEMENT,0.26285714285714284,3.8043478260869565
+D1R-144,RQP0460960,A secure server will be required to ensure confidentiality of customer’s credit card and other details.,NFR,NFR,AGREEMENT,0.9770439267158508,AGREEMENT,0.26285714285714284,3.8043478260869565

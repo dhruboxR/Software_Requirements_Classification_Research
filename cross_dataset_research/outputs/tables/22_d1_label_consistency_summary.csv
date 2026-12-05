@@ -1,0 +1,4 @@
+agreement_status,d1_proposed_label,d2_binary_label,records
+BINARY_LABEL_AGREES,NFR,NFR,17
+BINARY_LABEL_AGREES,FR,FR,4
+BINARY_LABEL_CONFLICT,NFR,FR,1

@@ -1,0 +1,11 @@
+source_a,source_b,shared_unique_normalized_texts,source_a_unique_texts,source_b_unique_texts
+D1,D2,134,966,4961
+D1,D3,0,966,1282
+D1,D4,0,966,1102
+D1,D5,48,966,70
+D2,D3,1,4961,1282
+D2,D4,0,4961,1102
+D2,D5,16,4961,70
+D3,D4,0,1282,1102
+D3,D5,0,1282,70
+D4,D5,0,1102,70

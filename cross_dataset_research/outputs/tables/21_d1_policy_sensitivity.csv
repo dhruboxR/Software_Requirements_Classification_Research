@@ -1,0 +1,6 @@
+policy,starting_records,diagnostic_exclusions,diagnostic_retained,retained_percent,unreviewed_records_retained,external_test_approved
+A_LEXICAL_GE_075,476,14,462,97.0588,422,False
+B_AI_SAME,476,22,454,95.3782,422,False
+C_AI_SAME_OR_MATERIAL,476,38,438,92.0168,422,False
+D_LEXICAL_OR_AI_SAME,476,26,450,94.5378,422,False
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL,476,38,438,92.0168,422,False

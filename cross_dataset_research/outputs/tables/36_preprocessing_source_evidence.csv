@@ -1,0 +1,50 @@
+file,line,category,evidence,source_sha256
+deep_learning_research/scripts/05_distilbert_baseline.py,26,batch_collation,"DataCollatorWithPadding,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,55,text_processing,"TEXT_COL = ""Requirement Text (Original Requirement)""",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,61,tokenization,MAX_LENGTH = 96,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,74,label_mapping,"LABEL_MAP = {""FR"": 0, ""NFR"": 1}",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,180,text_processing,"TEXT_COL,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,214,text_processing,"assert df[TEXT_COL].str.strip().ne("""").all()",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,233,model_export,tokenizer = AutoTokenizer.from_pretrained(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,238,model_export,model = AutoModelForSequenceClassification.from_pretrained(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,241,label_mapping,"id2label={0: ""FR"", 1: ""NFR""},",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,242,label_mapping,"label2id=LABEL_MAP,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,262,label_mapping,LABEL_MAP,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,265,tokenization,self.encodings = tokenizer(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,266,text_processing,"frame[TEXT_COL].tolist(),",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,267,tokenization,"truncation=True,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,268,tokenization,"max_length=MAX_LENGTH,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,269,tokenization,"padding=False,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,287,batch_collation,collator = DataCollatorWithPadding(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,289,tokenization,"padding=True,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,296,batch_collation,train_loader = DataLoader(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,300,batch_collation,"collate_fn=collator,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,305,batch_collation,val_loader = DataLoader(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,309,batch_collation,"collate_fn=collator,",c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,455,model_export,model.save_pretrained(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,460,model_export,tokenizer.save_pretrained(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/05_distilbert_baseline.py,482,model_export,model = AutoModelForSequenceClassification.from_pretrained(,c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49
+deep_learning_research/scripts/18_freeze_final_model.py,51,tokenization,MAX_LENGTH = 96,fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+deep_learning_research/scripts/18_freeze_final_model.py,162,text_processing,"model_type = str(config.get(""model_type"", """")).lower()",fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+deep_learning_research/scripts/18_freeze_final_model.py,170,label_mapping,"label2id = config.get(""label2id"")",fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+deep_learning_research/scripts/18_freeze_final_model.py,172,label_mapping,"if isinstance(label2id, dict):",fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+deep_learning_research/scripts/18_freeze_final_model.py,173,label_mapping,"if ""FR"" in label2id or ""NFR"" in label2id:",fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+deep_learning_research/scripts/18_freeze_final_model.py,175,label_mapping,"label2id.get(""FR"") == 0",fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+deep_learning_research/scripts/18_freeze_final_model.py,176,label_mapping,"and label2id.get(""NFR"") == 1,",fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd
+final_model/scripts/00_verify_final_model.py,42,model_export,"MODEL_DIR = ROOT / ""model"" / ""distilbert_seed42""",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,61,tokenization,EXPECTED_MAX_LENGTH = 96,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,261,model_export,config = AutoConfig.from_pretrained(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,278,label_mapping,"label2id = getattr(config, ""label2id"", {})",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,280,label_mapping,"if ""FR"" in label2id or ""NFR"" in label2id:",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,282,label_mapping,"label2id.get(""FR"") == 0",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,283,label_mapping,"and label2id.get(""NFR"") == 1,",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,311,model_export,tokenizer = AutoTokenizer.from_pretrained(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,321,model_export,tokenizer = AutoTokenizer.from_pretrained(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,330,model_export,tokenizer = AutoTokenizer.from_pretrained(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,342,model_export,tokenizer.save_pretrained(str(TOKENIZER_DIR)),fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,347,model_export,packaged_tokenizer = AutoTokenizer.from_pretrained(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,357,tokenization,probe = packaged_tokenizer(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,359,tokenization,"truncation=True,",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,360,tokenization,"max_length=EXPECTED_MAX_LENGTH,",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,361,tokenization,"padding=False,",fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00
+final_model/scripts/00_verify_final_model.py,396,model_export,model = AutoModelForSequenceClassification.from_pretrained(,fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00

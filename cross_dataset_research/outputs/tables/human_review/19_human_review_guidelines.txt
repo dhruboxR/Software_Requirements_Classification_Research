@@ -1,0 +1,47 @@
+D1-D2 SEMANTIC REQUIREMENT REVIEW
+=================================================================
+
+Review each requirement pair independently.
+Use the requirements' meaning only.
+
+DECISIONS:
+SAME_REQUIREMENT
+RELATED_MATERIAL_DIFFERENCE
+RELATED_DISTINCT_REQUIREMENT
+UNRELATED
+UNCERTAIN
+
+SAME_REQUIREMENT:
+Same actor, action, object and material constraints.
+Minor wording differences are acceptable.
+
+RELATED_MATERIAL_DIFFERENCE:
+Same general intent, but meaningful numerical,
+actor, object, scope or negation differences.
+
+RELATED_DISTINCT_REQUIREMENT:
+Related topic but a distinct required behavior
+or property.
+
+UNRELATED:
+Different requirements despite shared words.
+
+UNCERTAIN:
+Insufficient context to decide.
+
+MATERIAL DIFFERENCE:
+Record changes in actors, numbers, constraints,
+negation, system scope, or intended behavior.
+
+CONFIDENCE:
+HIGH, MEDIUM, or LOW.
+
+Complete both reviews independently.
+Do not consult similarity scores, class labels,
+model predictions, or the other reviewer.
+
+After both reviews, resolve disagreements using
+a documented adjudication process.
+
+Do not change the sample or approval status
+based on model performance.

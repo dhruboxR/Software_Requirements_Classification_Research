@@ -1,0 +1,16 @@
+reference_group,threshold,candidate_records_at_or_above,candidate_records_below,total_candidates
+train,0.75,9,467,476
+train,0.85,2,474,476
+train,0.95,1,475,476
+validation,0.75,5,471,476
+validation,0.85,0,476,476
+validation,0.95,0,476,476
+test,0.75,3,473,476
+test,0.85,1,475,476
+test,0.95,1,475,476
+raw_d2,0.75,14,462,476
+raw_d2,0.85,3,473,476
+raw_d2,0.95,2,474,476
+any_d2_reference,0.75,14,462,476
+any_d2_reference,0.85,3,473,476
+any_d2_reference,0.95,2,474,476

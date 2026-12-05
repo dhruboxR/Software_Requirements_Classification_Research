@@ -1,0 +1,5 @@
+source,records,unique_normalized_texts,extra_duplicate_occurrences,exact_overlap_raw_d2,normalized_overlap_raw_d2,exact_overlap_frozen_d2,normalized_overlap_frozen_d2,overlap_frozen_train,overlap_frozen_validation,overlap_frozen_test,overlap_other_external_sources,no_normalized_overlap_raw_d2
+D1,979,966,13,128,138,119,129,85,21,23,55,841
+D3,1292,1282,10,0,1,0,1,0,0,1,0,1291
+D4,1520,1102,418,0,0,0,0,0,0,0,0,1520
+D5,70,70,0,15,16,12,13,8,1,4,48,54

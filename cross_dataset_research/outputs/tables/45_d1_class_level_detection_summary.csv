@@ -1,0 +1,3 @@
+class,unreviewed_population,reviewed_candidates,detected_equivalent_candidates,observed_detection_fraction,wilson_lower_descriptive,wilson_upper_descriptive,independently_verified
+FR,142,24,0,0.0,1.3877787807814457e-17,0.13797620467498017,False
+NFR,219,36,2,0.05555555555555555,0.015369986664161853,0.18144657208647252,False

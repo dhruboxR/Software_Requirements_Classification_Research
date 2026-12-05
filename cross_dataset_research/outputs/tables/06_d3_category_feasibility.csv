@@ -1,0 +1,6 @@
+category_status,records,unique_normalized_texts,overlap_original_d2,repeated_text_records,overlap_or_repetition_review
+OTHER_TAXONOMY_REVIEW,494,490,0,8,8
+PROVISIONAL_FR_CATEGORY,399,397,0,4,4
+PROVISIONAL_NFR_CATEGORY,367,366,1,2,3
+UNMATCHED_ORIGINAL_REFERENCE,25,25,0,0,0
+MULTI_LABEL_REVIEW,7,4,0,6,6

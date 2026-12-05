@@ -1,0 +1,10 @@
+gate,status,detail
+Original D1 provenance screening,COMPLETED_WITH_LIMITATIONS,PROMISE text matching and project audit
+Frozen D2 separation,SCREENED_NOT_PROVEN,Detected project overlap screened; full provenance unresolved
+Exact text overlap,COMPLETED,Earlier normalized-text screening
+Lexical and embedding retrieval,COMPLETED,Two exploratory retrieval methods
+AI-assisted semantic assessment,PARTIAL,115 unique candidates; 191 pairs; no human validation
+Unreviewed candidates,UNRESOLVED,361 retained candidates not assessed
+Binary label taxonomy,PROVISIONAL,PROMISE categories mapped to FR/NFR; semantic correctness not adjudicated
+Full semantic independence,NOT_VERIFIED,Top-k retrieval cannot prove absence of equivalent requirements
+External evaluation protocol,NOT_APPROVED,No external classifier inference

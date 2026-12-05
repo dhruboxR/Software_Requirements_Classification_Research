@@ -1,0 +1,5 @@
+scenario,starting_pool,excluded,retained,unreviewed_retained,evaluation_approved
+P1_EXCLUDE_AI_EQUIVALENT,476,46,430,361,False
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL,476,88,388,361,False
+P3_EXCLUDE_ALL_RELATED,476,101,375,361,False
+P4_EXCLUDE_ALL_REVIEWED,476,115,361,361,False

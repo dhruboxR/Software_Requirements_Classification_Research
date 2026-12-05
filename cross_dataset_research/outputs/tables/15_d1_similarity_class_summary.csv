@@ -1,0 +1,3 @@
+proposed_binary_label,records,mean_max_similarity,median_max_similarity,similarity_ge_075,similarity_ge_085,similarity_ge_095
+FR,188,0.34619668,0.31933275,3,0,0
+NFR,288,0.37576926,0.33837223,11,3,2

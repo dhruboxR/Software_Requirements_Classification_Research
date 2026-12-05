@@ -1,0 +1,13 @@
+gate,status,detail
+Training maximum length,PASS,MAX_LENGTH=96
+Freezing maximum length,PASS,MAX_LENGTH=96
+Final verification maximum length,PASS,EXPECTED_MAX_LENGTH=96
+Original input text column,PASS,TEXT_COL=Requirement Text (Original Requirement)
+Original training seed,PASS,SEED=42
+Original pretrained model name,PASS,MODEL_NAME=distilbert/distilbert-base-uncased
+Checkpoint architecture,PASS,['DistilBertForSequenceClassification']
+Checkpoint FR/NFR label mapping,PASS,"{'FR': 0, 'NFR': 1}"
+Checkpoint unchanged since Script 34,PASS,4 artifact hashes matched
+Training tokenization source evidence,PASS,"Look for truncation=True, max_length=MAX_LENGTH, padding=False"
+Batch-padding source evidence,PASS,Collation or batch-padding statements found; execution path requires confirmation
+Tokenizer supports 96-token sequences,PASS,Saved tokenizer model_max_length=512

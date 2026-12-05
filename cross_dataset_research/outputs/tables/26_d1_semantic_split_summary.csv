@@ -1,0 +1,5 @@
+relationship,reviewed_pairs,train_matches,validation_matches,test_matches,outside_frozen
+RELATED_DISTINCT_REQUIREMENT,13,7,1,5,0
+RELATED_MATERIAL_DIFFERENCE,42,27,10,4,1
+SAME_REQUIREMENT,46,30,7,9,0
+UNRELATED,14,11,1,2,0
