@@ -1,0 +1,3114 @@
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 00
+SOURCE INVENTORY AND FEASIBILITY AUDIT
+========================================================================
+
+Input: Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv
+Records: 8,854
+Columns: 6
+
+COLUMN SCHEMA
+01. Requirement ID
+02. Project ID
+03. Project Name
+04. Datasets
+05. Requirement Text (Original Requirement)
+06. Class
+
+DETECTED COLUMNS
+source    : Datasets
+label     : Class
+text      : Requirement Text (Original Requirement)
+project   : Project ID
+
+SOURCE DISTRIBUTION
+------------------------------------------------------------------------
+D1: 979 records (11.06%)
+D2: 4,993 records (56.39%)
+D3: 1,292 records (14.59%)
+D4: 1,520 records (17.17%)
+D5: 70 records (0.79%)
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/00_source_inventory.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/00_source_label_distribution.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/00_source_inventory.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/00_source_inventory_report.txt
+
+RESEARCH STATUS
+Source inventory: COMPLETED
+Source verification: PENDING
+Label harmonization: PENDING
+Cross-source overlap audit: PENDING
+External evaluation: NOT STARTED
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 01
+SOURCE AND LABEL TAXONOMY AUDIT
+========================================================================
+
+SOURCE-LEVEL AUDIT
+------------------------------------------------------------------------
+
+D1: 979 records | 13 observed label values
+  F              444  FR-LIKE NAME
+  SE             122  REQUIRES TAXONOMY REVIEW
+  US              84  REQUIRES TAXONOMY REVIEW
+  O               77  REQUIRES TAXONOMY REVIEW
+  PE              67  REQUIRES TAXONOMY REVIEW
+  LF              51  REQUIRES TAXONOMY REVIEW
+  A               30  REQUIRES TAXONOMY REVIEW
+  MN              24  REQUIRES TAXONOMY REVIEW
+  SC              21  REQUIRES TAXONOMY REVIEW
+  FT              18  REQUIRES TAXONOMY REVIEW
+  L               15  REQUIRES TAXONOMY REVIEW
+  <BLANK>         14  MISSING LABEL
+  PO              12  REQUIRES TAXONOMY REVIEW
+
+D2: 4,993 records | 11 observed label values
+  FR            3272  FR-LIKE NAME
+  NFR           1691  NFR-LIKE NAME
+  SE               9  REQUIRES TAXONOMY REVIEW
+  <BLANK>          5  MISSING LABEL
+  O                4  REQUIRES TAXONOMY REVIEW
+  L                4  REQUIRES TAXONOMY REVIEW
+  LF               2  REQUIRES TAXONOMY REVIEW
+  FT               2  REQUIRES TAXONOMY REVIEW
+  PE               2  REQUIRES TAXONOMY REVIEW
+  US               1  REQUIRES TAXONOMY REVIEW
+  A                1  REQUIRES TAXONOMY REVIEW
+
+D3: 1,292 records | 11 observed label values
+  NSR            781  REQUIRES TAXONOMY REVIEW
+  THE             93  REQUIRES TAXONOMY REVIEW
+  CON             67  REQUIRES TAXONOMY REVIEW
+  THO             60  REQUIRES TAXONOMY REVIEW
+  MAI             57  REQUIRES TAXONOMY REVIEW
+  IMM             47  REQUIRES TAXONOMY REVIEW
+  IND             45  REQUIRES TAXONOMY REVIEW
+  AVA             39  REQUIRES TAXONOMY REVIEW
+  AUD             38  REQUIRES TAXONOMY REVIEW
+  SUR             33  REQUIRES TAXONOMY REVIEW
+  INT             32  REQUIRES TAXONOMY REVIEW
+
+D4: 1,520 records | 2 observed label values
+  FR            1368  FR-LIKE NAME
+  NFR            152  NFR-LIKE NAME
+
+D5: 70 records | 6 observed label values
+  F               45  FR-LIKE NAME
+  SE              10  REQUIRES TAXONOMY REVIEW
+  LF               4  REQUIRES TAXONOMY REVIEW
+  US               4  REQUIRES TAXONOMY REVIEW
+  O                4  REQUIRES TAXONOMY REVIEW
+  L                3  REQUIRES TAXONOMY REVIEW
+
+SOURCE QUALITY SUMMARY
+source  records  unique_original_labels  unique_projects  missing_labels  missing_texts  missing_project_ids  missing_requirement_ids  unique_normalized_texts  extra_normalized_text_occurrences
+    D1      979                      12               46              14              0                    0                        0                      966                                 13
+    D2     4993                      10                7               5              0                    1                        0                     4961                                 32
+    D3     1292                      11              104               0              0                    0                        0                     1282                                 10
+    D4     1520                       2                5               0              0                    0                        0                     1102                                418
+    D5       70                       6                1               0              0                    0                        0                       70                                  0
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/01_source_quality_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/01_source_label_taxonomy.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/01_source_project_support.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/01_source_label_audit.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/01_source_label_audit_report.txt
+
+RESEARCH STATUS
+Original labels: INVENTORIED
+Source quality: DESCRIBED
+FR/NFR mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 02
+CROSS-SOURCE OVERLAP AND INDEPENDENCE AUDIT
+========================================================================
+
+EXTERNAL SOURCE COMPARISON
+------------------------------------------------------------------------
+
+D1
+  records: 979
+  unique_normalized_texts: 966
+  extra_duplicate_occurrences: 13
+  exact_overlap_raw_d2: 128
+  normalized_overlap_raw_d2: 138
+  exact_overlap_frozen_d2: 119
+  normalized_overlap_frozen_d2: 129
+  overlap_frozen_train: 85
+  overlap_frozen_validation: 21
+  overlap_frozen_test: 23
+  overlap_other_external_sources: 55
+  no_normalized_overlap_raw_d2: 841
+
+D3
+  records: 1292
+  unique_normalized_texts: 1282
+  extra_duplicate_occurrences: 10
+  exact_overlap_raw_d2: 0
+  normalized_overlap_raw_d2: 1
+  exact_overlap_frozen_d2: 0
+  normalized_overlap_frozen_d2: 1
+  overlap_frozen_train: 0
+  overlap_frozen_validation: 0
+  overlap_frozen_test: 1
+  overlap_other_external_sources: 0
+  no_normalized_overlap_raw_d2: 1291
+
+D4
+  records: 1520
+  unique_normalized_texts: 1102
+  extra_duplicate_occurrences: 418
+  exact_overlap_raw_d2: 0
+  normalized_overlap_raw_d2: 0
+  exact_overlap_frozen_d2: 0
+  normalized_overlap_frozen_d2: 0
+  overlap_frozen_train: 0
+  overlap_frozen_validation: 0
+  overlap_frozen_test: 0
+  overlap_other_external_sources: 0
+  no_normalized_overlap_raw_d2: 1520
+
+D5
+  records: 70
+  unique_normalized_texts: 70
+  extra_duplicate_occurrences: 0
+  exact_overlap_raw_d2: 15
+  normalized_overlap_raw_d2: 16
+  exact_overlap_frozen_d2: 12
+  normalized_overlap_frozen_d2: 13
+  overlap_frozen_train: 8
+  overlap_frozen_validation: 1
+  overlap_frozen_test: 4
+  overlap_other_external_sources: 48
+  no_normalized_overlap_raw_d2: 54
+
+PAIRWISE SOURCE OVERLAP
+source_a source_b  shared_unique_normalized_texts  source_a_unique_texts  source_b_unique_texts
+      D1       D2                             134                    966                   4961
+      D1       D3                               0                    966                   1282
+      D1       D4                               0                    966                   1102
+      D1       D5                              48                    966                     70
+      D2       D3                               1                   4961                   1282
+      D2       D4                               0                   4961                   1102
+      D2       D5                              16                   4961                     70
+      D3       D4                               0                   1282                   1102
+      D3       D5                               0                   1282                     70
+      D4       D5                               0                   1102                     70
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/02_external_overlap_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/02_external_overlap_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/02_pairwise_source_overlap.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/02_cross_source_overlap.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/02_cross_source_overlap_report.txt
+
+RESEARCH STATUS
+Exact text overlap: CHECKED
+Normalized text overlap: CHECKED
+Semantic near-duplicate overlap: PENDING
+Source independence: NOT ESTABLISHED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 03
+ORIGINAL-TO-UNIFIED LABEL TRANSFORMATION AUDIT
+========================================================================
+
+ORIGINAL SOURCE INVENTORY
+------------------------------------------------------------------------
+D3: 1,292 records
+D4: 1,520 records
+
+PROCESSING D3
+------------------------------------------------------------------------
+Original records: 1,292
+Mapped records: 1,267
+Unaccounted records: 25
+Coverage: 98.06%
+Mapping count reconciliation: INCOMPLETE / INCONSISTENT
+
+LABEL-LEVEL DIFFERENCES
+  AVA: original=39, mapped=38, difference=1
+  IMM: original=47, mapped=46, difference=1
+  IND: original=45, mapped=42, difference=3
+  INT: original=32, mapped=29, difference=3
+  MAI: original=57, mapped=56, difference=1
+  NSR: original=781, mapped=770, difference=11
+  THE: original=93, mapped=89, difference=4
+  THO: original=60, mapped=59, difference=1
+
+PROCESSING D4
+------------------------------------------------------------------------
+Original records: 1,520
+Mapped records: 1,518
+Unaccounted records: 2
+Coverage: 99.87%
+Mapping count reconciliation: INCOMPLETE / INCONSISTENT
+
+LABEL-LEVEL DIFFERENCES
+  FR: original=1368, mapped=1366, difference=2
+
+========================================================================
+FINAL MAPPING COVERAGE SUMMARY
+========================================================================
+source  original_records  mapped_records  unaccounted_records  coverage_percentage  complete
+    D3              1292            1267                   25              98.0650     False
+    D4              1520            1518                    2              99.8684     False
+
+TRANSFORMATION REVIEW SUMMARY
+source                    review_reason  mapped_records
+    D3    NSR_MIXED_ORIGINAL_CATEGORIES             766
+    D3  D3_SOURCE_TAXONOMY_VERIFICATION             494
+    D3             MULTI_LABEL_ORIGINAL               7
+    D4   ORIGINAL_TAXONOMY_VERIFICATION            1353
+    D4         OTHER_CATEGORY_AMBIGUITY              73
+    D4          BINARY_LABEL_CONSISTENT              48
+    D4  QUALITY_CATEGORY_MAPPING_REVIEW              38
+    D4 NONFUNCTIONAL_TO_FR_DISAGREEMENT               4
+    D4   FUNCTIONAL_TO_NFR_DISAGREEMENT               2
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/03_label_transformation_evidence.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/03_mapping_coverage_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/03_label_mapping_discrepancies.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/03_transformation_review_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/03_label_mapping_review_worksheet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/03_transformation_audit.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/03_transformation_audit_report.txt
+
+RESEARCH STATUS
+Mapping count reconciliation: INCOMPLETE / INCONSISTENT
+Original transformation evidence: CONSOLIDATED
+Mapping discrepancies: DOCUMENTED
+FR/NFR mapping: NOT APPROVED
+Independent annotation verification: PENDING
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+Script 03 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 04
+MAPPING PROVENANCE RECONCILIATION
+========================================================================
+
+D3
+--------------------------------------------------
+source: D3
+original_records: 1292
+mapped_records: 1267
+unaccounted_records: 25
+expected_mapped_records: 1267
+historical_mapping_reproduced: True
+unmatched_file_agrees: True
+reconciliation_passed: True
+remaining_issue: Original source labels unavailable for unmatched records
+
+D4
+--------------------------------------------------
+source: D4
+original_records: 1520
+mapped_records: 1518
+unaccounted_records: 2
+expected_mapped_records: 1518
+multiple_source_label_records: 2
+invalid_source_label_records: 0
+historical_mapping_reproduced: True
+reconciliation_passed: True
+remaining_issue: Multiple source labels require an explicit annotation policy
+
+========================================================================
+FINAL RECONCILIATION SUMMARY
+========================================================================
+source  original_records  mapped_records  unaccounted_records  expected_mapped_records  historical_mapping_reproduced unmatched_file_agrees  reconciliation_passed                                              remaining_issue  multiple_source_label_records  invalid_source_label_records
+    D3              1292            1267                   25                     1267                           True                  True                   True     Original source labels unavailable for unmatched records                            NaN                           NaN
+    D4              1520            1518                    2                     1518                           True                   NaN                   True Multiple source labels require an explicit annotation policy                            2.0                           0.0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/04_mapping_reconciliation_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/04_unresolved_mapping_records.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/04_mapping_reconciliation.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/04_mapping_reconciliation_report.txt
+
+RESEARCH STATUS
+Historical mapping reconciliation: PASS
+Original annotation verification: PENDING
+FR/NFR mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+Script 04 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 05
+D3 ORIGINAL TAXONOMY CONSISTENCY AUDIT
+========================================================================
+
+MATCH COVERAGE
+Total D3 records: 1292
+Matched: 1267
+Unmatched: 25
+
+NSR ORIGINAL-CATEGORY SUMMARY
+combined_label     original_label_signature  records  diagnostic_category
+           NSR                Functionality      399  FUNCTIONAL_CATEGORY
+           NSR                  Performance      180     QUALITY_CATEGORY
+           NSR                    Usability      123     QUALITY_CATEGORY
+           NSR                  Portability       63     QUALITY_CATEGORY
+           NSR      Functionality|Usability        2 MULTI_LABEL_ORIGINAL
+           NSR Authentication|Functionality        1 MULTI_LABEL_ORIGINAL
+           NSR    Functionality|Performance        1 MULTI_LABEL_ORIGINAL
+           NSR                    usability        1     QUALITY_CATEGORY
+
+NSR REVIEW REASONS
+               review_reason  records  percentage_of_matched_nsr
+      NSR_FROM_FUNCTIONALITY      399                    51.8182
+   NSR_FROM_QUALITY_CATEGORY      367                    47.6623
+MULTIPLE_ORIGINAL_CATEGORIES        4                     0.5195
+
+RESEARCH STATUS
+D3 original taxonomy: CHARACTERIZED
+NSR category composition: AUDITED
+Original definitions: NOT VERIFIED
+Binary FR/NFR mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/05_d3_original_taxonomy_composition.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/05_d3_nsr_category_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/05_d3_record_review.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/05_d3_review_reason_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/05_d3_taxonomy_consistency.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/05_d3_taxonomy_consistency_report.txt
+
+Script 05 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 06
+D3 BINARY CLASSIFICATION FEASIBILITY AUDIT
+========================================================================
+
+CATEGORY FEASIBILITY SUMMARY
+             category_status  records  unique_normalized_texts  overlap_original_d2  repeated_text_records  overlap_or_repetition_review
+       OTHER_TAXONOMY_REVIEW      494                      490                    0                      8                             8
+     PROVISIONAL_FR_CATEGORY      399                      397                    0                      4                             4
+    PROVISIONAL_NFR_CATEGORY      367                      366                    1                      2                             3
+UNMATCHED_ORIGINAL_REFERENCE       25                       25                    0                      0                             0
+          MULTI_LABEL_REVIEW        7                        4                    0                      6                             6
+
+OVERALL FEASIBILITY
+total_d3_records: 1292
+reference_matched: 1267
+reference_unmatched: 25
+provisional_category_candidates: 766
+candidate_records_without_normalized_d2_overlap: 765
+candidate_records_without_d2_overlap_or_d3_repetition: 759
+unique_d3_texts: 1282
+category_mappings_approved: False
+external_test_approved: False
+semantic_independence_established: False
+training_performed: False
+inference_performed: False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/06_d3_category_feasibility.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/06_d3_record_screening_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/06_d3_feasibility.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/06_d3_feasibility_report.txt
+
+RESEARCH STATUS
+Original category inventory: VERIFIED AGAINST COMPARISON
+Provisional category feasibility: MEASURED
+Normalized D2 overlap: SCREENED
+Original taxonomy approval: PENDING
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 06 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 07
+COMPLETE D3 ORIGINAL TAXONOMY REVIEW
+========================================================================
+
+ORIGINAL CATEGORY INVENTORY
+normalized_category              original_spellings  record_count  project_count  multi_label_records                   review_hint  binary_mapping_approved
+      functionality                   Functionality           404             92                    5 FUNCTIONAL_CATEGORY_CANDIDATE                    False
+        performance                     Performance           181             82                    1    QUALITY_CATEGORY_CANDIDATE                    False
+          usability             Usability|usability           126             67                    2    QUALITY_CATEGORY_CANDIDATE                    False
+     authentication                  Authentication            89             50                    2      SECURITY_CATEGORY_REVIEW                    False
+    confidentiality Confidentiality|confidentiality            66             40                    0      SECURITY_CATEGORY_REVIEW                    False
+        portability                     Portability            63             44                    0    QUALITY_CATEGORY_CANDIDATE                    False
+      authorisation                   Authorisation            58             40                    0      SECURITY_CATEGORY_REVIEW                    False
+    maintainability                 Maintainability            53             40                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+           immunity                        Immunity            47             40                    2      SECURITY_CATEGORY_REVIEW                    False
+         intrusiond                      IntrusionD            41             24                    0      SECURITY_CATEGORY_REVIEW                    False
+           auditing                        Auditing            38             27                    0      SECURITY_CATEGORY_REVIEW                    False
+       availability                    Availability            38             30                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+      survivability                   Survivability            33             23                    0    RESILIENCE_CATEGORY_REVIEW                    False
+          integrity                       Integrity            31             28                    2      SECURITY_CATEGORY_REVIEW                    False
+     maintenability                  Maintenability             2              2                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+     identification                  Identification             2              2                    0   BEHAVIOR_OR_SECURITY_REVIEW                    False
+          detection                       Detection             1              1                    0   BEHAVIOR_OR_SECURITY_REVIEW                    False
+     maintanability                  Maintanability             1              1                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+
+SUMMARY
+total_d3_records: 1292
+matched_records: 1267
+unmatched_records: 25
+multi_label_records: 7
+distinct_original_categories: 18
+category_occurrences: 1274
+category_mapping_approved: False
+external_evaluation_approved: False
+training_performed: False
+inference_performed: False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/07_d3_original_category_inventory.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/07_d3_category_transformations.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/07_d3_taxonomy_review_worksheet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/07_d3_unresolved_case_index.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/07_d3_taxonomy_review.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/07_d3_taxonomy_review_report.txt
+
+Script 07 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 08
+INDEPENDENT DOSSPRE SOURCE VERIFICATION
+========================================================================
+
+INPUT VERIFICATION
+Original DOSSPRE records: 1316
+Unified D3 records: 1292
+Historical comparison records: 1292
+
+ORIGINAL DOSSPRE CATEGORIES
+original_category  records  unique_texts  projects
+    Functionality      419           407        99
+      Performance      182           181        84
+        Usability      133           126        70
+   Authentication       93            91        52
+      Portability       66            65        47
+  Confidentiality       65            65        38
+    Authorisation       59            59        38
+  Maintainability       55            54        43
+         Immunity       47            47        39
+       IntrusionD       44            44        20
+     Availability       39            38        30
+         Auditing       38            38        26
+        Integrity       34            33        23
+    Survivability       34            32        26
+   Maintenability        2             2         2
+   Identification        2             2         1
+        Detection        1             1         1
+   Maintanability        1             1         1
+  confidentiality        1             1         1
+        usability        1             1         1
+
+INDEPENDENT SOURCE VERIFICATION
+original_dosspre_rows: 1316
+original_unique_normalized_texts: 1284
+unified_d3_rows: 1292
+historical_matched_rows: 1267
+independently_matched_rows: 1267
+independently_unmatched_rows: 25
+match_status_disagreements: 0
+original_label_disagreements: 0
+newly_matched_historical_unmatched: 0
+historical_matched_not_reproduced: 0
+original_source_taxonomy_verified: False
+binary_mapping_approved: False
+external_evaluation_approved: False
+training_performed: False
+inference_performed: False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/08_dosspre_original_category_inventory.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/08_d3_independent_source_matching.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/08_d3_source_verification.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/08_d3_source_verification_report.txt
+
+RESEARCH STATUS
+Original DOSSPRE file: LOADED
+Independent text matching: COMPLETED
+Historical matching comparison: COMPLETED
+Original category definitions: NOT VERIFIED
+Binary mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+Script 08 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 09
+DOSSPRE PUBLISHER TAXONOMY ALIGNMENT
+========================================================================
+
+TAXONOMY ALIGNMENT SUMMARY
+                        status unified_label  records
+CATEGORY_NOT_IN_PUBLISHER_LIST           IND        1
+CATEGORY_NOT_IN_PUBLISHER_LIST           THE        1
+CATEGORY_NOT_IN_PUBLISHER_LIST           THO        1
+       DOCUMENTED_NSR_CATEGORY           NSR      766
+        DOCUMENTED_SR_CATEGORY           AUD       38
+        DOCUMENTED_SR_CATEGORY           AVA       38
+        DOCUMENTED_SR_CATEGORY           CON       67
+        DOCUMENTED_SR_CATEGORY           IMM       45
+        DOCUMENTED_SR_CATEGORY           IND       41
+        DOCUMENTED_SR_CATEGORY           INT       28
+        DOCUMENTED_SR_CATEGORY           MAI       56
+        DOCUMENTED_SR_CATEGORY           SUR       33
+        DOCUMENTED_SR_CATEGORY           THE       87
+        DOCUMENTED_SR_CATEGORY           THO       58
+            MULTI_LABEL_REVIEW           IMM        1
+            MULTI_LABEL_REVIEW           INT        1
+            MULTI_LABEL_REVIEW           NSR        4
+            MULTI_LABEL_REVIEW           THE        1
+  ORIGINAL_REFERENCE_UNMATCHED           AVA        1
+  ORIGINAL_REFERENCE_UNMATCHED           IMM        1
+  ORIGINAL_REFERENCE_UNMATCHED           IND        3
+  ORIGINAL_REFERENCE_UNMATCHED           INT        3
+  ORIGINAL_REFERENCE_UNMATCHED           MAI        1
+  ORIGINAL_REFERENCE_UNMATCHED           NSR       11
+  ORIGINAL_REFERENCE_UNMATCHED           THE        4
+  ORIGINAL_REFERENCE_UNMATCHED           THO        1
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/09_d3_publisher_taxonomy_records.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/09_d3_publisher_taxonomy_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/09_d3_publisher_taxonomy.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/09_d3_publisher_taxonomy_report.txt
+
+RESEARCH STATUS
+Publisher taxonomy: DOCUMENTED
+Original SR/NSR distinction: RECORDED
+FR/NFR binary mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 10
+D1 PROMISE PROVENANCE AND TAXONOMY VERIFICATION
+========================================================================
+
+D1 LABEL AGREEMENT SUMMARY
+                label_status  records
+       ORIGINAL_LABEL_AGREES      937
+UNMATCHED_ORIGINAL_REFERENCE       33
+    ORIGINAL_LABEL_DISAGREES        9
+
+ORIGINAL-TO-UNIFIED TRANSFORMATIONS
+original_labels unified_label  records
+              F             F      425
+             SE            SE      121
+             US            US       83
+              O             O       75
+             PE            PE       66
+             LF            LF       50
+              A             A       29
+             MN            MN       24
+             SC            SC       20
+             FT            FT       18
+              L             L       14
+             PO            PO       12
+              A            SC        1
+              L             F        1
+              O            SE        1
+              O            LF        1
+             LF            US        1
+             PE             A        1
+             SC             O        1
+             SE             L        1
+             US            PE        1
+
+D1 OVERLAP BY UNIFIED LABEL
+unified_label  records  promise_matches  original_d2_overlap  train_overlap  validation_overlap  test_overlap
+                    14                0                    0              0                   0             0
+            A       30               30                    3              2                   1             0
+            F      444              426                   74             50                  10            13
+           FT       18               18                    5              4                   0             1
+            L       15               15                    0              0                   0             0
+           LF       51               51                    4              1                   0             1
+           MN       24               24                    0              0                   0             0
+            O       77               76                   12              7                   4             1
+           PE       67               67                    7              2                   1             0
+           PO       12               12                    2              1                   0             1
+           SC       21               21                    5              3                   1             1
+           SE      122              122                   16             10                   1             3
+           US       84               84                   10              5                   3             2
+
+RESEARCH SUMMARY
+d1_records: 979
+original_promise_records: 969
+matched_to_promise: 946
+unmatched_to_promise: 33
+historical_matches_reproduced: True
+original_label_agreements: 937
+original_label_disagreements: 9
+multiple_original_label_records: 0
+raw_d2_overlap_records: 138
+frozen_train_overlap: 85
+frozen_validation_overlap: 21
+frozen_test_overlap: 23
+source_project_identity_verified: False
+fr_nfr_mapping_approved: False
+external_evaluation_approved: False
+semantic_independence_verified: False
+training_performed: False
+inference_performed: False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/10_d1_label_agreement_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/10_d1_label_transformations.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/10_d1_label_overlap_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/10_d1_provenance_review.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/10_d1_promise_verification.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/10_d1_promise_verification_report.txt
+
+RESEARCH STATUS
+PROMISE text matching: VERIFIED
+Original label comparison: COMPLETED
+Project identity: NOT VERIFIED
+FR/NFR mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+Script 10 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 11
+D1 PRELIMINARY CANDIDATE SCREENING
+========================================================================
+
+CLASS-SPECIFIC SCREENING
+unified_label  total_records  matched_agreement  overlapping_d2  repeated_text_records  preliminary_candidates
+            F            444                425              74                      8                     351
+           SE            122                121              16                      0                     105
+           US             84                 83              10                      8                      65
+            O             77                 75              12                      0                      63
+           PE             67                 66               7                      6                      57
+           LF             51                 50               4                      4                      44
+            A             30                 29               3                      0                      26
+           MN             24                 24               0                      0                      24
+           SC             21                 20               5                      0                      15
+           FT             18                 18               5                      0                      13
+            L             15                 14               0                      0                      14
+                          14                  0               0                      0                       0
+           PO             12                 12               2                      0                      10
+
+SCREENING REASONS
+                                     screening_reason  records
+                             PASSES_INITIAL_SCREENING      787
+                             OVERLAP_WITH_ORIGINAL_D2      128
+                         UNMATCHED_ORIGINAL_REFERENCE       27
+                                   REPEATED_WITHIN_D1       14
+                             ORIGINAL_LABEL_DISAGREES        9
+          OVERLAP_WITH_ORIGINAL_D2|REPEATED_WITHIN_D1        8
+      UNMATCHED_ORIGINAL_REFERENCE|REPEATED_WITHIN_D1        4
+UNMATCHED_ORIGINAL_REFERENCE|OVERLAP_WITH_ORIGINAL_D2        2
+
+OVERALL SCREENING
+original_d1_records: 979
+original_label_agreements: 937
+d2_overlapping_records: 138
+repeated_text_records: 26
+unique_normalized_texts: 966
+preliminary_candidates: 787
+excluded_records: 192
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/11_d1_candidate_class_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/11_d1_screening_reason_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/11_d1_candidate_screening_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/11_d1_candidate_screening.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/11_d1_candidate_screening_report.txt
+
+RESEARCH STATUS
+PROMISE label agreement: VERIFIED
+Normalized D2 overlap: SCREENED
+D1 repeated texts: SCREENED
+Preliminary candidates: IDENTIFIED
+Original FR/NFR taxonomy: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 11 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 12
+D1 PROJECT-LEVEL INDEPENDENCE AUDIT
+========================================================================
+
+CANDIDATE PROJECT RISK SUMMARY
+                 review_status  records
+    NO_SHARED_PROJECT_DETECTED      476
+SHARED_PROMISE_PROJECT_WITH_D2      311
+
+OVERALL RESULTS
+d1_records: 979
+preliminary_candidates: 787
+d2_records: 4993
+d2_records_matching_promise_reference: 151
+distinct_promise_projects_observed_in_d2: 11
+candidates_with_shared_promise_project: 311
+candidates_with_ambiguous_source_project: 0
+candidates_without_source_project_match: 0
+candidates_without_detected_shared_project: 476
+project_independence_verified: False
+fr_nfr_mapping_approved: False
+external_evaluation_approved: False
+training_performed: False
+inference_performed: False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/12_d1_project_risk_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/12_d1_project_crosswalk.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/12_d1_project_risk_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/12_d2_promise_project_coverage.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/12_d1_project_independence.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/12_d1_project_independence_report.txt
+
+RESEARCH STATUS
+Source-project relationships: SCREENED
+Project independence: NOT APPROVED
+FR/NFR mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+Script 12 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 13
+D1 SPLIT-AWARE PROJECT CONTAMINATION AUDIT
+========================================================================
+
+CANDIDATE PROJECT RISK
+                     risk_status  records
+   NO_SHARED_D2_PROJECT_DETECTED      476
+     SHARES_FROZEN_TRAIN_PROJECT      188
+ SHARES_FROZEN_TEST_PROJECT_ONLY       76
+    SHARES_OTHER_D2_PROJECT_ONLY       45
+SHARES_FROZEN_VALIDATION_PROJECT        2
+
+FROZEN D2 SPLIT COVERAGE
+     split  frozen_rows  frozen_rows_matching_promise  distinct_original_promise_projects  d1_candidates_sharing_project
+     train         3378                            91                                   8                            188
+validation          728                            24                                   7                            179
+      test          727                            24                                   8                            258
+
+OVERALL RESULTS
+preliminary_candidates: 787
+d2_records_matched_to_promise: 151
+distinct_projects_any_d2: 11
+candidates_sharing_frozen_train_project: 188
+candidates_sharing_frozen_validation_project: 179
+candidates_sharing_frozen_test_project: 258
+candidates_sharing_model_development_project: 190
+candidates_sharing_any_d2_project: 311
+candidates_without_detected_shared_d2_project: 476
+other_d2_rows_matching_promise_by_text_screen: 10
+project_independence_approved: False
+external_evaluation_approved: False
+training_performed: False
+inference_performed: False
+
+RESEARCH STATUS
+Split-aware project screening: COMPLETED
+Project independence: NOT APPROVED
+FR/NFR mapping: NOT APPROVED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/13_d1_split_project_risk_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/13_d2_split_promise_coverage.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/13_d1_split_project_risk_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/13_d1_split_project_audit.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/13_d1_split_project_audit_report.txt
+
+Script 13 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 14
+D1 BINARY TAXONOMY AND CANDIDATE AUDIT
+========================================================================
+
+PROMISE CATEGORY DISTRIBUTION
+original_code   category_name proposed_binary_label  preliminary_candidates  no_detected_shared_d2_project
+            F      Functional                    FR                     351                            188
+            A    Availability                   NFR                      26                             20
+           FT Fault tolerance                   NFR                      13                              9
+            L           Legal                   NFR                      14                              6
+           LF   Look and feel                   NFR                      44                             34
+           MN Maintainability                   NFR                      24                             18
+            O     Operational                   NFR                      63                             36
+           PE     Performance                   NFR                      57                             44
+           PO     Portability                   NFR                      10                              8
+           SC     Scalability                   NFR                      15                              8
+           SE        Security                   NFR                     105                             65
+           US       Usability                   NFR                      65                             40
+
+PROPOSED FR/NFR BALANCE
+                         pool proposed_label  records  pool_size  percentage
+                  PRELIMINARY             FR      351        787     44.5997
+                  PRELIMINARY            NFR      436        787     55.4003
+NO_DETECTED_SHARED_D2_PROJECT             FR      188        476     39.4958
+NO_DETECTED_SHARED_D2_PROJECT            NFR      288        476     60.5042
+
+RESEARCH STATUS
+original_d1_records: 979
+preliminary_candidates: 787
+candidates_without_detected_d2_project_overlap: 476
+fr_nfr_category_convention_documented: True
+individual_binary_annotations_verified: False
+semantic_independence_verified: False
+external_evaluation_approved: False
+training_performed: False
+inference_performed: False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/14_promise_category_dictionary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/14_d1_candidate_category_balance.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/14_d1_proposed_binary_balance.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/14_d1_binary_taxonomy_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/14_d1_binary_taxonomy.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/14_d1_binary_taxonomy_report.txt
+
+Script 14 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 15
+D1 NEAR-DUPLICATE SIMILARITY AUDIT
+========================================================================
+
+TF-IDF CONFIGURATION
+Analyzer: char_wb
+N-gram range: (3, 5)
+Similarity: cosine
+Candidates: 476
+train: 3378
+validation: 728
+test: 727
+raw_d2: 4993
+
+Comparing against train...
+
+Comparing against validation...
+
+Comparing against test...
+
+Comparing against raw_d2...
+
+SIMILARITY THRESHOLD SUMMARY
+ reference_group  threshold  candidate_records_at_or_above  candidate_records_below  total_candidates
+           train       0.75                              9                      467               476
+           train       0.85                              2                      474               476
+           train       0.95                              1                      475               476
+      validation       0.75                              5                      471               476
+      validation       0.85                              0                      476               476
+      validation       0.95                              0                      476               476
+            test       0.75                              3                      473               476
+            test       0.85                              1                      475               476
+            test       0.95                              1                      475               476
+          raw_d2       0.75                             14                      462               476
+          raw_d2       0.85                              3                      473               476
+          raw_d2       0.95                              2                      474               476
+any_d2_reference       0.75                             14                      462               476
+any_d2_reference       0.85                              3                      473               476
+any_d2_reference       0.95                              2                      474               476
+
+CLASS-LEVEL SIMILARITY
+proposed_binary_label  records  mean_max_similarity  median_max_similarity  similarity_ge_075  similarity_ge_085  similarity_ge_095
+                   FR      188             0.346197               0.319333                  3                  0                  0
+                  NFR      288             0.375769               0.338372                 11                  3                  2
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_candidate_similarity_scores.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_top_similarity_neighbors.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_similarity_threshold_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_similarity_class_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/15_d1_near_duplicate_audit.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/15_d1_near_duplicate_audit_report.txt
+
+RESEARCH STATUS
+Lexical near-duplicate screening: COMPLETED
+Semantic independence: NOT VERIFIED
+Automatic exclusions: NONE
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 15 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 16
+D1-D2 SUSPICIOUS REQUIREMENT PAIR REVIEW
+========================================================================
+
+FLAGGED CANDIDATE SUMMARY
+candidate_proposed_binary_label  flagged_candidates  highest_similarity  mean_similarity
+                             FR                   3            0.827604         0.802908
+                            NFR                  11            0.998562         0.847563
+
+REVIEW WORKLOAD
+Candidates requiring review: 14
+Detailed reference pairs: 168
+Review decisions completed: 0
+Automatic exclusions: 0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/16_d1_similarity_pair_review.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/16_d1_candidate_review_worksheet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/16_d1_review_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/16_d1_similarity_review.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/16_d1_similarity_review_report.txt
+
+RESEARCH STATUS
+Pair evidence: PREPARED
+Human duplicate review: PENDING
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 16 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 17
+FLAGGED D1-D2 PAIR SPLIT TRACE
+========================================================================
+
+FLAGGED CANDIDATE SPLIT TRACE
+candidate_id proposed_label closest_raw_d2_id  closest_raw_d2_similarity closest_raw_d2_frozen_splits  any_top3_raw_d2_text_in_frozen  max_similarity_train  max_similarity_validation  max_similarity_test  max_similarity_raw_d2 manual_review_status  independence_approved  external_test_approved
+  RQP0340759            NFR        RQP0482008                   0.998562                        train                            True              0.998562                   0.779413             0.315854               0.998562              PENDING                  False                   False
+  RQP0340757            NFR        RQP0483456                   0.971596                         test                            True              0.627807                   0.308775             0.971596               0.971596              PENDING                  False                   False
+  RQP0340761            NFR        RQP0483459                   0.898578                        train                            True              0.898578                   0.673531             0.198133               0.898578              PENDING                  False                   False
+  RQP0340756            NFR        RQP0482005                   0.847767                        train                            True              0.847767                   0.780130             0.295441               0.847767              PENDING                  False                   False
+  RQP0340760            NFR        RQP0481007                   0.841731                         test                            True              0.359340                   0.322886             0.841731               0.841731              PENDING                  False                   False
+  RQP0380799             FR        RQP0495862                   0.827604                   validation                            True              0.464747                   0.827604             0.555113               0.827604              PENDING                  False                   False
+  RQP0380784            NFR        RQP0483381                   0.815100                        train                            True              0.815100                   0.789902             0.252307               0.815100              PENDING                  False                   False
+  RQP0370782            NFR        RQP0482914                   0.813942                        train                            True              0.813942                   0.267565             0.212017               0.813942              PENDING                  False                   False
+  RQP0380788             FR        RQP0495332                   0.813067                        train                            True              0.813067                   0.595609             0.338684               0.813067              PENDING                  False                   False
+  RQP0340758            NFR        RQP0483457                   0.797365                        train                            True              0.797365                   0.241480             0.780629               0.797365              PENDING                  False                   False
+  RQP0460957            NFR        RQP0494053                   0.794083                                                         True              0.716309                   0.393621             0.476587               0.794083              PENDING                  False                   False
+  RQP0370780            NFR        RQP0482913                   0.791542                        train                            True              0.791542                   0.200883             0.270704               0.791542              PENDING                  False                   False
+  RQP0380794             FR        RQP0494370                   0.768054                        train                            True              0.768054                   0.364355             0.263316               0.768054              PENDING                  False                   False
+  RQP0380783            NFR        RQP0494684                   0.752931                   validation                            True              0.425149                   0.752930             0.298374               0.752930              PENDING                  False                   False
+
+SUMMARY
+Flagged candidates: 14
+Raw D2 pairs traced: 42
+Closest raw D2 texts present in frozen: 13
+Frozen requirement ID column available: True
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/17_d1_raw_d2_neighbor_split_traces.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/17_d1_flagged_split_trace_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/17_d1_flagged_split_trace.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/17_d1_flagged_split_trace_report.txt
+
+RESEARCH STATUS
+Frozen split membership: SCREENED
+Human pair adjudication: PENDING
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 17 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 18
+SEMANTIC REVIEW SAMPLING AND PROTOCOL
+========================================================================
+
+REVIEW SAMPLING SUMMARY
+         sample_group proposed_binary_label  records  min_similarity  max_similarity
+       FLAGGED_GE_075                    FR        3        0.768054        0.827604
+       FLAGGED_GE_075                   NFR       11        0.752931        0.998562
+SUBTHRESHOLD_NEAR_075                    FR       10        0.554652        0.728752
+SUBTHRESHOLD_NEAR_075                   NFR       10        0.653176        0.732681
+  SUBTHRESHOLD_RANDOM                    FR       10        0.223613        0.551267
+  SUBTHRESHOLD_RANDOM                   NFR       10        0.225093        0.513614
+
+REVIEW WORKLOAD
+Flagged pairs: 14
+Subthreshold controls: 40
+Total pairs: 54
+Completed decisions: 0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/18_d1_semantic_review_worksheet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/18_d1_review_split_trace.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/18_d1_review_sampling_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/18_d1_semantic_review_protocol.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/18_d1_semantic_review_protocol.txt
+
+RESEARCH STATUS
+Review sample: FROZEN FOR MANUAL REVIEW
+Pair adjudication: PENDING
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 18 completed.
+
+
+
+======================================================================
+CROSS-DATASET RESEARCH - SCRIPT 19
+BLINDED HUMAN SEMANTIC REVIEW PREPARATION
+======================================================================
+
+REVIEW PREPARATION
+Requirement pairs: 54
+Independent reviewer sheets: 2
+Similarity scores visible to reviewers: NO
+Class labels visible to reviewers: NO
+Review decisions completed: 0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_private_review_mapping.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_reviewer_1_blind.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_reviewer_2_blind.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_human_review_guidelines.txt
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/19_d1_blinded_review.json
+
+RESEARCH STATUS
+Review sheets: PREPARED
+Independent reviews: PENDING
+Adjudication: PENDING
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 20
+AI-ASSISTED D1 SEMANTIC ASSESSMENT
+========================================================================
+
+ASSESSMENT SUMMARY
+         sample_group     ai_semantic_relationship  records
+       FLAGGED_GE_075  RELATED_MATERIAL_DIFFERENCE        4
+       FLAGGED_GE_075             SAME_REQUIREMENT       10
+SUBTHRESHOLD_NEAR_075  RELATED_MATERIAL_DIFFERENCE        9
+SUBTHRESHOLD_NEAR_075             SAME_REQUIREMENT       11
+  SUBTHRESHOLD_RANDOM RELATED_DISTINCT_REQUIREMENT        5
+  SUBTHRESHOLD_RANDOM  RELATED_MATERIAL_DIFFERENCE        3
+  SUBTHRESHOLD_RANDOM             SAME_REQUIREMENT        1
+  SUBTHRESHOLD_RANDOM                    UNRELATED       11
+
+OVERALL RESULTS
+SAME_REQUIREMENT: 22
+RELATED_MATERIAL_DIFFERENCE: 16
+UNRELATED: 11
+RELATED_DISTINCT_REQUIREMENT: 5
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/20_d1_ai_semantic_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/20_d1_ai_assessment_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/20_d1_ai_semantic_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/20_d1_ai_semantic_assessment.txt
+
+RESEARCH STATUS
+AI-assisted semantic review: RECORDED
+Independent human review: NONE
+Semantic ground truth: NOT VERIFIED
+Automatic exclusions: NONE
+External evaluation: NOT APPROVED
+Training: NO
+Inference: NO
+
+Script 20 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 21
+D1 CONTAMINATION POLICY SENSITIVITY AUDIT
+========================================================================
+
+POLICY SENSITIVITY SUMMARY
+                          policy  starting_records  diagnostic_exclusions  diagnostic_retained  retained_percent  unreviewed_records_retained  external_test_approved
+                A_LEXICAL_GE_075               476                     14                  462           97.0588                          422                   False
+                       B_AI_SAME               476                     22                  454           95.3782                          422                   False
+           C_AI_SAME_OR_MATERIAL               476                     38                  438           92.0168                          422                   False
+            D_LEXICAL_OR_AI_SAME               476                     26                  450           94.5378                          422                   False
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL               476                     38                  438           92.0168                          422                   False
+
+PROPOSED CLASS BALANCE
+                          policy proposed_label  starting_records  diagnostic_exclusions  diagnostic_retained
+                A_LEXICAL_GE_075             FR               188                      3                  185
+                A_LEXICAL_GE_075            NFR               288                     11                  277
+                       B_AI_SAME             FR               188                      4                  184
+                       B_AI_SAME            NFR               288                     18                  270
+           C_AI_SAME_OR_MATERIAL             FR               188                     13                  175
+           C_AI_SAME_OR_MATERIAL            NFR               288                     25                  263
+            D_LEXICAL_OR_AI_SAME             FR               188                      6                  182
+            D_LEXICAL_OR_AI_SAME            NFR               288                     20                  268
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL             FR               188                     13                  175
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL            NFR               288                     25                  263
+
+REVIEW COVERAGE
+         sample_group                review_status  records
+       FLAGGED_GE_075  RELATED_MATERIAL_DIFFERENCE        4
+       FLAGGED_GE_075             SAME_REQUIREMENT       10
+SUBTHRESHOLD_NEAR_075  RELATED_MATERIAL_DIFFERENCE        9
+SUBTHRESHOLD_NEAR_075             SAME_REQUIREMENT       11
+  SUBTHRESHOLD_RANDOM RELATED_DISTINCT_REQUIREMENT        5
+  SUBTHRESHOLD_RANDOM  RELATED_MATERIAL_DIFFERENCE        3
+  SUBTHRESHOLD_RANDOM             SAME_REQUIREMENT        1
+  SUBTHRESHOLD_RANDOM                    UNRELATED       11
+          NOT_SAMPLED                 NOT_REVIEWED      422
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/21_d1_policy_sensitivity.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/21_d1_policy_class_balance.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/21_d1_review_coverage.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/21_d1_policy_record_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/21_d1_contamination_policy.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/21_d1_contamination_policy_report.txt
+
+RESEARCH STATUS
+AI semantic assessments: RECORDED
+Contamination scenarios: COMPARED
+Final exclusion policy: NOT APPROVED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT STARTED
+Training: NO
+Inference: NO
+
+Script 21 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 22
+SEMANTIC EQUIVALENCE AND LABEL CONSISTENCY
+========================================================================
+
+BINARY LABEL CONSISTENCY
+     agreement_status d1_proposed_label d2_binary_label  records
+  BINARY_LABEL_AGREES               NFR             NFR       17
+  BINARY_LABEL_AGREES                FR              FR        4
+BINARY_LABEL_CONFLICT               NFR              FR        1
+
+FROZEN SPLIT COVERAGE
+     split  equivalent_pairs_with_reference_text  equivalent_pairs_with_id_text_match
+     train                                    18                                   18
+validation                                     1                                    1
+      test                                     3                                    3
+
+RESEARCH SUMMARY
+reviewed_pairs: 54
+ai_equivalent_pairs: 22
+binary_label_agreements: 21
+binary_label_conflicts: 1
+unmapped_d2_categories: 0
+frozen_id_column_available: True
+independent_human_annotations: 0
+annotation_error_rate_established: False
+external_evaluation_approved: False
+training_performed: False
+classification_inference_performed: False
+
+LABEL CONFLICTS REQUIRING REVIEW
+candidate_id closest_d2_id d1_proposed_label d2_raw_class      agreement_status
+  RQP0380791    RQP0495336               NFR           FR BINARY_LABEL_CONFLICT
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/22_d1_equivalent_label_pairs.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/22_d1_label_consistency_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/22_d1_equivalent_split_coverage.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/22_d1_label_conflict_review.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/22_d1_label_consistency.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/22_d1_label_consistency_report.txt
+
+RESEARCH STATUS
+Semantic-label consistency: AUDITED
+Annotation correctness: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Classification inference: NO
+
+Script 22 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 23
+D1 EMBEDDING-BASED SEMANTIC OVERLAP AUDIT
+========================================================================
+
+MODEL CONFIGURATION
+Model: sentence-transformers/all-MiniLM-L6-v2
+Device: cuda
+Candidate records: 422
+D2 references: 4993
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 3236.56it/s]
+
+Encoding D1 candidates...
+Batches: 100%|███████████████████████████████████████████████████████████████████████████████████████████| 7/7 [00:00<00:00, 10.71it/s]
+
+Encoding original D2 references...
+Batches: 100%|█████████████████████████████████████████████████████████████████████████████████████████| 79/79 [00:00<00:00, 80.20it/s]
+
+Embedding dimensionality: 384
+
+EMBEDDING SIMILARITY THRESHOLDS
+proposed_label  threshold  records  at_or_above  below
+           ALL       0.65      422          145    277
+           ALL       0.75      422           41    381
+           ALL       0.85      422            4    418
+           ALL       0.95      422            0    422
+            FR       0.65      165           47    118
+            FR       0.75      165           13    152
+            FR       0.85      165            1    164
+            FR       0.95      165            0    165
+           NFR       0.65      257           98    159
+           NFR       0.75      257           28    229
+           NFR       0.85      257            3    254
+           NFR       0.95      257            0    257
+
+TOP 20 CANDIDATES
+candidate_id proposed_label  max_embedding_similarity closest_d2_id closest_d2_frozen_splits  semantic_equivalence_verified  external_test_approved
+  RQP0290702            NFR                  0.886640    RQP0481984                     test                          False                   False
+  RQP0450954            NFR                  0.876428    RQP0482005                    train                          False                   False
+  RQP0240675            NFR                  0.873470    RQP0494024                    train                          False                   False
+  RQP0380796             FR                  0.852192    RQP0494372                    train                          False                   False
+  RQP0460958            NFR                  0.848130    RQP0483319                    train                          False                   False
+  RQP0080408            NFR                  0.844620    RQP0494870               validation                          False                   False
+  RQP0320745             FR                  0.831692    RQP0494229                    train                          False                   False
+  RQP0320741            NFR                  0.823702    RQP0495123                    train                          False                   False
+  RQP0320746             FR                  0.822710    RQP0495708                    train                          False                   False
+  RQP0460961            NFR                  0.821861    RQP0481394                     test                          False                   False
+  RQP0280698            NFR                  0.821560    RQP0482779                    train                          False                   False
+  RQP0380798             FR                  0.821041    RQP0495333                    train                          False                   False
+  RQP0380793             FR                  0.817347    RQP0494369               validation                          False                   False
+  RQP0300707             FR                  0.813341    RQP0495443                    train                          False                   False
+  RQP0070354            NFR                  0.811069    RQP0482347                    train                          False                   False
+  RQP0380786            NFR                  0.810588    RQP0494685                    train                          False                   False
+  RQP0240678            NFR                  0.808264    RQP0494028                     test                          False                   False
+  RQP0380792             FR                  0.806588    RQP0481961                    train                          False                   False
+  RQP0300716            NFR                  0.801474    RQP0482876                    train                          False                   False
+  RQP0310721            NFR                  0.799347    RQP0483253               validation                          False                   False
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/23_d1_embedding_similarity_scores.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/23_d1_embedding_top_neighbors.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/23_d1_embedding_threshold_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/23_d1_embedding_overlap.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/23_d1_embedding_overlap_report.txt
+
+RESEARCH STATUS
+Embedding-based retrieval: COMPLETED
+AI semantic assessment of new pairs: PENDING
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier training: NO
+Classifier inference: NO
+
+Script 23 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 24
+EMBEDDING SEMANTIC REVIEW PREPARATION
+========================================================================
+
+REVIEW SAMPLING SUMMARY
+            sample_group proposed_label  records  min_similarity  max_similarity
+        EMBEDDING_GE_075             FR       13        0.750863        0.852192
+        EMBEDDING_GE_075            NFR       28        0.751746         0.88664
+  EMBEDDING_NEAR_CONTROL             FR        5        0.714231        0.745883
+  EMBEDDING_NEAR_CONTROL            NFR        5        0.739286         0.74756
+EMBEDDING_RANDOM_CONTROL             FR        5        0.417349        0.646209
+EMBEDDING_RANDOM_CONTROL            NFR        5        0.497773        0.604542
+
+REVIEW WORKLOAD
+High-similarity candidates: 41
+Control candidates: 20
+Primary review pairs: 61
+Total neighbor pairs retained: 305
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/24_d1_embedding_review_packet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/24_d1_review_top5_neighbors.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/24_d1_embedding_review_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/24_d1_embedding_review_packet.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/24_d1_embedding_review_packet.txt
+
+RESEARCH STATUS
+Embedding review packet: PREPARED
+AI semantic assessment: PENDING
+Automatic exclusions: NONE
+External evaluation: NOT APPROVED
+Classifier training: NO
+Classifier inference: NO
+
+Script 24 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 25
+AI-ASSISTED EMBEDDING SEMANTIC ASSESSMENT
+========================================================================
+
+ASSESSMENT SUMMARY
+            sample_group     ai_semantic_relationship  records
+        EMBEDDING_GE_075 RELATED_DISTINCT_REQUIREMENT        3
+        EMBEDDING_GE_075  RELATED_MATERIAL_DIFFERENCE       15
+        EMBEDDING_GE_075             SAME_REQUIREMENT       23
+  EMBEDDING_NEAR_CONTROL RELATED_DISTINCT_REQUIREMENT        3
+  EMBEDDING_NEAR_CONTROL  RELATED_MATERIAL_DIFFERENCE        6
+  EMBEDDING_NEAR_CONTROL             SAME_REQUIREMENT        1
+EMBEDDING_RANDOM_CONTROL RELATED_DISTINCT_REQUIREMENT        2
+EMBEDDING_RANDOM_CONTROL  RELATED_MATERIAL_DIFFERENCE        5
+EMBEDDING_RANDOM_CONTROL                    UNRELATED        3
+
+OVERALL COUNTS
+SAME_REQUIREMENT: 24
+RELATED_MATERIAL_DIFFERENCE: 26
+RELATED_DISTINCT_REQUIREMENT: 8
+UNRELATED: 3
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/25_d1_ai_embedding_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/25_d1_ai_assessment_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/25_d1_ai_semantic_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/25_d1_ai_semantic_assessment.txt
+
+RESEARCH STATUS
+Second AI semantic assessment: RECORDED
+Human verification: NONE
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Classifier inference: NO
+
+Script 25 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 26
+COMBINED D1 SEMANTIC CONTAMINATION AUDIT
+========================================================================
+
+COMBINED RELATIONSHIP SUMMARY
+retrieval_method     ai_semantic_relationship  records
+       EMBEDDING RELATED_DISTINCT_REQUIREMENT        8
+       EMBEDDING  RELATED_MATERIAL_DIFFERENCE       26
+       EMBEDDING             SAME_REQUIREMENT       24
+       EMBEDDING                    UNRELATED        3
+           TFIDF RELATED_DISTINCT_REQUIREMENT        5
+           TFIDF  RELATED_MATERIAL_DIFFERENCE       16
+           TFIDF             SAME_REQUIREMENT       22
+           TFIDF                    UNRELATED       11
+
+FROZEN D2 PARTITION MATCHES
+                relationship  reviewed_pairs  train_matches  validation_matches  test_matches  outside_frozen
+RELATED_DISTINCT_REQUIREMENT              13              7                   1             5               0
+ RELATED_MATERIAL_DIFFERENCE              42             27                  10             4               1
+            SAME_REQUIREMENT              46             30                   7             9               0
+                   UNRELATED              14             11                   1             2               0
+
+DIAGNOSTIC POLICY SCENARIOS
+                         scenario  starting_pool  excluded  retained  unreviewed_retained  evaluation_approved
+         P1_EXCLUDE_AI_EQUIVALENT            476        46       430                  361                False
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL            476        88       388                  361                False
+           P3_EXCLUDE_ALL_RELATED            476       101       375                  361                False
+          P4_EXCLUDE_ALL_REVIEWED            476       115       361                  361                False
+
+PROPOSED CLASS BALANCE
+                         scenario proposed_label  starting  excluded  retained
+         P1_EXCLUDE_AI_EQUIVALENT             FR       188        12       176
+         P1_EXCLUDE_AI_EQUIVALENT            NFR       288        34       254
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL             FR       188        29       159
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL            NFR       288        59       229
+           P3_EXCLUDE_ALL_RELATED             FR       188        36       152
+           P3_EXCLUDE_ALL_RELATED            NFR       288        65       223
+          P4_EXCLUDE_ALL_REVIEWED             FR       188        46       142
+          P4_EXCLUDE_ALL_REVIEWED            NFR       288        69       219
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_combined_reviewed_pairs.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_combined_candidate_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_relationship_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_semantic_split_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_policy_scenario_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_policy_class_balance.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/26_d1_semantic_contamination.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/26_d1_semantic_contamination_report.txt
+
+RESEARCH STATUS
+Combined AI assessments: CONSOLIDATED
+Unreviewed candidates: 361
+Final exclusion policy: NOT APPROVED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Classifier inference: NO
+
+Script 26 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 27
+ALTERNATIVE D2 NEIGHBOR REVIEW
+========================================================================
+
+ALTERNATIVE NEIGHBOR SUMMARY
+retrieval_method        previous_relationship  candidates  neighbor_pairs  max_similarity
+       EMBEDDING RELATED_DISTINCT_REQUIREMENT           8              32        0.763542
+       EMBEDDING                    UNRELATED           3              12        0.563549
+           TFIDF RELATED_DISTINCT_REQUIREMENT           5              10        0.426624
+           TFIDF                    UNRELATED          11              22        0.335594
+
+REVIEW WORKLOAD
+D1 candidates: 27
+Additional D1-D2 pairs: 76
+Semantic decisions completed: 0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/27_d1_alternative_neighbor_review.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/27_d1_alternative_neighbor_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/27_d1_alternative_neighbor_audit.json
+
+RESEARCH STATUS
+Alternative neighbors: PREPARED
+AI assessment: PENDING
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Classifier inference: NO
+
+Script 27 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 28
+ALTERNATIVE-NEIGHBOR AI SEMANTIC ASSESSMENT
+========================================================================
+
+ALTERNATIVE PAIR ASSESSMENT SUMMARY
+retrieval_method          new_ai_relationship  pairs
+       EMBEDDING RELATED_DISTINCT_REQUIREMENT     23
+       EMBEDDING  RELATED_MATERIAL_DIFFERENCE     11
+       EMBEDDING             SAME_REQUIREMENT      1
+       EMBEDDING                    UNRELATED      9
+           TFIDF RELATED_DISTINCT_REQUIREMENT     10
+           TFIDF  RELATED_MATERIAL_DIFFERENCE      4
+           TFIDF                    UNRELATED     18
+
+NEW EQUIVALENT MATCHES
+candidate_id  neighbor_rank d2_reference_id frozen_d2_splits
+  RQP0460965              5      RQP0483399            train
+
+CUMULATIVE EQUIVALENCE COUNTS
+Previously identified: 46
+Newly identified: 1
+Combined unique D1 candidates: 47
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/28_d1_alternative_ai_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/28_d1_alternative_assessment_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/28_d1_candidate_equivalence_update.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/28_d1_alternative_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/28_d1_alternative_assessment_report.txt
+
+RESEARCH STATUS
+Alternative-neighbor AI assessment: RECORDED
+Human verification: NONE
+Semantic independence: NOT VERIFIED
+Automatic exclusions: NONE
+External evaluation: NOT APPROVED
+Training: NO
+Classifier inference: NO
+
+Script 28 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 29
+CANDIDATE-LEVEL SEMANTIC RISK CONSOLIDATION
+========================================================================
+
+CANDIDATE-LEVEL SEMANTIC RISK
+RELATED_MATERIAL_DIFFERENCE: 50
+RELATED_DISTINCT_REQUIREMENT: 11
+SAME_REQUIREMENT: 47
+UNRELATED: 7
+NOT_REVIEWED: 361
+
+FROZEN PARTITION EVIDENCE
+frozen_split  unique_equivalent_d1_candidates
+       train                               31
+  validation                                7
+        test                                9
+
+POLICY SENSITIVITY
+                                 policy  starting  excluded  retained  unreviewed_retained  external_test_approved
+                  P1_EXCLUDE_EQUIVALENT       476        47       429                  361                   False
+      P2_EXCLUDE_EQUIVALENT_OR_MATERIAL       476        97       379                  361                   False
+                 P3_EXCLUDE_ALL_RELATED       476       108       368                  361                   False
+P1_SENSITIVITY_AMBIGUOUS_NOT_EQUIVALENT       476        46       430                  361                   False
+
+PROPOSED CLASS BALANCE
+                                 policy label  starting  excluded  retained
+                  P1_EXCLUDE_EQUIVALENT    FR       188        12       176
+                  P1_EXCLUDE_EQUIVALENT   NFR       288        35       253
+      P2_EXCLUDE_EQUIVALENT_OR_MATERIAL    FR       188        32       156
+      P2_EXCLUDE_EQUIVALENT_OR_MATERIAL   NFR       288        65       223
+                 P3_EXCLUDE_ALL_RELATED    FR       188        40       148
+                 P3_EXCLUDE_ALL_RELATED   NFR       288        68       220
+P1_SENSITIVITY_AMBIGUOUS_NOT_EQUIVALENT    FR       188        12       176
+P1_SENSITIVITY_AMBIGUOUS_NOT_EQUIVALENT   NFR       288        34       254
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_all_pair_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_candidate_risk_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_policy_sensitivity.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_class_balance.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/29_d1_equivalent_split_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/29_d1_semantic_risk.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/29_d1_semantic_risk_report.txt
+
+RESEARCH STATUS
+Pair assessments: 191 CONSOLIDATED
+Candidate risks: 476 RECORDED
+Independent verification: NOT COMPLETED
+Final evaluation policy: NOT APPROVED
+External evaluation: NOT APPROVED
+Training: NO
+Classifier inference: NO
+
+Script 29 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 30
+D1 EXTERNAL EVALUATION READINESS AUDIT
+========================================================================
+
+PRIMARY SCREENING SCENARIO
+Starting pool: 476
+Screened out: 108
+Diagnostic retained: 368
+Retained FR: 148
+Retained NFR: 220
+Unreviewed retained: 361
+
+READINESS GATES
+                            gate                     status                                                                    detail
+Original D1 provenance screening COMPLETED_WITH_LIMITATIONS                                   PROMISE text matching and project audit
+            Frozen D2 separation        SCREENED_NOT_PROVEN             Detected project overlap screened; full provenance unresolved
+              Exact text overlap                  COMPLETED                                         Earlier normalized-text screening
+ Lexical and embedding retrieval                  COMPLETED                                         Two exploratory retrieval methods
+ AI-assisted semantic assessment                    PARTIAL                     115 unique candidates; 191 pairs; no human validation
+           Unreviewed candidates                 UNRESOLVED                                      361 retained candidates not assessed
+           Binary label taxonomy                PROVISIONAL PROMISE categories mapped to FR/NFR; semantic correctness not adjudicated
+      Full semantic independence               NOT_VERIFIED           Top-k retrieval cannot prove absence of equivalent requirements
+    External evaluation protocol               NOT_APPROVED                                          No external classifier inference
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/30_d1_readiness_gates.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/30_d1_screening_status.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/30_d1_screening_protocol_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/30_d1_evaluation_readiness.txt
+
+RESEARCH STATUS
+Screening protocol: RECORDED
+External test set: NOT APPROVED
+Classifier training: NO
+Classifier inference: NO
+
+Script 30 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 31
+FINAL D1 SOURCE-PROVENANCE AND LABEL AUDIT
+========================================================================
+Retained candidate provenance coverage: 368 / 368
+
+ORIGINAL PROMISE CATEGORY DISTRIBUTION
+original_promise_code original_category proposed_binary_label  records
+                    F        Functional                    FR      148
+                   SE          Security                   NFR       45
+                   PE       Performance                   NFR       37
+                   US         Usability                   NFR       33
+                   LF     Look and Feel                   NFR       30
+                    O       Operational                   NFR       30
+                   MN   Maintainability                   NFR       16
+                    A      Availability                   NFR       12
+                    L             Legal                   NFR        6
+                   SC       Scalability                   NFR        6
+                   FT   Fault Tolerance                   NFR        3
+                   PO       Portability                   NFR        2
+
+EVIDENCE RECONCILIATION
+                                    gate  records_passed  records_total
+Prior candidate-screening reconciliation             368            368
+         Original source-label agreement             368            368
+    Original-to-unified code consistency             368            368
+    Proposed binary-label reconciliation             368            368
+      Detected project-overlap screening             368            368
+       Semantic-risk flag reconciliation             368            368
+
+AUDIT SUMMARY
+P3 retained: 368
+Proposed FR: 148
+Proposed NFR: 220
+Records with audit issues: 0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/31_d1_provenance_label_records.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/31_d1_category_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/31_d1_evidence_gate_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/31_d1_provenance_issues.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/31_d1_provenance_label_audit.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/31_d1_provenance_label_audit.txt
+
+RESEARCH STATUS
+Source evidence: RECONCILED
+Binary labels: PROVISIONAL
+Project independence: NOT VERIFIED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Training: NO
+Classifier inference: NO
+
+Script 31 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 32
+D1 EXTERNAL EVALUATION PROTOCOL FREEZE
+========================================================================
+
+PROTOCOL SUMMARY
+Protocol: D1_EXTERNAL_PROTOCOL_V1
+Preliminary candidates: 476
+P3 excluded: 108
+Diagnostic retained: 368
+Proposed FR: 148
+Proposed NFR: 220
+Not semantically reviewed: 361
+Reviewed unrelated: 7
+Provenance reconciliation issues: 0
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/32_d1_external_candidate_manifest.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/32_d1_external_protocol_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/32_d1_external_protocol_freeze.txt
+
+RESEARCH STATUS
+Screening evidence: FROZEN
+External evaluation: NOT APPROVED
+Full independence: NOT VERIFIED
+Classifier inference: NO
+Model training: NO
+
+Script 32 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 33
+FROZEN MODEL AND EVALUATION INPUT PREFLIGHT
+========================================================================
+Frozen protocol input checksums verified: 7
+
+INPUT VALIDATION
+Original D1 records: 979
+Candidate requirements: 368
+Candidate labels: {'NFR': 220, 'FR': 148}
+Candidate risks: {'NOT_REVIEWED': 361, 'UNRELATED': 7}
+Protocol input hashes verified: 7
+Original text/label mapping: CONSISTENT
+
+FROZEN D2
+Partition counts: {'train': 3378, 'validation': 728, 'test': 727}
+
+MODEL ARTIFACTS
+Checkpoint: /home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42
+Status: ARTIFACT_FILES_PRESENT
+Files inspected: 4
+Model label2id: {'FR': 0, 'NFR': 1}
+Model id2label: {'0': 'FR', '1': 'NFR'}
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/33_d1_model_input_preflight.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/33_d1_model_input_preflight.txt
+
+RESEARCH STATUS
+Input preflight: COMPLETED
+Checkpoint identity: NOT VERIFIED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO
+
+Script 33 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 34
+FROZEN CHECKPOINT IDENTITY AUDIT
+========================================================================
+
+CHECKPOINT VERIFICATION
+Model path: /home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42
+Model type: distilbert
+Architecture: ['DistilBertForSequenceClassification']
+Artifact files: 4
+Unchanged since Script 33: YES
+Label2id: {'FR': 0, 'NFR': 1}
+Id2label: {'0': 'FR', '1': 'NFR'}
+
+TOKENIZER
+Tokenizer files: ['tokenizer.json', 'tokenizer_config.json']
+Tokenizer model_max_length: 512
+
+TRAINING EVIDENCE
+Evidence files found: 0
+Evidence search truncated: False
+Historical hash correspondence: False
+Training max-length evidence: []
+
+REPRODUCIBILITY GAPS
+- Historical checkpoint identity not independently verified.
+- Training sequence truncation length not recovered from inspected records.
+- No named training configuration evidence found in searched directories.
+- Full D1-D2 semantic independence unresolved.
+- 361 screened D1 records lack pair-level review.
+- D1 external evaluation has not been approved.
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/34_checkpoint_artifact_inventory.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/34_frozen_checkpoint_identity.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/34_frozen_checkpoint_identity.txt
+
+RESEARCH STATUS
+Technical preflight: PASSED
+Historical checkpoint identity: NOT VERIFIED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 34 completed.
+
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 35
+TRAINING AND PREPROCESSING EVIDENCE RECOVERY
+========================================================================
+
+DISCOVERY SUMMARY
+Files scanned: 270
+Files with matches: 194
+Matching lines: 1646
+
+EVIDENCE CATEGORIES
+max_length: 128
+tokenizer: 38
+truncation: 42
+padding: 32
+text_column: 88
+preprocessing: 240
+label_mapping: 121
+model: 83
+training: 35
+evaluation: 343
+checkpoint: 551
+
+TOP MATCHED FILES
+                                                                 file  size_bytes                                                           sha256  matches                                                                                                           categories
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py       21166 5e4ed1b7774541efc43778833966a4e2ec635796105716d1616c518cb0ac6a7b       66                                           checkpoint|evaluation|label_mapping|max_length|padding|training|truncation
+                         final_model/scripts/00_verify_final_model.py       12706 fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00       52                                    checkpoint|evaluation|label_mapping|max_length|model|padding|tokenizer|truncation
+            cross_dataset_research/codeOut_cross_dataset_research.txt       92673 a74b7bbe3ab8f34d6f2d8d9cd38ea14531ef828e8ef438d60ed946f772991e52       52                                          checkpoint|evaluation|label_mapping|max_length|model|text_column|truncation
+                  deep_learning_research/scripts/09_roberta_seed17.py       15864 6f9b3eef560360afdaa7bf3f4fad63f49b89d4aeed72aaac6937bc232d297ff8       48               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                  deep_learning_research/scripts/09_roberta_seed29.py       15864 192849d68884bcca23fcf0eb758d14b84fd437f8dc07f9b38d1deb4d0fbf33be       48               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                deep_learning_research/scripts/07_roberta_baseline.py       15815 b4d9a6efd8a8dd878dceefd4c45df7caa9d745e21801cafe9be582e3abde60da       48               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+   deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt       41915 4d79ae65a6da5d0dac7366995822b906982dffbc13753d69da8993145c912ff4       45                                                        checkpoint|evaluation|model|padding|preprocessing|text_column
+                     deep_learning_research/scripts/09_bert_seed29.py       14936 c9ad11296f12ba4563e92d07f2037e2182499fff1dad4b3a352edf3a7427439f       42               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                     deep_learning_research/scripts/09_bert_seed17.py       14936 a8c48268142287aa232866e4bf82e0d9faba27a902991af982a8a893d04bcbba       42               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                   deep_learning_research/scripts/06_bert_baseline.py       14887 b71497913c53e25013249ef9323bc88cead5fb6ff611fa649e20474c9f13a70f       42               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+               deep_learning_research/scripts/09_distilbert_seed29.py       15009 c4b0b379165cd935f9bd6891c0214e5c77ae55e7856ba9edf2ae719b2c3ce8d7       39               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+               deep_learning_research/scripts/09_distilbert_seed17.py       15009 b5834fea00fc1e79ca4eb4594f7c2eddba50daa8aa79414f1f5af614381ae23f       39               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+             deep_learning_research/scripts/05_distilbert_baseline.py       14960 c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49       39               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+              deep_learning_research/scripts/18_freeze_final_model.py       10934 fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd       39                                                                 checkpoint|evaluation|label_mapping|max_length|model
+  cross_dataset_research/scripts/35_recover_training_preprocessing.py       12266 8214ddb1416a085c2a6e2dd9262d8dd3efb5334af0d6d569852e0bad0edd8b82       34 checkpoint|evaluation|label_mapping|max_length|model|padding|preprocessing|text_column|tokenizer|training|truncation
+
+MAXIMUM-LENGTH EVIDENCE
+                                                                       file line                                         evidence
+                  cross_dataset_research/codeOut_cross_dataset_research.txt 1825                  Tokenizer model_max_length: 512
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  200                                    "max_length",
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  201                                "max_seq_length",
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  202                              "model_max_length",
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  574                 max_length = tokenizer_json.get(
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  575                               "model_max_length"
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  578 # Tokenizer model_max_length may be a very large
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  581                      isinstance(max_length, int)
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  582                     and 0 < max_length <= 100000
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  595                                    "max_length",
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  596                                "max_seq_length",
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  667        "tokenizer_model_max_length": max_length,
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  722               f"Model max length: {max_length}",
+      cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  754 print("Tokenizer model_max_length:", max_length)
+        cross_dataset_research/scripts/35_recover_training_preprocessing.py  374                        "max_length", regex=False
+        cross_dataset_research/scripts/35_recover_training_preprocessing.py   82                                  "max_length": (
+        cross_dataset_research/scripts/35_recover_training_preprocessing.py   83               r"\b(?:max_length|max_seq_length|"
+        cross_dataset_research/scripts/35_recover_training_preprocessing.py   84          r"model_max_length|max_token_length)\b"
+       deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json    5                                "max_length": 96,
+deep_learning_research/checkpoints/05_distilbert_best/tokenizer_config.json    8                         "model_max_length": 512,
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/35_training_preprocessing_evidence.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/35_evidence_file_inventory.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/35_training_preprocessing_recovery.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/35_training_preprocessing_recovery.txt
+
+RESEARCH STATUS
+Training evidence: SEARCH COMPLETED
+Configuration verification: PENDING
+Classifier inference: NO
+Model training: NO
+External evaluation: NOT APPROVED
+
+Script 35 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 36
+DISTILBERT PREPROCESSING VERIFICATION
+========================================================================
+
+PREPROCESSING VERIFICATION GATES
+                                 gate status                                                                            detail
+              Training maximum length   PASS                                                                     MAX_LENGTH=96
+              Freezing maximum length   PASS                                                                     MAX_LENGTH=96
+    Final verification maximum length   PASS                                                            EXPECTED_MAX_LENGTH=96
+           Original input text column   PASS                                  TEXT_COL=Requirement Text (Original Requirement)
+               Original training seed   PASS                                                                           SEED=42
+       Original pretrained model name   PASS                                     MODEL_NAME=distilbert/distilbert-base-uncased
+              Checkpoint architecture   PASS                                           ['DistilBertForSequenceClassification']
+      Checkpoint FR/NFR label mapping   PASS                                                               {'FR': 0, 'NFR': 1}
+ Checkpoint unchanged since Script 34   PASS                                                         4 artifact hashes matched
+Training tokenization source evidence   PASS                    Look for truncation=True, max_length=MAX_LENGTH, padding=False
+        Batch-padding source evidence   PASS Collation or batch-padding statements found; execution path requires confirmation
+Tokenizer supports 96-token sequences   PASS                                              Saved tokenizer model_max_length=512
+
+SOURCE EVIDENCE
+Source files inspected: 3
+Evidence lines recorded: 49
+Checkpoint hashes matched: 4
+
+RECOVERED CONFIGURATION
+Text column: Requirement Text (Original Requirement)
+Training max length: 96
+Freeze max length: 96
+Verification max length: 96
+Training seed: 42
+Model: distilbert/distilbert-base-uncased
+Tokenizer model limit: 512
+
+UNRESOLVED GATES
+No static consistency gates unresolved
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/36_preprocessing_source_evidence.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/36_preprocessing_verification_gates.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/36_preprocessing_verification.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/36_preprocessing_verification.txt
+
+RESEARCH STATUS
+Static preprocessing audit: COMPLETED
+Historical execution verification: PENDING
+Checkpoint historical identity: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO
+
+Script 36 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 37
+D1 RESIDUAL SEMANTIC REVIEW SAMPLING
+========================================================================
+
+SAMPLING RESULTS
+Unreviewed population: 361
+Sample size: 60
+Seed: 42
+class  unreviewed_population  sample_size  sampling_fraction
+   FR                    142           24           0.169014
+  NFR                    219           36           0.164384
+
+SAMPLE INTEGRITY
+Unique IDs: 60
+Sample SHA256: 940ad056d0818b474dfe02b283899b3a34ac2799b372c7e09a918bf0df465aa2
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/37_d1_residual_review_sample.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/37_d1_sampling_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/37_d1_sampling_protocol_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/37_d1_sampling_report.txt
+
+RESEARCH STATUS
+Sampling protocol: RECORDED
+Semantic review: PENDING
+Screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 37 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 38
+D1 RESIDUAL SEMANTIC NEIGHBOR RETRIEVAL
+========================================================================
+
+EMBEDDING CONFIGURATION
+Model: sentence-transformers/all-MiniLM-L6-v2
+Device: cuda
+Seed: 42
+Reference D2 requirements: 4993
+Sampled D1 requirements: 60
+Neighbors per candidate: 5
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 3971.62it/s]
+Batches: 100%|███████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  2.61it/s]
+Batches: 100%|██████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:01<00:00, 151.84it/s]
+
+RETRIEVAL RESULTS
+D1 candidates: 60
+D2 references: 4993
+Total neighbor pairs: 300
+Primary review pairs: 60
+Embedding dimension: 384
+
+SIMILARITY SUMMARY
+group  candidates  mean_top1_similarity  median_top1_similarity  top1_ge_065  top1_ge_075  top1_ge_085
+  ALL          60              0.549071                0.551649           16            0            0
+   FR          24              0.515769                0.499808            4            0            0
+  NFR          36              0.571273                0.563075           12            0            0
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/38_d1_residual_top5_neighbors.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/38_d1_residual_primary_review_packet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/38_d1_residual_similarity_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/38_d1_residual_retrieval.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/38_d1_residual_retrieval.txt
+
+RESEARCH STATUS
+Top-five retrieval: COMPLETED
+Semantic assessments: PENDING
+Frozen screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 38 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 39
+RESIDUAL PRIMARY-NEIGHBOR AI ASSESSMENT
+========================================================================
+
+ASSESSMENT COUNTS
+SAME_REQUIREMENT: 0
+RELATED_MATERIAL_DIFFERENCE: 17
+RELATED_DISTINCT_REQUIREMENT: 24
+UNRELATED: 19
+UNCERTAIN: 0
+
+CLASS-LEVEL SUMMARY
+proposed_label     ai_semantic_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT     11
+            FR  RELATED_MATERIAL_DIFFERENCE      3
+            FR                    UNRELATED     10
+           NFR RELATED_DISTINCT_REQUIREMENT     13
+           NFR  RELATED_MATERIAL_DIFFERENCE     14
+           NFR                    UNRELATED      9
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/39_d1_primary_ai_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/39_d1_primary_assessment_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/39_d1_primary_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/39_d1_primary_assessment.txt
+
+RESEARCH STATUS
+Rank-1 AI assessment: RECORDED
+Ranks 2-5: NOT ASSESSED
+Human verification: NONE
+Population contamination estimate: NOT ESTABLISHED
+Original screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO
+
+Script 39 completed.
+
+
+
+CROSS-DATASET RESEARCH - SCRIPT 40
+RESIDUAL ALTERNATIVE-NEIGHBOR REVIEW PACKETS
+========================================================================
+
+REVIEW BATCH SUMMARY
+ batch  candidate_count  pair_count  fr_candidates  nfr_candidates  semantic_reviews_completed
+     1               15          60              3              12                           0
+     2               15          60             11               4                           0
+     3               15          60              3              12                           0
+     4               15          60              7               8                           0
+
+REVIEW WORKLOAD
+Sampled D1 candidates: 60
+Primary pairs already assessed: 60
+Alternative pairs prepared: 240
+Review batches: 4
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/40_d1_residual_alternative_review_all.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/40_d1_residual_alternative_batch_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/40_d1_residual_alternative_packets.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/40_d1_residual_alternative_packets.txt
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/40_d1_residual_review_batch_01.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/40_d1_residual_review_batch_02.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/40_d1_residual_review_batch_03.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/40_d1_residual_review_batch_04.csv
+
+RESEARCH STATUS
+Alternative review packets: PREPARED
+Alternative AI assessments: PENDING
+Frozen screening baseline: UNCHANGED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO
+
+Script 40 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 41
+D1 RESIDUAL BATCH 01 AI ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIP COUNTS
+SAME_REQUIREMENT: 1
+RELATED_MATERIAL_DIFFERENCE: 14
+RELATED_DISTINCT_REQUIREMENT: 27
+UNRELATED: 18
+UNCERTAIN: 0
+
+CLASS-LEVEL SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT      3
+            FR                    UNRELATED      9
+           NFR RELATED_DISTINCT_REQUIREMENT     24
+           NFR  RELATED_MATERIAL_DIFFERENCE     14
+           NFR             SAME_REQUIREMENT      1
+           NFR                    UNRELATED      9
+
+HIGHEST RISK PER CANDIDATE
+SAME_REQUIREMENT: 1
+UNCERTAIN: 0
+RELATED_MATERIAL_DIFFERENCE: 5
+RELATED_DISTINCT_REQUIREMENT: 7
+UNRELATED: 2
+
+PROVISIONAL EQUIVALENT PAIR
+D1: RQP0080402
+D2: RQP0481392
+Frozen D2 split: train
+Neighbor rank: 2
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/41_d1_batch01_ai_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/41_d1_batch01_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/41_d1_batch01_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/41_d1_batch01_assessment.txt
+
+RESEARCH STATUS
+Batch 01 AI assessment: COMPLETE
+Human verification: NOT PERFORMED
+Remaining batches: 02, 03, 04
+Frozen 368-record screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 41 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 42
+D1 RESIDUAL BATCH 02 AI ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIP COUNTS
+SAME_REQUIREMENT: 3
+RELATED_MATERIAL_DIFFERENCE: 15
+RELATED_DISTINCT_REQUIREMENT: 18
+UNRELATED: 24
+UNCERTAIN: 0
+
+CLASS-LEVEL SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT     13
+            FR  RELATED_MATERIAL_DIFFERENCE     10
+            FR                    UNRELATED     21
+           NFR RELATED_DISTINCT_REQUIREMENT      5
+           NFR  RELATED_MATERIAL_DIFFERENCE      5
+           NFR             SAME_REQUIREMENT      3
+           NFR                    UNRELATED      3
+
+HIGHEST RISK PER D1 CANDIDATE
+SAME_REQUIREMENT: 1
+UNCERTAIN: 0
+RELATED_MATERIAL_DIFFERENCE: 5
+RELATED_DISTINCT_REQUIREMENT: 7
+UNRELATED: 2
+
+PROVISIONAL EQUIVALENT PAIRS
+RQP0100496 -> RQP0482072 rank 2 split test
+RQP0100496 -> RQP0494672 rank 4 split train
+RQP0100496 -> RQP0481428 rank 5 split train
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/42_d1_batch02_ai_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/42_d1_batch02_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/42_d1_batch02_candidate_risks.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/42_d1_batch02_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/42_d1_batch02_assessment.txt
+
+RESEARCH STATUS
+Batch 02 assessment: COMPLETE
+Human verification: NOT PERFORMED
+Remaining review batches: 03, 04
+Frozen screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 42 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 43
+D1 RESIDUAL BATCH 03 AI ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIP COUNTS
+SAME_REQUIREMENT: 0
+RELATED_MATERIAL_DIFFERENCE: 13
+RELATED_DISTINCT_REQUIREMENT: 25
+UNRELATED: 22
+UNCERTAIN: 0
+
+CLASS-LEVEL SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT      2
+            FR                    UNRELATED     10
+           NFR RELATED_DISTINCT_REQUIREMENT     23
+           NFR  RELATED_MATERIAL_DIFFERENCE     13
+           NFR                    UNRELATED     12
+
+HIGHEST RISK PER D1 CANDIDATE
+SAME_REQUIREMENT: 0
+UNCERTAIN: 0
+RELATED_MATERIAL_DIFFERENCE: 7
+RELATED_DISTINCT_REQUIREMENT: 7
+UNRELATED: 1
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/43_d1_batch03_ai_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/43_d1_batch03_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/43_d1_batch03_candidate_risks.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/43_d1_batch03_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/43_d1_batch03_assessment.txt
+
+RESEARCH STATUS
+Batch 03 AI assessment: COMPLETE
+Human validation: NOT PERFORMED
+Batch 04: PENDING
+Frozen screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 43 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 44
+FINAL RESIDUAL BATCH 04 AI ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIP COUNTS
+SAME_REQUIREMENT: 0
+RELATED_MATERIAL_DIFFERENCE: 15
+RELATED_DISTINCT_REQUIREMENT: 36
+UNRELATED: 9
+UNCERTAIN: 0
+
+CLASS-LEVEL SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT     21
+            FR  RELATED_MATERIAL_DIFFERENCE      5
+            FR                    UNRELATED      2
+           NFR RELATED_DISTINCT_REQUIREMENT     15
+           NFR  RELATED_MATERIAL_DIFFERENCE     10
+           NFR                    UNRELATED      7
+
+HIGHEST RISK PER D1 CANDIDATE
+SAME_REQUIREMENT: 0
+UNCERTAIN: 0
+RELATED_MATERIAL_DIFFERENCE: 9
+RELATED_DISTINCT_REQUIREMENT: 5
+UNRELATED: 1
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/44_d1_batch04_ai_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/44_d1_batch04_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/44_d1_batch04_candidate_risks.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/44_d1_batch04_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/44_d1_batch04_assessment.txt
+
+RESEARCH STATUS
+Batch 04 AI assessment: COMPLETE
+All 300 planned pairs: READY FOR CONSOLIDATION
+Human validation: NOT PERFORMED
+Frozen screening baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 44 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 45
+RESIDUAL SEMANTIC-OVERLAP CONSOLIDATION
+========================================================================
+
+REVIEW COVERAGE
+Unique D1 candidates: 60
+Reviewed D1-D2 pairs: 300
+Neighbors per D1 candidate: 5
+
+PAIR-LEVEL RELATIONSHIPS
+SAME_REQUIREMENT: 4
+UNCERTAIN: 0
+RELATED_MATERIAL_DIFFERENCE: 74
+RELATED_DISTINCT_REQUIREMENT: 130
+UNRELATED: 92
+
+CANDIDATE-LEVEL HIGHEST RISK
+SAME_REQUIREMENT: 2
+UNCERTAIN: 0
+RELATED_MATERIAL_DIFFERENCE: 29
+RELATED_DISTINCT_REQUIREMENT: 24
+UNRELATED: 5
+
+PROVISIONAL EQUIVALENCE DETECTION
+Equivalent D1-D2 pairs: 4
+Affected D1 candidates: 2
+Observed sample detection proportion: 3.3333%
+Class-stratified descriptive proportion: 3.3703%
+Pooled descriptive Wilson 95% interval: [0.9189%, 11.3638%]
+
+CLASS-LEVEL DETECTION
+class  unreviewed_population  reviewed_candidates  detected_equivalent_candidates  observed_detection_fraction  wilson_lower_descriptive  wilson_upper_descriptive  independently_verified
+   FR                    142                   24                               0                     0.000000              1.387779e-17                  0.137976                   False
+  NFR                    219                   36                               2                     0.055556              1.536999e-02                  0.181447                   False
+
+EQUIVALENT PAIRS
+candidate_id reference_id  neighbor_rank reference_frozen_splits
+  RQP0080402   RQP0481392              2                   train
+  RQP0100496   RQP0482072              2                    test
+  RQP0100496   RQP0494672              4                   train
+  RQP0100496   RQP0481428              5                   train
+
+FILES GENERATED
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/45_d1_consolidated_300_pairs.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/45_d1_consolidated_60_candidates.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/45_d1_provisional_equivalent_pairs.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/45_d1_class_level_detection_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/45_d1_residual_semantic_consolidation.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/45_d1_residual_semantic_consolidation.txt
+
+RESEARCH STATUS
+Semantic review consolidation: COMPLETE
+Independent human validation: NO
+True contamination prevalence: UNKNOWN
+Frozen 368-row baseline: UNCHANGED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 45 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 46
+D1 EXTERNAL EVALUATION GOVERNANCE
+========================================================================
+
+POPULATION COMPARISON
+Original P3: 368 (FR=148, NFR=220)
+Sensitivity: 366 (FR=148, NFR=218)
+
+PROVISIONAL EXCLUSIONS
+RQP0080402
+RQP0100496
+
+INTEGRITY
+Original manifest: VERIFIED
+Script 45 evidence: VERIFIED
+Original baseline: UNCHANGED
+New sensitivity population: PREPARED
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/46_d1_p3_baseline_with_review_flags.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/46_d1_p3_sensitivity_366.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/46_d1_provisional_exclusion_evidence.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/46_d1_evaluation_governance_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/46_d1_evaluation_governance.txt
+
+RESEARCH STATUS
+Governance protocol: PREPARED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 46 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 47
+D1 EXTERNAL EVALUATION READINESS AUDIT
+========================================================================
+
+POPULATION INTEGRITY
+Original baseline: 368 (FR=148, NFR=220)
+Sensitivity: 366 (FR=148, NFR=218)
+Exclusions: 2 NFR
+Source checksums: PASS
+Membership and text preservation: PASS
+
+MODEL CONFIGURATION
+Architecture: ['DistilBertForSequenceClassification']
+Label mapping: FR=0, NFR=1
+Tokenizer: BertTokenizer
+MAX_LENGTH: 96
+Training source settings: PASS
+Model inference performed: NO
+
+TOKENIZATION AUDIT
+Baseline truncations: 0 / 368
+Sensitivity truncations: 0 / 366
+Normalized duplicate text occurrences: 0
+
+REMAINING LIMITATIONS
+1. Independent semantic assessment unavailable.
+2. Top-five neighbor retrieval does not establish complete D1-D2 independence.
+3. Original requirement labels have not received independent validation.
+4. Historical model-checkpoint training identity has not been independently verified.
+5. A separate evaluation-authorization decision has not been recorded.
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/47_d1_tokenization_readiness.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/47_d1_evaluation_readiness.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/47_d1_evaluation_readiness.txt
+
+RESEARCH STATUS
+Technical preflight: PASSED
+Human semantic validation: NO
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+Frozen populations: UNCHANGED
+
+Script 47 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 48
+D1 EVALUATION PROTOCOL FREEZE
+========================================================================
+
+TECHNICAL VERIFICATION
+Script 47 preflight: PASS
+Frozen population hashes: PASS
+Model configuration: PASS
+Tokenization at MAX_LENGTH=96: PASS
+Semantic review consistency: PASS
+
+PROPOSED EVALUATION
+Primary population: 368
+Sensitivity population: 366
+Provisional exclusions: 2
+Model: Frozen DistilBERT
+FR=0, NFR=1
+Batch size: 16
+MAX_LENGTH: 96
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/48_d1_evaluation_protocol_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/48_d1_evaluation_protocol_v1.txt
+
+RESEARCH STATUS
+Evaluation plan: FROZEN
+Technical readiness: PASSED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO
+
+Script 48 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 49
+D1 EXPLORATORY EVALUATION AUTHORIZATION
+========================================================================
+
+Authorization: NOT GRANTED
+No files were created.
+Use --authorize-exploratory to explicitly accept the documented limitations.
+(.venv-transformers) dhrubo_roy@dhruboxR-IDG-3-15ARH7:~/THESIS_DATASET_2$ python cross_dataset_research/scripts/49_d1_exploratory_authorization.py \
+  --authorize-exploratory
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 49
+D1 EXPLORATORY EVALUATION AUTHORIZATION
+========================================================================
+
+AUTHORIZATION RESULT
+Explicit exploratory authorization: RECORDED
+Frozen model checksums: PASS
+Population membership and checksums: PASS
+Proposed inference settings: VERIFIED
+
+AUTHORIZED SCOPE
+Original P3: 368
+Sensitivity P3: 366
+Evaluation type: EXPLORATORY ONLY
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/49_d1_exploratory_authorization_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/49_d1_exploratory_authorization_v1.txt
+
+RESEARCH STATUS
+Exploratory inference: AUTHORIZED
+Independent external test: NOT APPROVED
+Classifier inference performed: NO
+Model training: NO
+
+Script 49 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 50
+FROZEN DISTILBERT EXPLORATORY D1 EVALUATION
+========================================================================
+
+AUTHORIZATION
+Explicit exploratory authorization: PASS
+Frozen protocol integrity: PASS
+Model artifact hashes: PASS
+Population integrity: PASS
+Original D1 text lookup: PASS
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████| 104/104 [00:00<00:00, 11478.85it/s]
+
+MODEL
+Device: cuda
+Tokenizer: BertTokenizer
+Model: DistilBertForSequenceClassification
+MAX_LENGTH: 96
+Batch size: 16
+Inference mode: NO GRADIENTS
+
+RUNNING FROZEN INFERENCE
+Processed 16/368 requirements
+Processed 32/368 requirements
+Processed 48/368 requirements
+Processed 64/368 requirements
+Processed 80/368 requirements
+Processed 96/368 requirements
+Processed 112/368 requirements
+Processed 128/368 requirements
+Processed 144/368 requirements
+Processed 160/368 requirements
+Processed 176/368 requirements
+Processed 192/368 requirements
+Processed 208/368 requirements
+Processed 224/368 requirements
+Processed 240/368 requirements
+Processed 256/368 requirements
+Processed 272/368 requirements
+Processed 288/368 requirements
+Processed 304/368 requirements
+Processed 320/368 requirements
+Processed 336/368 requirements
+Processed 352/368 requirements
+Processed 368/368 requirements
+
+POPULATION METRICS
+        population  records  accuracy  macro_precision  macro_recall  macro_f1  weighted_f1  correct_predictions  errors
+   P3_ORIGINAL_368      368  0.826087         0.821721      0.833538  0.823326     0.827647                  304      64
+P3_SENSITIVITY_366      366  0.825137         0.821210      0.832600  0.822572     0.826652                  302      64
+
+PER-CLASS METRICS
+        population class  support  precision   recall       f1
+   P3_ORIGINAL_368    FR      148   0.741379 0.871622 0.801242
+   P3_ORIGINAL_368   NFR      220   0.902062 0.795455 0.845411
+P3_SENSITIVITY_366    FR      148   0.741379 0.871622 0.801242
+P3_SENSITIVITY_366   NFR      218   0.901042 0.793578 0.843902
+
+CONFUSION MATRICES
+        population true_class predicted_class  count
+   P3_ORIGINAL_368         FR              FR    129
+   P3_ORIGINAL_368         FR             NFR     19
+   P3_ORIGINAL_368        NFR              FR     45
+   P3_ORIGINAL_368        NFR             NFR    175
+P3_SENSITIVITY_366         FR              FR    129
+P3_SENSITIVITY_366         FR             NFR     19
+P3_SENSITIVITY_366        NFR              FR     45
+P3_SENSITIVITY_366        NFR             NFR    173
+
+SENSITIVITY CHANGE
+Accuracy delta: -0.000950
+Macro-F1 delta: -0.000754
+Removed records predicted correctly: 2 / 2
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/50_d1_p3_368_predictions.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/50_d1_p3_366_sensitivity_predictions.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/50_d1_population_metrics.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/50_d1_per_class_metrics.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/50_d1_confusion_matrices.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/50_d1_provisional_exclusion_predictions.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/50_d1_frozen_exploratory_evaluation.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/50_d1_frozen_exploratory_evaluation.txt
+
+RESEARCH STATUS
+Exploratory inference: COMPLETED
+Inference passes: 1
+Model training: NO
+Model modification: NO
+Original population modification: NO
+Independent external test: NOT VERIFIED
+
+Script 50 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 51
+D1 CLASSIFICATION ERROR DIAGNOSTICS
+========================================================================
+
+ERROR DIRECTIONS
+NFR_TO_FR: 45
+FR_TO_NFR: 19
+
+CLASS SUMMARY
+proposed_class  total_records  apparent_errors  error_rate  mean_error_confidence  median_error_confidence  errors_confidence_ge_0_90
+            FR            148               19    0.128378               0.842615                 0.884692                          9
+           NFR            220               45    0.204545               0.947055                 0.974551                         39
+
+HIGH-CONFIDENCE APPARENT ERRORS
+48
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/51_d1_all_classification_errors.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/51_d1_error_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/51_d1_error_review_packet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/51_d1_error_diagnostics.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/51_d1_error_diagnostics.txt
+
+RESEARCH STATUS
+Error diagnostics: COMPLETE
+Qualitative error review: PENDING
+Model and labels: UNCHANGED
+Further inference: NO
+Training: NO
+Independent external test: NOT VERIFIED
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 52
+QUALITATIVE CLASSIFICATION ERROR REVIEW
+========================================================================
+
+PROVISIONAL REVIEW DECISIONS
+MODEL_MORE_DEFENSIBLE: 21
+ORIGINAL_MORE_DEFENSIBLE: 18
+BOTH_DEFENSIBLE: 25
+INSUFFICIENT_CONTEXT: 0
+
+DIRECTION-LEVEL SUMMARY
+error_direction    label_review_decision  requirements
+      FR_TO_NFR          BOTH_DEFENSIBLE             6
+      FR_TO_NFR    MODEL_MORE_DEFENSIBLE             3
+      FR_TO_NFR ORIGINAL_MORE_DEFENSIBLE            10
+      NFR_TO_FR          BOTH_DEFENSIBLE            19
+      NFR_TO_FR    MODEL_MORE_DEFENSIBLE            18
+      NFR_TO_FR ORIGINAL_MORE_DEFENSIBLE             8
+
+MOST FREQUENT REQUIREMENT THEMES
+error_direction        error_category  requirements
+      NFR_TO_FR        AUTHENTICATION             4
+      NFR_TO_FR         AUTHORIZATION             3
+      NFR_TO_FR            GAME_AUDIO             3
+      NFR_TO_FR            NAVIGATION             3
+      FR_TO_NFR             USABILITY             3
+      FR_TO_NFR        ACCESS_CONTROL             2
+      NFR_TO_FR          GAME_DISPLAY             2
+      NFR_TO_FR  INTERFACE_CONSTRAINT             2
+      NFR_TO_FR        MAP_NAVIGATION             2
+      NFR_TO_FR      STREAMING_ACCESS             2
+      NFR_TO_FR TECHNOLOGY_CONSTRAINT             2
+      FR_TO_NFR        ADMINISTRATION             1
+      NFR_TO_FR         AUDIT_LOGGING             1
+      FR_TO_NFR        AUTHENTICATION             1
+      NFR_TO_FR     DATA_ARCHITECTURE             1
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/52_d1_qualitative_error_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/52_d1_qualitative_review_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/52_d1_error_theme_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/52_d1_human_adjudication_packet.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/52_d1_qualitative_error_review.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/52_d1_qualitative_error_review.txt
+
+RESEARCH STATUS
+AI qualitative review: COMPLETE
+Independent human adjudication: PENDING
+Frozen labels and predictions: UNCHANGED
+Metrics recomputed: NO
+Further classifier inference: NO
+Model training: NO
+Independent external test: NOT VERIFIED
+
+Script 52 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 53
+BLINDED HUMAN REVIEW PREPARATION
+========================================================================
+
+PACKET SUMMARY
+Review items: 64
+Independent reviewers planned: 2
+Blinded item identifiers: VERIFIED
+Original labels hidden: YES
+Model predictions hidden: YES
+AI judgments hidden: YES
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/53_d1_blinded_reviewer_A.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/53_d1_blinded_reviewer_B.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/53_d1_restricted_review_key.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/53_d1_review_codebook_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/53_d1_blinded_review_preparation.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/53_d1_blinded_review_preparation.txt
+
+RESEARCH STATUS
+Human review packets: PREPARED
+Human annotation: NOT PERFORMED
+Original labels: UNCHANGED
+Model predictions: UNCHANGED
+Further classifier inference: NO
+Model training: NO
+
+Script 53 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 54
+AGREEMENT SAMPLING AND BLINDED REVIEW
+========================================================================
+
+SAMPLING VERIFICATION
+Baseline: 368
+Agreements: 304
+Disagreements: 64
+Agreement FR sample: 34 / 129
+Agreement NFR sample: 46 / 175
+Agreement sample total: 80
+Overlap between groups: 0
+
+BLINDED HUMAN REVIEW
+Reviewer A items: 144
+Reviewer B items: 144
+Original labels exposed: NO
+Model predictions exposed: NO
+AI judgments exposed: NO
+Review stratum exposed: NO
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/54_d1_agreement_sample_80.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/54_d1_combined_blinded_reviewer_A.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/54_d1_combined_blinded_reviewer_B.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/54_d1_restricted_combined_review_key.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/54_d1_agreement_sampling.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/54_d1_agreement_sampling.txt
+
+RESEARCH STATUS
+Sampling: COMPLETED
+Combined human review packets: PREPARED
+Independent human annotation: PENDING
+Model and original labels: UNCHANGED
+Classifier inference: NO
+Model training: NO
+
+Script 54 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 55
+GPT-6 SEMANTIC REQUIREMENT ASSESSMENT
+========================================================================
+
+AI SEMANTIC ASSESSMENT
+Requirements reviewed: 144
+ ai_label  count  percentage
+       FR     63   43.750000
+      NFR     42   29.166667
+    MIXED     39   27.083333
+UNCERTAIN      0    0.000000
+
+INTEGRITY
+Source checksum: PASS
+Annotation coverage: PASS
+Independent human labels: NO
+Original labels modified: NO
+Model predictions modified: NO
+Metrics recomputed: NO
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/55_d1_ai_semantic_assessments.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/55_d1_ai_semantic_label_summary.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/55_d1_ai_semantic_assessment.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/55_d1_ai_semantic_assessment.txt
+
+RESEARCH STATUS
+AI semantic assessment: COMPLETED
+Independent label validation: NOT COMPLETED
+Further classifier inference: NO
+Model training: NO
+
+Script 55 completed.
+
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 56
+SAMPLING-WEIGHTED AI SEMANTIC AUDIT
+========================================================================
+
+SAMPLING INTEGRITY
+Frozen predictions: PASS
+Restricted key: PASS
+AI assessment coverage: 144 / 144
+Sampling weights total: 368
+Original labels and predictions: UNCHANGED
+
+AI LABEL DISTRIBUTION
+ ai_label  observed_count  observed_sample_pct  estimated_population_count  estimated_population_pct
+       FR              63               43.750                     158.031                    42.943
+      NFR              42               29.167                     123.326                    33.513
+    MIXED              39               27.083                      86.643                    23.544
+UNCERTAIN               0                0.000                       0.000                     0.000
+
+AI / ORIGINAL / MODEL COMPARISON
+                  category  observed_count  observed_sample_pct  estimated_population_count  estimated_population_pct
+AI_MATCHES_ORIGINAL_BINARY              80               55.556                     247.944                    67.376
+AI_DIFFERS_ORIGINAL_BINARY              25               17.361                      33.413                     9.080
+   AI_MATCHES_MODEL_BINARY              82               56.944                     249.944                    67.919
+     AI_MIXED_OR_UNCERTAIN              39               27.083                      86.643                    23.544
+
+STRATUM SUMMARY
+review_stratum original_label  sample_n  represented_population  ai_FR_observed  ai_FR_weighted  ai_NFR_observed  ai_NFR_weighted  ai_MIXED_observed  ai_MIXED_weighted  ai_UNCERTAIN_observed  ai_UNCERTAIN_weighted
+  DISAGREEMENT             FR        19                  19.000              10          10.000                3            3.000                  6              6.000                      0                  0.000
+  DISAGREEMENT            NFR        45                  45.000              19          19.000               10           10.000                 16             16.000                      0                  0.000
+     AGREEMENT             FR        34                 129.000              31         117.618                0            0.000                  3             11.382                      0                  0.000
+     AGREEMENT            NFR        46                 175.000               3          11.413               29          110.326                 14             53.261                      0                  0.000
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/56_d1_semantic_audit_joined.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/56_d1_semantic_audit_by_stratum.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/56_d1_ai_label_distribution.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/56_d1_semantic_comparison.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/56_d1_weighted_population_estimates.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/56_d1_sampling_weighted_semantic_audit.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/56_d1_sampling_weighted_semantic_audit.txt
+
+RESEARCH STATUS
+Sampling-weighted analysis: COMPLETE
+Independent label validation: NO
+Verified contamination or label errors: NO
+Revised classifier performance: NO
+Classifier inference: NO
+Model training: NO
+
+Script 56 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 57
+AI SEMANTIC REVIEW CONSISTENCY
+========================================================================
+
+SCRIPT 55 RELATIONSHIP TO ORIGINAL LABELS
+MIXED: 22
+MODEL_BINARY: 22
+ORIGINAL_BINARY: 20
+
+CROSS-REVIEW CONSISTENCY
+CATEGORY_DIFFERENCE: 2
+NOT_DIRECTLY_COMPARABLE: 25
+SAME_BINARY_PREFERENCE: 37
+
+COMPARISON MATRIX
+   label_review_decision script55_relationship      consistency_status  requirements
+         BOTH_DEFENSIBLE                 MIXED NOT_DIRECTLY_COMPARABLE            20
+         BOTH_DEFENSIBLE          MODEL_BINARY NOT_DIRECTLY_COMPARABLE             3
+         BOTH_DEFENSIBLE       ORIGINAL_BINARY NOT_DIRECTLY_COMPARABLE             2
+   MODEL_MORE_DEFENSIBLE                 MIXED     CATEGORY_DIFFERENCE             2
+   MODEL_MORE_DEFENSIBLE          MODEL_BINARY  SAME_BINARY_PREFERENCE            19
+ORIGINAL_MORE_DEFENSIBLE       ORIGINAL_BINARY  SAME_BINARY_PREFERENCE            18
+
+STRICT BINARY PREFERENCE REVERSALS
+0
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/57_d1_ai_review_consistency_items.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/57_d1_ai_review_consistency_matrix.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/57_d1_strict_ai_review_reversals.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/57_d1_ai_review_consistency.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/57_d1_ai_review_consistency.txt
+
+RESEARCH STATUS
+Internal AI consistency audit: COMPLETE
+Independent inter-rater agreement: NOT MEASURED
+Verified label corrections: NO
+Frozen predictions and labels: UNCHANGED
+Classifier inference: NO
+Training: NO
+
+Script 57 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 58
+SAMPLING UNCERTAINTY AND RESEARCH SUMMARY
+========================================================================
+
+SOURCE INTEGRITY
+Script 56 assessment table: PASS
+Script 54 sampling design: PASS
+Script 57 consistency status: PASS
+Sampling weights total: 368
+Assessment sample: 144
+
+SAMPLING-BASED ESTIMATES
+                   measure  estimated_percentage  design_standard_error_percentage_points  approx_95_lower_percentage  approx_95_upper_percentage
+                     AI_FR                42.943                                    2.113                      38.802                      47.084
+                    AI_NFR                33.513                                    2.938                      27.754                      39.271
+                  AI_MIXED                23.544                                    3.170                      17.331                      29.758
+              AI_UNCERTAIN                 0.000                                    0.000                       0.000                       0.000
+AI_MATCHES_ORIGINAL_BINARY                67.376                                    3.292                      60.924                      73.828
+AI_DIFFERS_ORIGINAL_BINARY                 9.080                                    1.503                       6.134                      12.025
+   AI_MATCHES_MODEL_BINARY                67.919                                    3.292                      61.467                      74.372
+     AI_MIXED_OR_UNCERTAIN                23.544                                    3.170                      17.331                      29.758
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/58_d1_semantic_sampling_intervals.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/58_d1_design_variance_by_stratum.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/58_d1_sampling_uncertainty.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/58_d1_sampling_uncertainty.txt
+
+RESEARCH STATUS
+Sampling uncertainty: ESTIMATED
+AI judgment uncertainty: NOT ESTIMATED
+Verified label corrections: NO
+Corrected model performance: NO
+Frozen datasets and checkpoint: UNCHANGED
+Classifier inference: NO
+Training: NO
+
+Script 58 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 59
+RESEARCH EVIDENCE SYNTHESIS
+========================================================================
+
+EVIDENCE VALIDATION
+Frozen model results: PASS
+AI semantic audit: PASS
+Consistency report: PASS
+Sampling uncertainty report: PASS
+
+RESEARCH SUMMARY
+D1 accuracy: 82.61%
+D1 macro-F1: 82.33%
+Weighted AI MIXED: 23.54%
+Weighted AI binary difference: 9.08%
+Strict AI review reversals: 0
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/59_d1_research_evidence_synthesis.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/59_d1_research_evidence_synthesis.txt
+
+RESEARCH STATUS
+Evidence synthesis: COMPLETED
+Independent label validation: NO
+External test approved: NO
+Frozen model and labels: UNCHANGED
+Classifier inference: NO
+Training: NO
+
+Script 59 completed.
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 60
+RESEARCH QUESTIONS AND DESIGN FREEZE
+========================================================================
+
+SOURCE VALIDATION
+Evaluation 50: PASS
+Semantic audit 56: PASS
+Consistency 57: PASS
+Uncertainty 58: PASS
+Evidence synthesis 59: PASS
+
+RESEARCH DESIGN
+Working title: Cross-Source FR/NFR Classification and Semantic Label Ambiguity
+Research questions: 3
+Design type: POST-ANALYSIS EXPLORATORY
+New inference: NO
+New training: NO
+
+OUTPUTS
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/60_d1_research_design_v1.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/60_d1_research_design_v1.txt
+
+Script 60 completed.  
+
+
+========================================================================
+CROSS-DATASET RESEARCH - SCRIPT 61
+FINAL EXPLORATORY RESEARCH PHASE CLOSURE
+========================================================================
+
+RESEARCH EVIDENCE VALIDATION
+Authorization and design: PASS
+Frozen classifier evaluation: PASS
+AI semantic audit: PASS
+Sampling uncertainty: PASS
+Research synthesis: PASS
+Frozen model artifact integrity: PASS
+
+FINAL RESEARCH RESULTS
+D1 accuracy: 82.61%
+D1 macro-F1: 82.33%
+AI MIXED estimate: 23.54%
+AI binary difference estimate: 9.08%
+
+ARTIFACT ARCHIVE
+Inventoried files: 357
+Checksums: SHA-256
+Model integrity: PASS
+Existing research files modified: NO
+
+GENERATED FILES
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/61_d1_final_artifact_manifest.csv
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/61_d1_research_phase_closure.json
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/reports/61_d1_research_phase_closure.txt
+
+FINAL PHASE STATUS
+Cross-dataset exploratory phase: CLOSED
+Independent external validation: INCOMPLETE
+Next workspace: research_improvement
+Model training: NO
+Classifier inference: NO
+
+Script 61 completed.
