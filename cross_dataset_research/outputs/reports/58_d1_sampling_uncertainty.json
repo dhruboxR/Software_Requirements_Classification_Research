@@ -1,0 +1,164 @@
+{
+  "script": "58_d1_sampling_uncertainty",
+  "created_at_utc": "2026-12-05T19:25:58.495551+00:00",
+  "input_joined_sha256": "dc84383060505ec852596952ef06285af46341a430a814bf7e0b8a7bdfb7407e",
+  "input_metadata_sha256": {
+    "script50": "4e072ec78b0956e25eb81ad46eaf6747b26747a4f9a4c90161a4d763e0cbbc60",
+    "script54": "1f769efa1d60d40ccc6d04090845c07125e451dc7b325e4c32614f29bceb558e",
+    "script55": "2568bb67de4896ee1e2fb7d456469cf3930c9ae68a67a2fb56cf4995b355a141",
+    "script56": "5b9a017287e47f8b9fff3d537fd99508a44efe6ee443f409e4a61196e49033bc",
+    "script57": "cbf12f10e059053b59ce9d7b78a046de71c50a9990c4db6577b3a4a2053b520e"
+  },
+  "population": 368,
+  "reviewed_sample": 144,
+  "strata": [
+    {
+      "review_stratum": "DISAGREEMENT",
+      "original_label": "FR",
+      "population": 19,
+      "sample": 19
+    },
+    {
+      "review_stratum": "DISAGREEMENT",
+      "original_label": "NFR",
+      "population": 45,
+      "sample": 45
+    },
+    {
+      "review_stratum": "AGREEMENT",
+      "original_label": "FR",
+      "population": 129,
+      "sample": 34
+    },
+    {
+      "review_stratum": "AGREEMENT",
+      "original_label": "NFR",
+      "population": 175,
+      "sample": 46
+    }
+  ],
+  "interval_method": "STRATIFIED_SRSWOR_FINITE_POPULATION_CORRECTION",
+  "normal_critical_value": 1.96,
+  "intervals": [
+    {
+      "measure": "AI_FR",
+      "observed_sample_count": 63,
+      "estimated_population_count": 158.0306905370844,
+      "estimated_proportion": 0.42943122428555547,
+      "estimated_percentage": 42.94312242855555,
+      "design_standard_error_percentage_points": 2.112931870222833,
+      "approx_95_lower_percentage": 38.801775962918796,
+      "approx_95_upper_percentage": 47.0844688941923,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_NFR",
+      "observed_sample_count": 42,
+      "estimated_population_count": 123.32608695652175,
+      "estimated_proportion": 0.33512523629489605,
+      "estimated_percentage": 33.51252362948961,
+      "design_standard_error_percentage_points": 2.9378216830818706,
+      "approx_95_lower_percentage": 27.754393130649134,
+      "approx_95_upper_percentage": 39.27065412833007,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_MIXED",
+      "observed_sample_count": 39,
+      "estimated_population_count": 86.64322250639387,
+      "estimated_proportion": 0.23544353941954857,
+      "estimated_percentage": 23.544353941954856,
+      "design_standard_error_percentage_points": 3.1700337459412102,
+      "approx_95_lower_percentage": 17.331087799910087,
+      "approx_95_upper_percentage": 29.75762008399963,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_UNCERTAIN",
+      "observed_sample_count": 0,
+      "estimated_population_count": 0.0,
+      "estimated_proportion": 0.0,
+      "estimated_percentage": 0.0,
+      "design_standard_error_percentage_points": 0.0,
+      "approx_95_lower_percentage": 0.0,
+      "approx_95_upper_percentage": 0.0,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_MATCHES_ORIGINAL_BINARY",
+      "observed_sample_count": 80,
+      "estimated_population_count": 247.94373401534529,
+      "estimated_proportion": 0.6737601467808296,
+      "estimated_percentage": 67.37601467808297,
+      "design_standard_error_percentage_points": 3.291946965609334,
+      "approx_95_lower_percentage": 60.923798625488665,
+      "approx_95_upper_percentage": 73.82823073067726,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_DIFFERS_ORIGINAL_BINARY",
+      "observed_sample_count": 25,
+      "estimated_population_count": 33.41304347826087,
+      "estimated_proportion": 0.09079631379962193,
+      "estimated_percentage": 9.079631379962192,
+      "design_standard_error_percentage_points": 1.5027849165482245,
+      "approx_95_lower_percentage": 6.134172943527673,
+      "approx_95_upper_percentage": 12.025089816396713,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_MATCHES_MODEL_BINARY",
+      "observed_sample_count": 82,
+      "estimated_population_count": 249.94373401534529,
+      "estimated_proportion": 0.6791949293895252,
+      "estimated_percentage": 67.91949293895252,
+      "design_standard_error_percentage_points": 3.291946965609334,
+      "approx_95_lower_percentage": 61.46727688635822,
+      "approx_95_upper_percentage": 74.37170899154681,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    {
+      "measure": "AI_MIXED_OR_UNCERTAIN",
+      "observed_sample_count": 39,
+      "estimated_population_count": 86.64322250639387,
+      "estimated_proportion": 0.23544353941954857,
+      "estimated_percentage": 23.544353941954856,
+      "design_standard_error_percentage_points": 3.1700337459412102,
+      "approx_95_lower_percentage": 17.331087799910087,
+      "approx_95_upper_percentage": 29.75762008399963,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    }
+  ],
+  "script57_strict_reversals": 0,
+  "frozen_d1_original_accuracy": 0.8260869565217391,
+  "frozen_d1_original_macro_f1": 0.823326,
+  "historical_d2_accuracy_approx": 0.8927,
+  "historical_d2_macro_f1_approx": 0.8804,
+  "intervals_conditional_on_ai_assessments": true,
+  "semantic_judgment_uncertainty_estimated": false,
+  "verified_ground_truth": false,
+  "human_validation": false,
+  "corrected_classifier_metrics_computed": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "original_labels_modified": false,
+  "model_predictions_modified": false,
+  "external_test_approved": false,
+  "output_hashes": {
+    "58_d1_semantic_sampling_intervals.csv": "f06ab046d782630f50108c3c1debd79f777fb4f0ae7cee2eefecae3ead393d9b",
+    "58_d1_design_variance_by_stratum.csv": "dc9c6fc3718be67e2bd58a0055c54e5b8b082426307e666b74a9518c31fd7c96"
+  },
+  "limitations": [
+    "Intervals reflect only agreement-stratum sampling.",
+    "The 64 disagreement cases were a census.",
+    "Sampling is without replacement.",
+    "Normal intervals may be imperfect for rare events.",
+    "Fixed AI judgments are not verified ground truth.",
+    "Systematic AI classification errors are not included.",
+    "The auditor was not independent of earlier AI reviews.",
+    "Cross-source comparisons are descriptive, not causal.",
+    "No revised model accuracy or macro-F1 is justified.",
+    "Historical checkpoint training identity remains unverified.",
+    "Independent external test validity is not established."
+  ]
+}

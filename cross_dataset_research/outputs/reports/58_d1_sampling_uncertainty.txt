@@ -1,0 +1,51 @@
+SCRIPT 58: D1 SAMPLING UNCERTAINTY
+========================================================================
+
+POPULATION: 368
+AI-ASSESSMENT SAMPLE: 144
+DISAGREEMENT CENSUS: 64
+AGREEMENT SAMPLE: 80
+
+DESIGN-BASED APPROXIMATE 95% INTERVALS
+                   measure  observed_sample_count  estimated_population_count  estimated_proportion  estimated_percentage  design_standard_error_percentage_points  approx_95_lower_percentage  approx_95_upper_percentage                          interval_type
+                     AI_FR                     63                    158.0307                0.4294               42.9431                                   2.1129                     38.8018                     47.0845 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+                    AI_NFR                     42                    123.3261                0.3351               33.5125                                   2.9378                     27.7544                     39.2707 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+                  AI_MIXED                     39                     86.6432                0.2354               23.5444                                   3.1700                     17.3311                     29.7576 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+              AI_UNCERTAIN                      0                      0.0000                0.0000                0.0000                                   0.0000                      0.0000                      0.0000 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+AI_MATCHES_ORIGINAL_BINARY                     80                    247.9437                0.6738               67.3760                                   3.2919                     60.9238                     73.8282 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+AI_DIFFERS_ORIGINAL_BINARY                     25                     33.4130                0.0908                9.0796                                   1.5028                      6.1342                     12.0251 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+   AI_MATCHES_MODEL_BINARY                     82                    249.9437                0.6792               67.9195                                   3.2919                     61.4673                     74.3717 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+     AI_MIXED_OR_UNCERTAIN                     39                     86.6432                0.2354               23.5444                                   3.1700                     17.3311                     29.7576 CONDITIONAL_DESIGN_BASED_NORMAL_APPROX
+
+SCIENTIFIC INTERPRETATION
+The intervals are conditional on provisional AI labels.
+They do not quantify AI assessor error.
+They are not verified label error-rate intervals.
+
+FROZEN MODEL EVALUATION
+Original D1 accuracy: 82.61%
+Original D1 macro-F1: 82.33%
+Historical D2 accuracy: approximately 89.27%
+Historical D2 macro-F1: approximately 88.04%
+
+SCRIPT 57 CONSISTENCY
+Strict binary reversals: 0
+Independent inter-rater validation: NO
+
+REMAINING LIMITATIONS
+Intervals reflect only agreement-stratum sampling.
+The 64 disagreement cases were a census.
+Sampling is without replacement.
+Normal intervals may be imperfect for rare events.
+Fixed AI judgments are not verified ground truth.
+Systematic AI classification errors are not included.
+The auditor was not independent of earlier AI reviews.
+Cross-source comparisons are descriptive, not causal.
+No revised model accuracy or macro-F1 is justified.
+Historical checkpoint training identity remains unverified.
+Independent external test validity is not established.
+
+Model predictions modified: NO
+Original labels modified: NO
+Further classifier inference: NO
+Model training: NO

@@ -1,0 +1,40 @@
+SCRIPT 56: WEIGHTED SEMANTIC AUDIT
+========================================================================
+
+SAMPLE DESIGN
+Population: 368
+Review sample: 144
+Disagreement census: 64
+Agreement sample: 80
+Weighted population total: 368
+
+OBSERVED VS WEIGHTED AI LABEL DISTRIBUTION
+ ai_label  observed_count  observed_sample_pct  estimated_population_count  estimated_population_pct
+       FR              63            43.750000                  158.030691                 42.943122
+      NFR              42            29.166667                  123.326087                 33.512524
+    MIXED              39            27.083333                   86.643223                 23.544354
+UNCERTAIN               0             0.000000                    0.000000                  0.000000
+
+STRATUM-LEVEL SUMMARY
+review_stratum original_label  sample_n  represented_population  ai_FR_observed  ai_FR_weighted  ai_NFR_observed  ai_NFR_weighted  ai_MIXED_observed  ai_MIXED_weighted  ai_UNCERTAIN_observed  ai_UNCERTAIN_weighted
+  DISAGREEMENT             FR        19                    19.0              10       10.000000                3         3.000000                  6           6.000000                      0                    0.0
+  DISAGREEMENT            NFR        45                    45.0              19       19.000000               10        10.000000                 16          16.000000                      0                    0.0
+     AGREEMENT             FR        34                   129.0              31      117.617647                0         0.000000                  3          11.382353                      0                    0.0
+     AGREEMENT            NFR        46                   175.0               3       11.413043               29       110.326087                 14          53.260870                      0                    0.0
+
+AI-ORIGINAL-MODEL COMPARISONS
+                  category  observed_count  observed_sample_pct  estimated_population_count  estimated_population_pct
+AI_MATCHES_ORIGINAL_BINARY              80            55.555556                  247.943734                 67.376015
+AI_DIFFERS_ORIGINAL_BINARY              25            17.361111                   33.413043                  9.079631
+   AI_MATCHES_MODEL_BINARY              82            56.944444                  249.943734                 67.919493
+     AI_MIXED_OR_UNCERTAIN              39            27.083333                   86.643223                 23.544354
+
+INTERPRETATION
+These are exploratory AI judgment estimates.
+They are not verified ground truth.
+Do not interpret them as corrected accuracy.
+
+Human validation: NO
+Original frozen metrics modified: NO
+Classifier inference: NO
+Model training: NO

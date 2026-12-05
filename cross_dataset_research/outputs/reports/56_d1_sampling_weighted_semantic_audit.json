@@ -1,0 +1,60 @@
+{
+  "script": "56_d1_sampling_weighted_semantic_audit",
+  "created_at_utc": "2026-12-05T19:24:00.217882+00:00",
+  "frozen_predictions_sha256": "27e21f3238ab264a7b688857470a9de5512d8b472cbb4a10c64e51399ae4da78",
+  "sampling_key_sha256": "376e20704918989a7481e4375e6d2423c0e0b76b8e22f4c6cc4786f2a5aa08be",
+  "ai_assessments_sha256": "4ada2d58ecf11d1b74d7d07cb2dee9fc6f24f7bab35b88d6146d36c2da7008e8",
+  "population_size": 368,
+  "review_sample_size": 144,
+  "disagreement_census": 64,
+  "sampled_agreements": 80,
+  "sampling_weights_sum": 368.0,
+  "observed_ai_labels": {
+    "FR": 63,
+    "NFR": 42,
+    "MIXED": 39,
+    "UNCERTAIN": 0
+  },
+  "weighted_estimates": {
+    "population_size": 368,
+    "sample_size": 144,
+    "sampling_design": "DISAGREEMENT_CENSUS_PLUS_STRATIFIED_AGREEMENT_SAMPLE",
+    "weighted_ai_FR_count": 158.03069053708433,
+    "weighted_ai_NFR_count": 123.32608695652175,
+    "weighted_ai_MIXED_count": 86.64322250639384,
+    "weighted_ai_UNCERTAIN_count": 0.0,
+    "weighted_ai_binary_differs_original": 33.41304347826087,
+    "weighted_ai_matches_original": 247.94373401534526,
+    "weighted_ai_mixed_or_uncertain": 86.64322250639384
+  },
+  "output_hashes": {
+    "56_d1_semantic_audit_joined.csv": "dc84383060505ec852596952ef06285af46341a430a814bf7e0b8a7bdfb7407e",
+    "56_d1_semantic_audit_by_stratum.csv": "657a1ee3062297846e06fda3452f5d8ed913f2633a90364388d96022454c7c46",
+    "56_d1_ai_label_distribution.csv": "9a53d935aa8056f4c71e0e3f9d87e140ef1a2172bf112ed31fbaba178a9b8659",
+    "56_d1_semantic_comparison.csv": "73658237c50f4807b055d53f2941ace02f7ad2783199f0de5b7dc6b0fa7f8a1d",
+    "56_d1_weighted_population_estimates.csv": "c203c57ada9701153c02ffc953fc2850b28ab28082e072cb9c94a6370260dec9"
+  },
+  "assessment_type": "SINGLE_AI_PROVISIONAL",
+  "sampling_weighting_used": true,
+  "design_based_uncertainty_intervals_computed": false,
+  "independent_human_validation": false,
+  "verified_ground_truth": false,
+  "corrected_accuracy_computed": false,
+  "corrected_macro_f1_computed": false,
+  "frozen_classifier_metrics_modified": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "scientific_status": "EXPLORATORY_AI_SEMANTIC_AUDIT",
+  "limitations": [
+    "Weighted results describe provisional AI judgments.",
+    "They are not verified label error rates.",
+    "The sampling design is stratified by model-label agreement and original class.",
+    "MIXED and UNCERTAIN are not mapped to FR or NFR.",
+    "No design-based uncertainty intervals are provided.",
+    "Reviewer IDs disclosed sampling group membership.",
+    "The auditor was not independent of earlier AI review.",
+    "No human reference standard was established.",
+    "No replacement model accuracy is justified."
+  ]
+}

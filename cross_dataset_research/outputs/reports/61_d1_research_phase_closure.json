@@ -1,0 +1,117 @@
+{
+  "name": "D1_EXPLORATORY_PHASE_CLOSURE_V1",
+  "closed_at_utc": "2026-12-05T19:32:02.666915+00:00",
+  "phase": "CROSS_DATASET_RESEARCH",
+  "closure_status": "EXPLORATORY_PHASE_DOCUMENTED",
+  "workspace": "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research",
+  "next_workspace": "/home/dhrubo_roy/THESIS_DATASET_2/research_improvement",
+  "scripts_completed_through": 60,
+  "closure_script": 61,
+  "research_title": "Cross-Source FR/NFR Classification and Semantic Label Ambiguity",
+  "frozen_d1_baseline": {
+    "population": "P3_ORIGINAL_368",
+    "records": 368,
+    "accuracy": 0.8260869565217391,
+    "macro_precision": 0.8217205830074654,
+    "macro_recall": 0.8335380835380835,
+    "macro_f1": 0.8233264320220841,
+    "weighted_f1": 0.8276472529780657,
+    "correct_predictions": 304,
+    "errors": 64
+  },
+  "frozen_d1_sensitivity": {
+    "population": "P3_SENSITIVITY_366",
+    "records": 366,
+    "accuracy": 0.825136612021858,
+    "macro_precision": 0.8212104885057472,
+    "macro_recall": 0.8325998016364988,
+    "macro_f1": 0.8225723375246174,
+    "weighted_f1": 0.8266518651338636,
+    "correct_predictions": 302,
+    "errors": 64
+  },
+  "historical_d2_macro_f1_approx": 0.8804,
+  "semantic_review": {
+    "ai_reviewed": 144,
+    "weighted_mixed_estimate": {
+      "measure": "AI_MIXED",
+      "observed_sample_count": 39,
+      "estimated_population_count": 86.64322250639387,
+      "estimated_proportion": 0.23544353941954857,
+      "estimated_percentage": 23.544353941954856,
+      "design_standard_error_percentage_points": 3.1700337459412102,
+      "approx_95_lower_percentage": 17.331087799910087,
+      "approx_95_upper_percentage": 29.75762008399963,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    "weighted_binary_difference_estimate": {
+      "measure": "AI_DIFFERS_ORIGINAL_BINARY",
+      "observed_sample_count": 25,
+      "estimated_population_count": 33.41304347826087,
+      "estimated_proportion": 0.09079631379962193,
+      "estimated_percentage": 9.079631379962192,
+      "design_standard_error_percentage_points": 1.5027849165482245,
+      "approx_95_lower_percentage": 6.134172943527673,
+      "approx_95_upper_percentage": 12.025089816396713,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    "strict_ai_preference_reversals": 0,
+    "human_validated": false
+  },
+  "artifacts": {
+    "inventory_count": 357,
+    "manifest_file": "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/61_d1_final_artifact_manifest.csv",
+    "model_hashes": {
+      "config.json": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd",
+      "model.safetensors": "99a672da38ce109817b45c876a461b7927c21b04fa33e8e29ce8a64d20987851",
+      "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+      "tokenizer_config.json": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+    },
+    "manifest_sha256": "168d0434e2b9619ea4268d55fdbefdf9aacc918e1050f662331351b750903441"
+  },
+  "unresolved_limitations": [
+    "The D1 evaluation is exploratory, not an independently approved external test.",
+    "Complete semantic independence between D1 and D2 has not been demonstrated.",
+    "The original D1 labels have not received independent ground-truth validation.",
+    "The GPT-6 semantic assessments are provisional single-AI judgments.",
+    "Sampling intervals exclude uncertainty from AI semantic classification.",
+    "MIXED labels cannot be substituted directly into the frozen binary evaluation.",
+    "The historical model-checkpoint training identity remains independently unverified.",
+    "The D1 versus D2 performance comparison is descriptive rather than causal.",
+    "New models require independent evaluation data and prespecified comparison protocols."
+  ],
+  "source_report_sha256": {
+    "cross_dataset_research/configs/49_d1_exploratory_authorization_v1.json": "a801eca04d2256722d8fc7e19b440a8320ccece7b71d28c5edacb89450157ae6",
+    "cross_dataset_research/configs/60_d1_research_design_v1.json": "280c44248d4c5f53b77da2fd6329d3df1c6b2b43856fec5e078184ac60928257",
+    "cross_dataset_research/outputs/reports/50_d1_frozen_exploratory_evaluation.json": "4e072ec78b0956e25eb81ad46eaf6747b26747a4f9a4c90161a4d763e0cbbc60",
+    "cross_dataset_research/outputs/reports/55_d1_ai_semantic_assessment.json": "2568bb67de4896ee1e2fb7d456469cf3930c9ae68a67a2fb56cf4995b355a141",
+    "cross_dataset_research/outputs/reports/56_d1_sampling_weighted_semantic_audit.json": "5b9a017287e47f8b9fff3d537fd99508a44efe6ee443f409e4a61196e49033bc",
+    "cross_dataset_research/outputs/reports/57_d1_ai_review_consistency.json": "cbf12f10e059053b59ce9d7b78a046de71c50a9990c4db6577b3a4a2053b520e",
+    "cross_dataset_research/outputs/reports/58_d1_sampling_uncertainty.json": "b0cb2bc51357e5e09c750d89ac3b5895207519cc96a7b1769a01c34641155d74",
+    "cross_dataset_research/outputs/reports/59_d1_research_evidence_synthesis.json": "e47366f00d85d7930493d8667070f8dd4347e046dfece07877efbac7744965ca",
+    "cross_dataset_research/outputs/tables/50_d1_p3_368_predictions.csv": "27e21f3238ab264a7b688857470a9de5512d8b472cbb4a10c64e51399ae4da78",
+    "cross_dataset_research/outputs/tables/50_d1_p3_366_sensitivity_predictions.csv": "da919c1816f106dd6381ae2b353f6fc7c4d6efd94f3e571215e6915599d376eb",
+    "cross_dataset_research/outputs/tables/55_d1_ai_semantic_assessments.csv": "4ada2d58ecf11d1b74d7d07cb2dee9fc6f24f7bab35b88d6146d36c2da7008e8"
+  },
+  "scientific_conclusions": [
+    "Frozen DistilBERT achieved 82.61 percent accuracy on screened D1 labels.",
+    "Exploratory D1 macro-F1 was approximately 82.33 percent.",
+    "Two provisional overlap exclusions did not remove any apparent classification errors.",
+    "Sampling-weighted AI-assessed MIXED prevalence was approximately 23.54 percent.",
+    "These semantic estimates are not independently validated ground truth."
+  ],
+  "next_phase_priorities": [
+    "Audit model and data provenance.",
+    "Develop controlled baseline comparisons.",
+    "Define and freeze a stronger validation protocol.",
+    "Evaluate replication on additional sources.",
+    "Investigate ambiguity-aware classification.",
+    "Perform repeated-seed and ablation studies.",
+    "Prepare a reproducible research manuscript."
+  ],
+  "classifier_inference_performed": false,
+  "classifier_training_performed": false,
+  "original_labels_modified": false,
+  "model_artifacts_modified": false,
+  "external_test_approved": false
+}

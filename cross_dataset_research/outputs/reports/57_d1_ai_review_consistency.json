@@ -1,0 +1,44 @@
+{
+  "script": "57_d1_ai_review_consistency",
+  "created_at_utc": "2026-12-05T19:25:07.797247+00:00",
+  "script52_sha256": "d1fe589e5b9da017fd4f3758470bee9ad39834e573cc0257c5cba2aec04709df",
+  "script54_key_sha256": "376e20704918989a7481e4375e6d2423c0e0b76b8e22f4c6cc4786f2a5aa08be",
+  "script55_sha256": "4ada2d58ecf11d1b74d7d07cb2dee9fc6f24f7bab35b88d6146d36c2da7008e8",
+  "requirements_compared": 64,
+  "script55_relationship_counts": {
+    "MIXED": 22,
+    "MODEL_BINARY": 22,
+    "ORIGINAL_BINARY": 20
+  },
+  "consistency_status_counts": {
+    "SAME_BINARY_PREFERENCE": 37,
+    "NOT_DIRECTLY_COMPARABLE": 25,
+    "CATEGORY_DIFFERENCE": 2
+  },
+  "strict_reversal_count": 0,
+  "output_hashes": {
+    "57_d1_ai_review_consistency_items.csv": "9882417cc5d6d8d645468d5647e97997bc7b35e8e6d300a714eca8c53830e827",
+    "57_d1_ai_review_consistency_matrix.csv": "d418f14b1d1d3101ffd08db6b4eee185d694af61b18212b6512e83f0ebc8082b",
+    "57_d1_strict_ai_review_reversals.csv": "b83899526f71b1e2101539fd0cc01b01e266eed27df9a1827d0237b0e060ccbc"
+  },
+  "same_ai_assessor": true,
+  "assessment_schemes_identical": false,
+  "inter_rater_reliability_estimated": false,
+  "verified_label_corrections": false,
+  "independent_human_validation": false,
+  "original_labels_modified": false,
+  "model_predictions_modified": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "limitations": [
+    "Both assessments originate from the same AI.",
+    "The original review criteria differ.",
+    "BOTH_DEFENSIBLE is not synonymous with MIXED.",
+    "Category differences are not necessarily contradictions.",
+    "Binary preference reversals are internal consistency signals.",
+    "Agreement cannot establish semantic correctness.",
+    "The earlier model-label disagreements were already selected.",
+    "The assessments are not independent human annotations."
+  ]
+}

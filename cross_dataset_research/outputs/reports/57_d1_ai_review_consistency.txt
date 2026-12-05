@@ -1,0 +1,38 @@
+SCRIPT 57: AI REVIEW CONSISTENCY
+========================================================================
+
+Requirements compared: 64
+
+SCRIPT 55 RELATIONSHIP COUNTS
+{
+  "MIXED": 22,
+  "MODEL_BINARY": 22,
+  "ORIGINAL_BINARY": 20
+}
+
+CONSISTENCY COUNTS
+{
+  "SAME_BINARY_PREFERENCE": 37,
+  "NOT_DIRECTLY_COMPARABLE": 25,
+  "CATEGORY_DIFFERENCE": 2
+}
+
+CROSS-REVIEW MATRIX
+   label_review_decision script55_relationship      consistency_status  requirements
+         BOTH_DEFENSIBLE                 MIXED NOT_DIRECTLY_COMPARABLE            20
+         BOTH_DEFENSIBLE          MODEL_BINARY NOT_DIRECTLY_COMPARABLE             3
+         BOTH_DEFENSIBLE       ORIGINAL_BINARY NOT_DIRECTLY_COMPARABLE             2
+   MODEL_MORE_DEFENSIBLE                 MIXED     CATEGORY_DIFFERENCE             2
+   MODEL_MORE_DEFENSIBLE          MODEL_BINARY  SAME_BINARY_PREFERENCE            19
+ORIGINAL_MORE_DEFENSIBLE       ORIGINAL_BINARY  SAME_BINARY_PREFERENCE            18
+
+STRICT REVERSALS
+Empty DataFrame
+Columns: [requirement_id, label_review_decision, ai_label, script55_relationship]
+Index: []
+
+Independent raters: NO
+Verified ground truth: NO
+Original labels modified: NO
+Classifier inference: NO
+Training: NO

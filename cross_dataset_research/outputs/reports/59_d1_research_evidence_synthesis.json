@@ -1,0 +1,120 @@
+{
+  "script": "59_d1_research_evidence_synthesis",
+  "created_at_utc": "2026-12-05T19:26:53.669650+00:00",
+  "source_report_sha256": {
+    "50": "4e072ec78b0956e25eb81ad46eaf6747b26747a4f9a4c90161a4d763e0cbbc60",
+    "56": "5b9a017287e47f8b9fff3d537fd99508a44efe6ee443f409e4a61196e49033bc",
+    "57": "cbf12f10e059053b59ce9d7b78a046de71c50a9990c4db6577b3a4a2053b520e",
+    "58": "b0cb2bc51357e5e09c750d89ac3b5895207519cc96a7b1769a01c34641155d74"
+  },
+  "research_status": "EXPLORATORY_EVIDENCE_SYNTHESIS",
+  "proposed_research_focus": "Cross-source requirements classification and FR/NFR semantic label ambiguity",
+  "frozen_evaluation": {
+    "baseline": {
+      "population": "P3_ORIGINAL_368",
+      "records": 368,
+      "accuracy": 0.8260869565217391,
+      "macro_precision": 0.8217205830074654,
+      "macro_recall": 0.8335380835380835,
+      "macro_f1": 0.8233264320220841,
+      "weighted_f1": 0.8276472529780657,
+      "correct_predictions": 304,
+      "errors": 64
+    },
+    "sensitivity": {
+      "population": "P3_SENSITIVITY_366",
+      "records": 366,
+      "accuracy": 0.825136612021858,
+      "macro_precision": 0.8212104885057472,
+      "macro_recall": 0.8325998016364988,
+      "macro_f1": 0.8225723375246174,
+      "weighted_f1": 0.8266518651338636,
+      "correct_predictions": 302,
+      "errors": 64
+    },
+    "historical_d2_accuracy_approx": 0.8927,
+    "historical_d2_macro_f1_approx": 0.8804,
+    "accuracy_difference_d1_minus_d2_pp": -6.661304347826091,
+    "macro_f1_difference_d1_minus_d2_pp": -5.707356797791585,
+    "historical_comparison_is_causal": false
+  },
+  "semantic_audit": {
+    "population": 368,
+    "ai_reviewed": 144,
+    "disagreement_census": 64,
+    "agreement_sample": 80,
+    "mixed_estimate": {
+      "measure": "AI_MIXED",
+      "observed_sample_count": 39,
+      "estimated_population_count": 86.64322250639387,
+      "estimated_proportion": 0.23544353941954857,
+      "estimated_percentage": 23.544353941954856,
+      "design_standard_error_percentage_points": 3.1700337459412102,
+      "approx_95_lower_percentage": 17.331087799910087,
+      "approx_95_upper_percentage": 29.75762008399963,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    "binary_difference_estimate": {
+      "measure": "AI_DIFFERS_ORIGINAL_BINARY",
+      "observed_sample_count": 25,
+      "estimated_population_count": 33.41304347826087,
+      "estimated_proportion": 0.09079631379962193,
+      "estimated_percentage": 9.079631379962192,
+      "design_standard_error_percentage_points": 1.5027849165482245,
+      "approx_95_lower_percentage": 6.134172943527673,
+      "approx_95_upper_percentage": 12.025089816396713,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    "original_binary_match_estimate": {
+      "measure": "AI_MATCHES_ORIGINAL_BINARY",
+      "observed_sample_count": 80,
+      "estimated_population_count": 247.94373401534529,
+      "estimated_proportion": 0.6737601467808296,
+      "estimated_percentage": 67.37601467808297,
+      "design_standard_error_percentage_points": 3.291946965609334,
+      "approx_95_lower_percentage": 60.923798625488665,
+      "approx_95_upper_percentage": 73.82823073067726,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    "uncertain_estimate": {
+      "measure": "AI_UNCERTAIN",
+      "observed_sample_count": 0,
+      "estimated_population_count": 0.0,
+      "estimated_proportion": 0.0,
+      "estimated_percentage": 0.0,
+      "design_standard_error_percentage_points": 0.0,
+      "approx_95_lower_percentage": 0.0,
+      "approx_95_upper_percentage": 0.0,
+      "interval_type": "CONDITIONAL_DESIGN_BASED_NORMAL_APPROX"
+    },
+    "zero_observed_uncertain_proves_zero_prevalence": false
+  },
+  "ai_consistency": {
+    "cases_compared": 64,
+    "strict_reversals": 0,
+    "status_counts": {
+      "SAME_BINARY_PREFERENCE": 37,
+      "NOT_DIRECTLY_COMPARABLE": 25,
+      "CATEGORY_DIFFERENCE": 2
+    },
+    "independent_inter_rater_validation": false
+  },
+  "limitations": [
+    "The D1 population is an exploratory screened subset.",
+    "Historical D2 and D1 results are not a controlled causal comparison.",
+    "Semantic assessments come from GPT-6.",
+    "AI classifications are not verified ground truth.",
+    "Sampling intervals omit AI judgment uncertainty.",
+    "MIXED is outside the frozen binary taxonomy.",
+    "Zero observed UNCERTAIN does not prove zero prevalence.",
+    "Human adjudication has not been performed.",
+    "Historical checkpoint training identity is not independently verified.",
+    "Complete cross-source semantic independence is unproven.",
+    "No corrected model performance is established."
+  ],
+  "original_labels_modified": false,
+  "model_predictions_modified": false,
+  "classifier_inference_performed_by_script": false,
+  "classifier_training_performed_by_script": false,
+  "external_test_approved": false
+}

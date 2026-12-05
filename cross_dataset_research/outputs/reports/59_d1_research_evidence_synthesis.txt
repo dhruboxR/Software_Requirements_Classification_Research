@@ -1,0 +1,39 @@
+SCRIPT 59: RESEARCH EVIDENCE SYNTHESIS
+========================================================================
+
+FROZEN D1 PERFORMANCE
+Accuracy: 82.61%
+Macro-F1: 82.33%
+Correct: 304 / 368
+Apparent errors: 64
+
+SENSITIVITY POPULATION
+Accuracy: 82.51%
+Macro-F1: 82.26%
+Excluded provisional overlaps: 2
+
+CONDITIONAL SAMPLING INTERVALS
+AI MIXED: 23.54% [17.33%, 29.76%]
+AI binary differs from original: 9.08% [6.13%, 12.03%]
+AI binary matches original: 67.38% [60.92%, 73.83%]
+
+AI REVIEW CONSISTENCY
+Strict reversals: 0
+
+SCIENTIFIC LIMITATIONS
+The D1 population is an exploratory screened subset.
+Historical D2 and D1 results are not a controlled causal comparison.
+Semantic assessments come from GPT-6.
+AI classifications are not verified ground truth.
+Sampling intervals omit AI judgment uncertainty.
+MIXED is outside the frozen binary taxonomy.
+Zero observed UNCERTAIN does not prove zero prevalence.
+Human adjudication has not been performed.
+Historical checkpoint training identity is not independently verified.
+Complete cross-source semantic independence is unproven.
+No corrected model performance is established.
+
+All semantic estimates are provisional.
+Frozen predictions and metrics remain unchanged.
+Classifier inference performed: NO
+Model training performed: NO

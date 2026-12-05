@@ -1,0 +1,36 @@
+SCRIPT 61: FINAL RESEARCH PHASE CLOSURE
+========================================================================
+
+PHASE: CROSS_DATASET_RESEARCH
+STATUS: EXPLORATORY PHASE DOCUMENTED
+
+FINAL EXPLORATORY RESULTS
+D1 accuracy: 82.61%
+D1 macro-F1: 82.33%
+Sensitivity macro-F1: 82.26%
+AI MIXED estimate: 23.54%
+AI binary difference estimate: 9.08%
+
+Inventoried artifacts: 357
+Model integrity: PASS
+Historical artifacts: UNCHANGED
+
+UNRESOLVED SCIENTIFIC LIMITATIONS
+- The D1 evaluation is exploratory, not an independently approved external test.
+- Complete semantic independence between D1 and D2 has not been demonstrated.
+- The original D1 labels have not received independent ground-truth validation.
+- The GPT-6 semantic assessments are provisional single-AI judgments.
+- Sampling intervals exclude uncertainty from AI semantic classification.
+- MIXED labels cannot be substituted directly into the frozen binary evaluation.
+- The historical model-checkpoint training identity remains independently unverified.
+- The D1 versus D2 performance comparison is descriptive rather than causal.
+- New models require independent evaluation data and prespecified comparison protocols.
+
+NEXT RESEARCH WORKSPACE
+/home/dhrubo_roy/THESIS_DATASET_2/research_improvement
+
+Classifier inference: NO
+Model training: NO
+External test independently approved: NO
+
+Script 61 completed.

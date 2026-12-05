@@ -1,0 +1,35 @@
+SCRIPT 60: RESEARCH DESIGN FREEZE
+========================================================================
+
+Study type: Post-analysis exploratory
+Prospective preregistration: NO
+
+WORKING TITLE
+Cross-Source FR/NFR Classification and Semantic Label Ambiguity
+
+PROBLEM STATEMENT
+A requirements classifier trained on one dataset source may exhibit lower apparent performance on another source. Differences in requirement content, label conventions, and mixed functional/non-functional obligations may complicate interpretation of evaluation.
+
+RESEARCH QUESTIONS
+RQ1: How does frozen DistilBERT performance on screened D1 compare descriptively with historical D2 test performance?
+RQ2: What is the sampling-weighted distribution of provisional AI semantic labels in the screened D1 population?
+RQ3: What exploratory association exists between AI-assessed semantic categories and model-label disagreement?
+
+RQ1: DESCRIPTIVE ANALYSIS COMPLETED
+RQ2: PROVISIONAL AI AUDIT COMPLETED
+RQ3: FOLLOW-UP EXPLORATORY ANALYSIS PROPOSED
+
+FUTURE CONFIRMATORY REQUIREMENTS
+- Obtain independent requirements not used to formulate the exploratory hypothesis.
+- Freeze an operational FR/NFR/MIXED codebook before labeling the new evaluation sample.
+- Use assessors blinded to model predictions.
+- Preserve project and source provenance.
+- Screen training overlap using documented methods.
+- Avoid selecting models or thresholds using the evaluation population.
+- Prespecify metrics and uncertainty procedures.
+
+Research design frozen: YES
+Model training allowed: NO
+Classifier inference performed: NO
+Original labels modified: NO
+External test independently verified: NO
