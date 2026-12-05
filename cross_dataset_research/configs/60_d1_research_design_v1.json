@@ -1,0 +1,81 @@
+{
+  "name": "D1_RESEARCH_DESIGN_V1",
+  "created_at_utc": "2026-12-05T19:27:43.402283+00:00",
+  "design_type": "POST_ANALYSIS_EXPLORATORY",
+  "prospectively_preregistered": false,
+  "study_domain": "Software Requirements Engineering",
+  "working_title": "Cross-Source FR/NFR Classification and Semantic Label Ambiguity",
+  "problem_statement": "A requirements classifier trained on one dataset source may exhibit lower apparent performance on another source. Differences in requirement content, label conventions, and mixed functional/non-functional obligations may complicate interpretation of evaluation.",
+  "research_questions": {
+    "RQ1": "How does frozen DistilBERT performance on screened D1 compare descriptively with historical D2 test performance?",
+    "RQ2": "What is the sampling-weighted distribution of provisional AI semantic labels in the screened D1 population?",
+    "RQ3": "What exploratory association exists between AI-assessed semantic categories and model-label disagreement?"
+  },
+  "existing_evidence": {
+    "d1_population": 368,
+    "d1_correct_against_original_labels": 304,
+    "d1_apparent_errors": 64,
+    "d1_macro_f1_approx": 0.823326,
+    "historical_d2_macro_f1_approx": 0.8804,
+    "semantic_audit_sample": 144,
+    "disagreement_census": 64,
+    "sampled_agreements": 80,
+    "weighted_ai_mixed_pct_approx": 23.544,
+    "weighted_ai_binary_difference_pct_approx": 9.08,
+    "strict_binary_preference_reversals": 0
+  },
+  "rq1_design": {
+    "status": "DESCRIPTIVE_ANALYSIS_COMPLETED",
+    "no_causal_attribution": true,
+    "independent_external_test_verified": false
+  },
+  "rq2_design": {
+    "status": "PROVISIONAL_AI_AUDIT_COMPLETED",
+    "sample_design": "64 disagreement census plus 80 stratified sampled agreements",
+    "finite_population_correction": true,
+    "sampling_weights_required": true,
+    "uncertainty_conditional_on_ai_judgments": true
+  },
+  "rq3_design": {
+    "status": "FOLLOW_UP_EXPLORATORY_ANALYSIS_PROPOSED",
+    "primary_exposure": "AI semantic category",
+    "outcome": "Model-original label disagreement",
+    "effect_descriptions": [
+      "weighted_category_prevalence_by_outcome",
+      "descriptive_risk_difference"
+    ],
+    "limitations": [
+      "Labels were assessed after model outcomes were known.",
+      "Earlier AI reviews may influence later AI decisions.",
+      "Sampling is conditioned on model-label disagreement.",
+      "Association does not establish a causal explanation.",
+      "No confirmed label-error or model-error outcome exists."
+    ],
+    "confirmatory_hypothesis_test_authorized": false
+  },
+  "future_confirmatory_requirements": [
+    "Obtain independent requirements not used to formulate the exploratory hypothesis.",
+    "Freeze an operational FR/NFR/MIXED codebook before labeling the new evaluation sample.",
+    "Use assessors blinded to model predictions.",
+    "Preserve project and source provenance.",
+    "Screen training overlap using documented methods.",
+    "Avoid selecting models or thresholds using the evaluation population.",
+    "Prespecify metrics and uncertainty procedures."
+  ],
+  "governance": {
+    "model_training_allowed": false,
+    "new_classifier_inference_allowed_by_this_script": false,
+    "label_modifications_allowed": false,
+    "frozen_population_modifications_allowed": false,
+    "corrected_accuracy_authorized": false,
+    "independent_external_test_approved": false,
+    "research_design_frozen": true
+  },
+  "source_hashes": {
+    "evaluation50": "4e072ec78b0956e25eb81ad46eaf6747b26747a4f9a4c90161a4d763e0cbbc60",
+    "audit56": "5b9a017287e47f8b9fff3d537fd99508a44efe6ee443f409e4a61196e49033bc",
+    "consistency57": "cbf12f10e059053b59ce9d7b78a046de71c50a9990c4db6577b3a4a2053b520e",
+    "uncertainty58": "b0cb2bc51357e5e09c750d89ac3b5895207519cc96a7b1769a01c34641155d74",
+    "synthesis59": "e47366f00d85d7930493d8667070f8dd4347e046dfece07877efbac7744965ca"
+  }
+}
