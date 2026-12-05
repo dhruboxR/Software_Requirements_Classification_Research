@@ -1,0 +1,24 @@
+{
+  "script": "18_d1_semantic_review_protocol",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_candidate_similarity_scores.csv": "c8200922cbeabe0ba45ada1e7f073288007ca1bc27c93aef47701723453be3b5",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_top_similarity_neighbors.csv": "3f0d025df31353cb5bd65dc5fb3c3fe8f4eb27e76b6f9f43f84c02a9353e3b28",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/17_d1_flagged_split_trace_summary.csv": "c6e9c8ef2f0ff148e631035a6a4aa35775fa9ac3fe2bce3a1f979e71a1e2107c"
+  },
+  "seed": 42,
+  "threshold": 0.75,
+  "flagged_records": 14,
+  "controls": 40,
+  "total_review_records": 54,
+  "sampling": {
+    "flagged": "all scores >= 0.75",
+    "near_threshold": "10 highest subthreshold per class",
+    "random": "10 sampled from remaining records per class, seed 42"
+  },
+  "review_completed": false,
+  "automatic_exclusions": 0,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}

@@ -1,0 +1,35 @@
+{
+  "script": "29_d1_candidate_semantic_risk",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_combined_reviewed_pairs.csv": "143ecca5c7cbc9b1af677906396fb243c873a47dbec17e5d93ac209e879f7e30",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/28_d1_alternative_ai_assessments.csv": "505e7035db3297d5a2973cd6afca969e6cbf5fbdecb71a3a3b1e5ebae343059d",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_combined_candidate_flags.csv": "997a4160aad360edc83fd23199d59d877ab5b43299517e7b44df24aa7bce44d4"
+  },
+  "preliminary_pool": 476,
+  "unique_candidates_assessed": 115,
+  "pairs_assessed": 191,
+  "candidate_risk_counts": {
+    "RELATED_MATERIAL_DIFFERENCE": 50,
+    "RELATED_DISTINCT_REQUIREMENT": 11,
+    "SAME_REQUIREMENT": 47,
+    "UNRELATED": 7
+  },
+  "unreviewed_candidates": 361,
+  "ambiguous_equivalence_id": "RQP0460965",
+  "assessor": "single AI-assisted assessment",
+  "human_verified": false,
+  "all_d2_neighbors_reviewed": false,
+  "semantic_independence_verified": false,
+  "final_contamination_policy_approved": false,
+  "external_test_approved": false,
+  "classifier_training": false,
+  "classifier_inference": false,
+  "limitations": [
+    "Semantic relationships are provisional AI assessments.",
+    "Only retrieved D2 neighbors were assessed.",
+    "Unreviewed records remain in every policy scenario.",
+    "Additional semantic overlaps may remain undetected.",
+    "The portability equivalence is ambiguous.",
+    "No final evaluation set has been approved."
+  ]
+}

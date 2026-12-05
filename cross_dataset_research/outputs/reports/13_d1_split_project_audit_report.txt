@@ -1,0 +1,43 @@
+SCRIPT 13: D1 SPLIT-AWARE PROJECT AUDIT
+========================================================================
+
+CANDIDATE PROJECT RISK
+                     risk_status  records
+   NO_SHARED_D2_PROJECT_DETECTED      476
+     SHARES_FROZEN_TRAIN_PROJECT      188
+ SHARES_FROZEN_TEST_PROJECT_ONLY       76
+    SHARES_OTHER_D2_PROJECT_ONLY       45
+SHARES_FROZEN_VALIDATION_PROJECT        2
+
+FROZEN SPLIT COVERAGE
+     split  frozen_rows  frozen_rows_matching_promise  distinct_original_promise_projects  d1_candidates_sharing_project
+     train         3378                            91                                   8                            188
+validation          728                            24                                   7                            179
+      test          727                            24                                   8                            258
+
+OVERALL RESULTS
+{
+  "preliminary_candidates": 787,
+  "d2_records_matched_to_promise": 151,
+  "distinct_projects_any_d2": 11,
+  "candidates_sharing_frozen_train_project": 188,
+  "candidates_sharing_frozen_validation_project": 179,
+  "candidates_sharing_frozen_test_project": 258,
+  "candidates_sharing_model_development_project": 190,
+  "candidates_sharing_any_d2_project": 311,
+  "candidates_without_detected_shared_d2_project": 476,
+  "other_d2_rows_matching_promise_by_text_screen": 10,
+  "project_independence_approved": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}
+
+LIMITATIONS
+Original projects are recovered by text matching.
+Some frozen requirements lack PROMISE provenance.
+Multiple splits may share a source project.
+Risk-status groups use precedence and are exclusive.
+Other-D2 membership uses text comparison, not row IDs.
+No detected overlap does not prove independence.
+No FR/NFR label mapping or external evaluation is approved.

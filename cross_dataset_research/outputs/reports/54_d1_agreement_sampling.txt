@@ -1,0 +1,24 @@
+SCRIPT 54: AGREEMENT SAMPLING
+========================================================================
+
+ORIGINAL EVALUATION: 368
+Agreement population: 304
+Disagreement population: 64
+
+AGREEMENT SAMPLE
+FR: 34 / 129
+NFR: 46 / 175
+Total: 80 / 304
+
+COMBINED HUMAN REVIEW
+64 disagreements + 80 agreements = 144
+Reviewer A items: 144
+Reviewer B items: 144
+
+Reviewers blinded to model and dataset labels.
+Restricted sampling key must remain private.
+
+Independent human review: PENDING
+Classifier inference: NO
+Training: NO
+Frozen datasets: UNCHANGED

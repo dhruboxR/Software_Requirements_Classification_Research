@@ -1,0 +1,51 @@
+{
+  "script": "41_d1_residual_batch01_assessment",
+  "created_at_utc": "2026-12-04T23:45:55.278074+00:00",
+  "parent_packet_sha256": "938880188ae49ed7ba13cdfe461439922e08360cf6a5538e64a983576586db41",
+  "assessment_sha256": "30bf98eefae1626e175729fd41af8a9f6e19fd86abb6a1d697401a591fcd491a",
+  "pair_count": 60,
+  "distinct_d1_candidates": 15,
+  "reviewed_neighbor_ranks": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "pair_relationship_counts": {
+    "RELATED_MATERIAL_DIFFERENCE": 14,
+    "UNRELATED": 18,
+    "RELATED_DISTINCT_REQUIREMENT": 27,
+    "SAME_REQUIREMENT": 1
+  },
+  "candidate_highest_risk_counts": {
+    "RELATED_MATERIAL_DIFFERENCE": 5,
+    "UNRELATED": 2,
+    "RELATED_DISTINCT_REQUIREMENT": 7,
+    "SAME_REQUIREMENT": 1
+  },
+  "provisional_same_requirement_pairs": [
+    {
+      "candidate_id": "RQP0080402",
+      "reference_id": "RQP0481392",
+      "reference_frozen_split": "train",
+      "neighbor_rank": 2,
+      "review_status": "AI_ONLY_NOT_HUMAN_VERIFIED"
+    }
+  ],
+  "assessment_type": "single AI assessor",
+  "independent_human_verified": false,
+  "all_sample_neighbors_reviewed": false,
+  "candidate_independence_verified": false,
+  "population_contamination_estimate": null,
+  "frozen_screening_baseline_modified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "Provisional AI-only annotations.",
+    "Pair similarity does not establish dataset provenance.",
+    "Additional review batches remain unfinished.",
+    "Top-five retrieval may miss equivalent requirements.",
+    "No classifier-based inclusion decisions have occurred."
+  ]
+}

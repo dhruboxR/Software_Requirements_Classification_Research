@@ -1,0 +1,23 @@
+{
+  "script": "06_d3_binary_feasibility",
+  "input_sha256": {
+    "combined_dataset": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "d3_comparison": "4c3e3cd29d0f5cbf69b0e0fda813ddfd68a46457334ad240a1e65cc2b9940b56",
+    "frozen_d2": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4"
+  },
+  "results": {
+    "total_d3_records": 1292,
+    "reference_matched": 1267,
+    "reference_unmatched": 25,
+    "provisional_category_candidates": 766,
+    "candidate_records_without_normalized_d2_overlap": 765,
+    "candidate_records_without_d2_overlap_or_d3_repetition": 759,
+    "unique_d3_texts": 1282,
+    "category_mappings_approved": false,
+    "external_test_approved": false,
+    "semantic_independence_established": false,
+    "training_performed": false,
+    "inference_performed": false
+  },
+  "mapping_policy": "Lexical category hints only. No approved binary FR/NFR mapping."
+}

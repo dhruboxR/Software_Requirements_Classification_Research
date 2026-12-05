@@ -1,0 +1,67 @@
+{
+  "script": "42_d1_residual_batch02_assessment",
+  "created_at_utc": "2026-12-04T23:47:30.108397+00:00",
+  "parent_batch_sha256": "efe2ae0573273b4e8b64f7a4f36588582924b7602b10097c2ca21b5dc9e25cb4",
+  "assessments_sha256": "c20df8ed5c87e67f471c162e70cbbdbc783aa10d21503294304a2660af45b29c",
+  "candidate_risks_sha256": "7a86c90e8796d428d05a07f1b2900b0f79d4634ce70849ee825caeb039d6f8d4",
+  "assessed_pairs": 60,
+  "unique_candidates": 15,
+  "neighbor_ranks": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "pair_relationship_counts": {
+    "RELATED_DISTINCT_REQUIREMENT": 18,
+    "UNRELATED": 24,
+    "RELATED_MATERIAL_DIFFERENCE": 15,
+    "SAME_REQUIREMENT": 3
+  },
+  "candidate_highest_risk_counts": {
+    "RELATED_DISTINCT_REQUIREMENT": 7,
+    "RELATED_MATERIAL_DIFFERENCE": 5,
+    "SAME_REQUIREMENT": 1,
+    "UNRELATED": 2
+  },
+  "provisional_equivalent_pairs": [
+    {
+      "candidate_id": "RQP0100496",
+      "reference_id": "RQP0482072",
+      "neighbor_rank": 2,
+      "reference_frozen_splits": "test",
+      "provisional": true
+    },
+    {
+      "candidate_id": "RQP0100496",
+      "reference_id": "RQP0494672",
+      "neighbor_rank": 4,
+      "reference_frozen_splits": "train",
+      "provisional": true
+    },
+    {
+      "candidate_id": "RQP0100496",
+      "reference_id": "RQP0481428",
+      "neighbor_rank": 5,
+      "reference_frozen_splits": "train",
+      "provisional": true
+    }
+  ],
+  "distinct_equivalent_d1_candidates": 1,
+  "assessor": "GPT-6",
+  "review_type": "AI_ONLY",
+  "human_reviewed": false,
+  "semantic_independence_verified": false,
+  "population_contamination_estimate": null,
+  "frozen_368_record_manifest_modified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "Single AI assessor without human validation.",
+    "Three equivalent pairs concern one D1 candidate.",
+    "Batches 03 and 04 remain unassessed.",
+    "Top-five retrieval cannot establish complete semantic independence from D2.",
+    "No classifier-based filtering was performed."
+  ]
+}

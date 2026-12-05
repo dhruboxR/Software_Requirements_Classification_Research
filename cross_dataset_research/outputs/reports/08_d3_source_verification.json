@@ -1,0 +1,27 @@
+{
+  "script": "08_d3_original_source_verification",
+  "input_sha256": {
+    "original_dosspre": "07bf1df6360c5a6809f862253ea5aca7ae5398c0fd364bcee92da776aed716f9",
+    "combined_dataset": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "historical_comparison": "4c3e3cd29d0f5cbf69b0e0fda813ddfd68a46457334ad240a1e65cc2b9940b56"
+  },
+  "original_encoding": "cp1252",
+  "normalization": "NFKC, matching enclosing quotes, whitespace collapse, casefold",
+  "results": {
+    "original_dosspre_rows": 1316,
+    "original_unique_normalized_texts": 1284,
+    "unified_d3_rows": 1292,
+    "historical_matched_rows": 1267,
+    "independently_matched_rows": 1267,
+    "independently_unmatched_rows": 25,
+    "match_status_disagreements": 0,
+    "original_label_disagreements": 0,
+    "newly_matched_historical_unmatched": 0,
+    "historical_matched_not_reproduced": 0,
+    "original_source_taxonomy_verified": false,
+    "binary_mapping_approved": false,
+    "external_evaluation_approved": false,
+    "training_performed": false,
+    "inference_performed": false
+  }
+}

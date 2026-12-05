@@ -1,0 +1,43 @@
+{
+  "script": "52_d1_qualitative_error_review",
+  "created_at_utc": "2026-12-05T00:04:57.304993+00:00",
+  "source_packet_sha256": "b8db3afecbf57db60b350a8a2e650e2dadf0b3958d295c09e7a18f8882e4f80f",
+  "source_metadata_sha256": "d12d34ac8ceb64132f2c70f2e3341b54eb3c7cac89d0ee6140151807317902bd",
+  "reviewed_requirements": 64,
+  "original_disagreement_directions": {
+    "NFR_TO_FR": 45,
+    "FR_TO_NFR": 19
+  },
+  "provisional_decision_counts": {
+    "MODEL_MORE_DEFENSIBLE": 21,
+    "ORIGINAL_MORE_DEFENSIBLE": 18,
+    "BOTH_DEFENSIBLE": 25,
+    "INSUFFICIENT_CONTEXT": 0
+  },
+  "high_confidence_disagreements": 48,
+  "assessment_type": "SINGLE_AI_ASSESSOR",
+  "assessor": "GPT-6",
+  "human_adjudication_completed": false,
+  "all_decisions_provisional": true,
+  "original_labels_modified": false,
+  "model_predictions_modified": false,
+  "classification_metrics_recomputed": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "outputs_sha256": {
+    "52_d1_qualitative_error_assessments.csv": "d1fe589e5b9da017fd4f3758470bee9ad39834e573cc0257c5cba2aec04709df",
+    "52_d1_qualitative_review_summary.csv": "7e70c7f41c049f997c10c66f890408ad053ad952b08a79080a67c90897576872",
+    "52_d1_error_theme_summary.csv": "998bae82b5266d1d56e6ac688ce61427655a7a776eae18d2b2a2497ca60e995e",
+    "52_d1_human_adjudication_packet.csv": "02f7ce0f9c2a4805d44366d80bd55f36d3c8bfef5e42f12d91e753a0682fb6a4"
+  },
+  "limitations": [
+    "AI annotations are not human ground truth.",
+    "Only model-label disagreements were reviewed.",
+    "Correctly predicted requirements may also have incorrect labels.",
+    "FR/NFR decisions depend on the classification taxonomy.",
+    "Mixed requirements may require decomposition.",
+    "Prediction confidence does not establish correctness.",
+    "No adjusted performance score is justified."
+  ]
+}

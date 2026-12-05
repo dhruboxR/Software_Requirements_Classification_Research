@@ -1,0 +1,35 @@
+{
+  "script": "35_recover_training_preprocessing",
+  "created_at_utc": "2026-12-04T23:36:58.780915+00:00",
+  "script34_sha256": "730d5e9bb915bf9a9aee7db51afb3df347431fb0d42c590a112b29b070f3a596",
+  "files_scanned": 270,
+  "matched_files": 194,
+  "matching_lines": 1646,
+  "category_match_counts": {
+    "max_length": 128,
+    "tokenizer": 38,
+    "truncation": 42,
+    "padding": 32,
+    "text_column": 88,
+    "preprocessing": 240,
+    "label_mapping": 121,
+    "model": 83,
+    "training": 35,
+    "evaluation": 343,
+    "checkpoint": 551
+  },
+  "max_length_evidence_lines": 128,
+  "original_training_settings_verified": false,
+  "original_preprocessing_verified": false,
+  "checkpoint_training_identity_verified": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "limitations": [
+    "Search is bounded by path and file-size filters.",
+    "Matching code may belong to unrelated experiments.",
+    "Code lines are evidence candidates, not proof of execution during the frozen run.",
+    "Notebook outputs are not executed or inspected.",
+    "Original preprocessing settings require manual provenance reconciliation."
+  ]
+}

@@ -1,0 +1,94 @@
+SCRIPT 35: TRAINING PREPROCESSING RECOVERY
+========================================================================
+
+Files scanned: 270
+Files with matches: 194
+Matching lines: 1646
+
+CATEGORY MATCH COUNTS
+{
+  "max_length": 128,
+  "tokenizer": 38,
+  "truncation": 42,
+  "padding": 32,
+  "text_column": 88,
+  "preprocessing": 240,
+  "label_mapping": 121,
+  "model": 83,
+  "training": 35,
+  "evaluation": 343,
+  "checkpoint": 551
+}
+
+TOP MATCHED FILES
+                                                                 file  size_bytes                                                           sha256  matches                                                                                                           categories
+cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py       21166 5e4ed1b7774541efc43778833966a4e2ec635796105716d1616c518cb0ac6a7b       66                                           checkpoint|evaluation|label_mapping|max_length|padding|training|truncation
+                         final_model/scripts/00_verify_final_model.py       12706 fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00       52                                    checkpoint|evaluation|label_mapping|max_length|model|padding|tokenizer|truncation
+            cross_dataset_research/codeOut_cross_dataset_research.txt       92673 a74b7bbe3ab8f34d6f2d8d9cd38ea14531ef828e8ef438d60ed946f772991e52       52                                          checkpoint|evaluation|label_mapping|max_length|model|text_column|truncation
+                  deep_learning_research/scripts/09_roberta_seed17.py       15864 6f9b3eef560360afdaa7bf3f4fad63f49b89d4aeed72aaac6937bc232d297ff8       48               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                  deep_learning_research/scripts/09_roberta_seed29.py       15864 192849d68884bcca23fcf0eb758d14b84fd437f8dc07f9b38d1deb4d0fbf33be       48               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                deep_learning_research/scripts/07_roberta_baseline.py       15815 b4d9a6efd8a8dd878dceefd4c45df7caa9d745e21801cafe9be582e3abde60da       48               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+   deep_learning_research/Docs/DEEP_LEARNING_RESEARCH_FULL_REPORT.txt       41915 4d79ae65a6da5d0dac7366995822b906982dffbc13753d69da8993145c912ff4       45                                                        checkpoint|evaluation|model|padding|preprocessing|text_column
+                     deep_learning_research/scripts/09_bert_seed29.py       14936 c9ad11296f12ba4563e92d07f2037e2182499fff1dad4b3a352edf3a7427439f       42               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                     deep_learning_research/scripts/09_bert_seed17.py       14936 a8c48268142287aa232866e4bf82e0d9faba27a902991af982a8a893d04bcbba       42               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+                   deep_learning_research/scripts/06_bert_baseline.py       14887 b71497913c53e25013249ef9323bc88cead5fb6ff611fa649e20474c9f13a70f       42               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+               deep_learning_research/scripts/09_distilbert_seed29.py       15009 c4b0b379165cd935f9bd6891c0214e5c77ae55e7856ba9edf2ae719b2c3ce8d7       39               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+               deep_learning_research/scripts/09_distilbert_seed17.py       15009 b5834fea00fc1e79ca4eb4594f7c2eddba50daa8aa79414f1f5af614381ae23f       39               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+             deep_learning_research/scripts/05_distilbert_baseline.py       14960 c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49       39               checkpoint|evaluation|label_mapping|max_length|model|padding|text_column|tokenizer|training|truncation
+              deep_learning_research/scripts/18_freeze_final_model.py       10934 fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd       39                                                                 checkpoint|evaluation|label_mapping|max_length|model
+  cross_dataset_research/scripts/35_recover_training_preprocessing.py       12266 8214ddb1416a085c2a6e2dd9262d8dd3efb5334af0d6d569852e0bad0edd8b82       34 checkpoint|evaluation|label_mapping|max_length|model|padding|preprocessing|text_column|tokenizer|training|truncation
+       deep_learning_research/code_outputs_deep_learning_research.txt       57763 67a550580bf73192c554933254801569313dbd3332ac427374c3df1d479e697b       32                                                                    checkpoint|evaluation|max_length|model|truncation
+                       final_model/scripts/01_evaluate_final_model.py       19268 8a5474f4651d0b6ce209d0993ee26e58f36543cc763231ca795d0c15d6288515       30                                      checkpoint|evaluation|max_length|model|padding|text_column|tokenizer|truncation
+        cross_dataset_research/scripts/33_d1_model_input_preflight.py       14311 1ea6b6f9660d96bb55275a6aff35edc9595a9d7e2fa1e1ad51ff9fd9d165ebc8       26                                                                      checkpoint|evaluation|label_mapping|text_column
+                             final_model/code_outputs_final_model.txt        8353 5eeddc531087c780965afa3b4e236abfceb122c8a62f4f9560576a8de3cc0d06       24                                                                                          checkpoint|evaluation|model
+                 deep_learning_research/scripts/04_bilstm_baseline.py       16740 ae60cd4217ca42b9233f44389c705bfce86adfdf8460622c9ae56bc38dc298d4       24                                                  checkpoint|evaluation|label_mapping|max_length|text_column|training
+
+MAX LENGTH EVIDENCE
+                                                                                file line                                                                                    evidence
+                           cross_dataset_research/codeOut_cross_dataset_research.txt 1825                                                             Tokenizer model_max_length: 512
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  200                                                                               "max_length",
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  201                                                                           "max_seq_length",
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  202                                                                         "model_max_length",
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  574                                                            max_length = tokenizer_json.get(
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  575                                                                          "model_max_length"
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  578                                            # Tokenizer model_max_length may be a very large
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  581                                                                 isinstance(max_length, int)
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  582                                                                and 0 < max_length <= 100000
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  595                                                                               "max_length",
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  596                                                                           "max_seq_length",
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  667                                                   "tokenizer_model_max_length": max_length,
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  722                                                          f"Model max length: {max_length}",
+               cross_dataset_research/scripts/34_frozen_checkpoint_identity_audit.py  754                                            print("Tokenizer model_max_length:", max_length)
+                 cross_dataset_research/scripts/35_recover_training_preprocessing.py  374                                                                   "max_length", regex=False
+                 cross_dataset_research/scripts/35_recover_training_preprocessing.py   82                                                                             "max_length": (
+                 cross_dataset_research/scripts/35_recover_training_preprocessing.py   83                                                          r"\b(?:max_length|max_seq_length|"
+                 cross_dataset_research/scripts/35_recover_training_preprocessing.py   84                                                     r"model_max_length|max_token_length)\b"
+                deep_learning_research/checkpoints/05_distilbert_best/tokenizer.json    5                                                                           "max_length": 96,
+         deep_learning_research/checkpoints/05_distilbert_best/tokenizer_config.json    8                                                                    "model_max_length": 512,
+                 deep_learning_research/checkpoints/06_bert_base_best/tokenizer.json    5                                                                           "max_length": 96,
+          deep_learning_research/checkpoints/06_bert_base_best/tokenizer_config.json    8                                                                    "model_max_length": 512,
+       deep_learning_research/checkpoints/07_roberta_base_best/tokenizer_config.json   11                                                                    "model_max_length": 512,
+          deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer.json    5                                                                           "max_length": 96,
+   deep_learning_research/checkpoints/09_bert_seed17_base_best/tokenizer_config.json    8                                                                    "model_max_length": 512,
+          deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer.json    5                                                                           "max_length": 96,
+   deep_learning_research/checkpoints/09_bert_seed29_base_best/tokenizer_config.json    8                                                                    "model_max_length": 512,
+         deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer.json    5                                                                           "max_length": 96,
+  deep_learning_research/checkpoints/09_distilbert_seed17_best/tokenizer_config.json    8                                                                    "model_max_length": 512,
+         deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer.json    5                                                                           "max_length": 96,
+  deep_learning_research/checkpoints/09_distilbert_seed29_best/tokenizer_config.json    8                                                                    "model_max_length": 512,
+deep_learning_research/checkpoints/09_roberta_seed17_base_best/tokenizer_config.json   11                                                                    "model_max_length": 512,
+deep_learning_research/checkpoints/09_roberta_seed29_base_best/tokenizer_config.json   11                                                                    "model_max_length": 512,
+                      deep_learning_research/code_outputs_deep_learning_research.txt  179 split label  max_length  requirements  truncated_count  truncated_percent  coverage_percent
+                   deep_learning_research/outputs/reports/02_tokenization_report.txt   29 split label  max_length  requirements  truncated_count  truncated_percent  coverage_percent
+            deep_learning_research/outputs/reports/03_textcnn_baseline_metadata.json   12                                                                           "max_length": 64,
+             deep_learning_research/outputs/reports/04_bilstm_baseline_metadata.json    9                                                                           "max_length": 64,
+         deep_learning_research/outputs/reports/05_distilbert_baseline_metadata.json    9                                                                           "max_length": 96,
+               deep_learning_research/outputs/reports/06_bert_baseline_metadata.json    9                                                                           "max_length": 96,
+            deep_learning_research/outputs/reports/07_roberta_baseline_metadata.json    9                                                                           "max_length": 96,
+
+RESEARCH STATUS
+Training settings: EVIDENCE DISCOVERY ONLY
+Preprocessing: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

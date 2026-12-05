@@ -1,0 +1,88 @@
+{
+  "script": "45_d1_residual_semantic_consolidation",
+  "created_at_utc": "2026-12-04T23:51:40.144921+00:00",
+  "parent_protocol": "D1_EXTERNAL_PROTOCOL_V1",
+  "review_protocol": "D1_RESIDUAL_REVIEW_V1",
+  "sample_sha256": "940ad056d0818b474dfe02b283899b3a34ac2799b372c7e09a918bf0df465aa2",
+  "retrieval_sha256": "a22da753886e5fb1bd6c47f52450e0abad9b3af2389a1fd25c15e6fd7f3229dc",
+  "frozen_manifest_sha256": "658638e038788b14a9857c511b9457872429826959ef5d5b20fd89fcdcd704c8",
+  "assessment_source_hashes": {
+    "primary": {
+      "csv_sha256": "3e24e7904add00acc8a77cd0603a7e59ebd880c353bac7eba2aa6a11fb586078",
+      "metadata_sha256": "6d93b0ed674785e6c5ffd888e6b02a390fbb578d7beb8a6762c5c92ac0c033df"
+    },
+    "batch01": {
+      "csv_sha256": "30bf98eefae1626e175729fd41af8a9f6e19fd86abb6a1d697401a591fcd491a",
+      "metadata_sha256": "62a6cce3700d9b0f4344cf00503ca5cf36bfbdac2770813b7333092cf4ffc5b4"
+    },
+    "batch02": {
+      "csv_sha256": "c20df8ed5c87e67f471c162e70cbbdbc783aa10d21503294304a2660af45b29c",
+      "metadata_sha256": "9c5e664a763307f819a5035986b5fdde7e78743cfb6a3a0d526aa4081f1e1e5b"
+    },
+    "batch03": {
+      "csv_sha256": "5728cae93ee865ed88827af47aa55a614de1fe416a66e08d8d6fb80e44d52ac8",
+      "metadata_sha256": "7590142574ec40c4e42defbf9b704b8fe781ffd18ed93e26310e5751d0ad1e6a"
+    },
+    "batch04": {
+      "csv_sha256": "ffab4e4edb59a0d0288065bbe0d1a831053ecf1817800a14e92ba9a352f0b62c",
+      "metadata_sha256": "f9087e3306c88352e58b27e6db4d540582483e78fc24ef08e65c7cc479e93ba5"
+    }
+  },
+  "output_sha256": {
+    "pairs": "8d59b3e56c84cfa2c53dbdf30f05c67890c42bd12bfd78d05126af30144577be",
+    "candidates": "25620c99658c336478e3312d356c0ab488c701508f50c9d23e9fe0effc0fe8b8",
+    "equivalents": "a4c846a038c627956d81d8b0f5572f7be85b2409ab38b922edf8b527e1950375",
+    "class_summary": "a126f17022bad5cefd05bd90256ef194668171f18aa99bff95ae89c6a794387a"
+  },
+  "total_reviewed_pairs": 300,
+  "unique_d1_candidates": 60,
+  "neighbors_per_candidate": 5,
+  "pair_relationship_counts": {
+    "SAME_REQUIREMENT": 4,
+    "UNCERTAIN": 0,
+    "RELATED_MATERIAL_DIFFERENCE": 74,
+    "RELATED_DISTINCT_REQUIREMENT": 130,
+    "UNRELATED": 92
+  },
+  "candidate_highest_risk_counts": {
+    "SAME_REQUIREMENT": 2,
+    "UNCERTAIN": 0,
+    "RELATED_MATERIAL_DIFFERENCE": 29,
+    "RELATED_DISTINCT_REQUIREMENT": 24,
+    "UNRELATED": 5
+  },
+  "provisional_equivalent_pairs": 4,
+  "distinct_d1_with_detected_equivalents": 2,
+  "d1_with_d2_train_equivalents": 2,
+  "d1_with_d2_validation_equivalents": 0,
+  "d1_with_d2_test_equivalents": 1,
+  "observed_top5_detection_rate": 0.03333333333333333,
+  "class_stratified_descriptive_rate": 0.033702677746999074,
+  "wilson_interval_pooled_descriptive": {
+    "lower": 0.009189319256197877,
+    "upper": 0.113637742743086,
+    "confidence_nominal": 0.95
+  },
+  "uncertainty_interpretation": "Intervals summarize detected labels under an idealized binomial model. They do not account for retrieval misses, assessor errors, cluster dependence, or all sampling features. They are not confidence intervals for true D1-D2 contamination prevalence.",
+  "original_unreviewed_population": 361,
+  "original_frozen_screened_population": 368,
+  "human_review": false,
+  "semantic_ground_truth_verified": false,
+  "semantic_independence_verified": false,
+  "true_population_contamination_rate_established": false,
+  "screening_population_modified": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "limitations": [
+    "One AI assessor provided all semantic judgments.",
+    "No independent human confirmation.",
+    "Only the five highest-ranked embedding neighbors were assessed for each sampled candidate.",
+    "Model revision was not pinned during retrieval.",
+    "Semantic retrieval may miss equivalent records.",
+    "Random sample was stratified by FR/NFR only.",
+    "Project clustering was not accounted for.",
+    "True contamination prevalence remains unknown.",
+    "The frozen 368-row pool has not been changed."
+  ]
+}

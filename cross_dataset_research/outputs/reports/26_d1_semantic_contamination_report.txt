@@ -1,0 +1,46 @@
+D1 COMBINED SEMANTIC CONTAMINATION AUDIT
+========================================================================
+
+RELATIONSHIP SUMMARY
+retrieval_method     ai_semantic_relationship  records
+       EMBEDDING RELATED_DISTINCT_REQUIREMENT        8
+       EMBEDDING  RELATED_MATERIAL_DIFFERENCE       26
+       EMBEDDING             SAME_REQUIREMENT       24
+       EMBEDDING                    UNRELATED        3
+           TFIDF RELATED_DISTINCT_REQUIREMENT        5
+           TFIDF  RELATED_MATERIAL_DIFFERENCE       16
+           TFIDF             SAME_REQUIREMENT       22
+           TFIDF                    UNRELATED       11
+
+FROZEN SPLIT MATCHES
+                relationship  reviewed_pairs  train_matches  validation_matches  test_matches  outside_frozen
+RELATED_DISTINCT_REQUIREMENT              13              7                   1             5               0
+ RELATED_MATERIAL_DIFFERENCE              42             27                  10             4               1
+            SAME_REQUIREMENT              46             30                   7             9               0
+                   UNRELATED              14             11                   1             2               0
+
+POLICY SCENARIOS
+                         scenario  starting_pool  excluded  retained  unreviewed_retained  evaluation_approved
+         P1_EXCLUDE_AI_EQUIVALENT            476        46       430                  361                False
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL            476        88       388                  361                False
+           P3_EXCLUDE_ALL_RELATED            476       101       375                  361                False
+          P4_EXCLUDE_ALL_REVIEWED            476       115       361                  361                False
+
+CLASS BALANCE
+                         scenario proposed_label  starting  excluded  retained
+         P1_EXCLUDE_AI_EQUIVALENT             FR       188        12       176
+         P1_EXCLUDE_AI_EQUIVALENT            NFR       288        34       254
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL             FR       188        29       159
+P2_EXCLUDE_EQUIVALENT_OR_MATERIAL            NFR       288        59       229
+           P3_EXCLUDE_ALL_RELATED             FR       188        36       152
+           P3_EXCLUDE_ALL_RELATED            NFR       288        65       223
+          P4_EXCLUDE_ALL_REVIEWED             FR       188        46       142
+          P4_EXCLUDE_ALL_REVIEWED            NFR       288        69       219
+
+LIMITATIONS
+Only one retrieved D2 neighbor assessed per D1 record.
+Retrieval methods differ across two review batches.
+AI judgments are not verified semantic ground truth.
+All scenarios retain unreviewed records except P4, which also retains the 361 unreviewed records.
+Low similarity or an unrelated nearest match does not establish independence.
+Project provenance has not been fully resolved.

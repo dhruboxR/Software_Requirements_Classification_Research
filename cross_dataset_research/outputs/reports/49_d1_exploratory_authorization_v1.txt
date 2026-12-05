@@ -1,0 +1,30 @@
+SCRIPT 49: EXPLORATORY AUTHORIZATION
+========================================================================
+
+EXPLICIT AUTHORIZATION: RECORDED
+SCOPE: EXPLORATORY ONLY
+
+Original P3: 368 records
+Sensitivity P3: 366 records
+Frozen model: VERIFIED
+MAX_LENGTH: 96
+Batch size: 16
+Decision rule: argmax logits
+
+REMAINING LIMITATIONS
+Independent semantic assessment unavailable.
+Top-five neighbor retrieval does not establish complete D1-D2 independence.
+Original requirement labels have not received independent validation.
+Historical model-checkpoint training identity has not been independently verified.
+A separate evaluation-authorization decision has not been recorded.
+This is exploratory evaluation only.
+D1 labels are not independently verified.
+D1-D2 semantic independence is unproven.
+Top-five retrieval may miss equivalents.
+Historical checkpoint training identity is not independently established.
+The 366-record population is a sensitivity analysis, not a clean test.
+
+Exploratory inference allowed: YES
+Independent external test approved: NO
+Training allowed: NO
+Inference performed by Script 49: NO

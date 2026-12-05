@@ -1,0 +1,35 @@
+{
+  "script": "13_d1_split_aware_project_audit",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/tables/18_promise_parsed_reference.csv": "1fb2ec9c5cd23842e18ff78b704a8218f18b6d2bb2334fa82afd6c20b901582b",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/11_d1_candidate_screening_flags.csv": "12a65519aad42cee11f1a4fa3f63c1fafbf8b67b6187affae7b6db57de48811d",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/12_d1_project_risk_flags.csv": "1b2ed78ac9201286940bb606e287977e90be53df447d26f2d55b90d8e1bc585b"
+  },
+  "results": {
+    "preliminary_candidates": 787,
+    "d2_records_matched_to_promise": 151,
+    "distinct_projects_any_d2": 11,
+    "candidates_sharing_frozen_train_project": 188,
+    "candidates_sharing_frozen_validation_project": 179,
+    "candidates_sharing_frozen_test_project": 258,
+    "candidates_sharing_model_development_project": 190,
+    "candidates_sharing_any_d2_project": 311,
+    "candidates_without_detected_shared_d2_project": 476,
+    "other_d2_rows_matching_promise_by_text_screen": 10,
+    "project_independence_approved": false,
+    "external_evaluation_approved": false,
+    "training_performed": false,
+    "inference_performed": false
+  },
+  "limitations": [
+    "Original projects are recovered by text matching.",
+    "Some frozen requirements lack PROMISE provenance.",
+    "Multiple splits may share a source project.",
+    "Risk-status groups use precedence and are exclusive.",
+    "Other-D2 membership uses text comparison, not row IDs.",
+    "No detected overlap does not prove independence.",
+    "No FR/NFR label mapping or external evaluation is approved."
+  ]
+}

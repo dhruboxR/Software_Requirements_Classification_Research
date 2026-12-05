@@ -1,0 +1,192 @@
+{
+  "script": "50_d1_frozen_exploratory_evaluation",
+  "created_at_utc": "2026-12-05T00:01:45.570030+00:00",
+  "authorization": "D1_EXPLORATORY_AUTHORIZATION_V1",
+  "authorization_sha256": "a801eca04d2256722d8fc7e19b440a8320ccece7b71d28c5edacb89450157ae6",
+  "frozen_protocol_sha256": "4a529605a6745c4a3b9fba399d0b895ca5244f3ba00fb1ec965ab6803cd8469c",
+  "readiness_sha256": "a14878abfc5b7b80023c8b00d6415e0c2897a01348d87114d3b3729d9f5d94c3",
+  "source_dataset_sha256": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+  "baseline_sha256": "6df2a1fbcda6115895ec25af4ac989ce1417094a1cf274d40365d418c15bc9e0",
+  "sensitivity_sha256": "88e2f5d01154211b562cc18673a1ce4e7536cf7b0ef4f0d2389878867fe0ee04",
+  "tokenization_audit_sha256": "e8d6b697aff1a284fe793a7d2547c283271a561756f55a4b6336532ef7506876",
+  "model_artifact_sha256": {
+    "config.json": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd",
+    "model.safetensors": "99a672da38ce109817b45c876a461b7927c21b04fa33e8e29ce8a64d20987851",
+    "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+    "tokenizer_config.json": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+  },
+  "device": "cuda",
+  "tokenizer": "BertTokenizer",
+  "model_class": "DistilBertForSequenceClassification",
+  "max_length": 96,
+  "batch_size": 16,
+  "seed": 42,
+  "prediction_rule": "argmax_logits",
+  "dynamic_padding": true,
+  "gradient_calculation": false,
+  "threshold_optimization": false,
+  "training": false,
+  "inference_passes": 1,
+  "inference_records": 368,
+  "sensitivity_derived_from_same_predictions": true,
+  "population_metrics": [
+    {
+      "population": "P3_ORIGINAL_368",
+      "records": 368,
+      "accuracy": 0.8260869565217391,
+      "macro_precision": 0.8217205830074654,
+      "macro_recall": 0.8335380835380835,
+      "macro_f1": 0.8233264320220841,
+      "weighted_f1": 0.8276472529780657,
+      "correct_predictions": 304,
+      "errors": 64
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "records": 366,
+      "accuracy": 0.825136612021858,
+      "macro_precision": 0.8212104885057472,
+      "macro_recall": 0.8325998016364988,
+      "macro_f1": 0.8225723375246174,
+      "weighted_f1": 0.8266518651338636,
+      "correct_predictions": 302,
+      "errors": 64
+    }
+  ],
+  "per_class_metrics": [
+    {
+      "population": "P3_ORIGINAL_368",
+      "class": "FR",
+      "support": 148,
+      "precision": 0.7413793103448276,
+      "recall": 0.8716216216216216,
+      "f1": 0.8012422360248447
+    },
+    {
+      "population": "P3_ORIGINAL_368",
+      "class": "NFR",
+      "support": 220,
+      "precision": 0.9020618556701031,
+      "recall": 0.7954545454545454,
+      "f1": 0.8454106280193237
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "class": "FR",
+      "support": 148,
+      "precision": 0.7413793103448276,
+      "recall": 0.8716216216216216,
+      "f1": 0.8012422360248447
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "class": "NFR",
+      "support": 218,
+      "precision": 0.9010416666666666,
+      "recall": 0.7935779816513762,
+      "f1": 0.8439024390243902
+    }
+  ],
+  "confusion_matrix_cells": [
+    {
+      "population": "P3_ORIGINAL_368",
+      "true_class": "FR",
+      "predicted_class": "FR",
+      "count": 129
+    },
+    {
+      "population": "P3_ORIGINAL_368",
+      "true_class": "FR",
+      "predicted_class": "NFR",
+      "count": 19
+    },
+    {
+      "population": "P3_ORIGINAL_368",
+      "true_class": "NFR",
+      "predicted_class": "FR",
+      "count": 45
+    },
+    {
+      "population": "P3_ORIGINAL_368",
+      "true_class": "NFR",
+      "predicted_class": "NFR",
+      "count": 175
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "true_class": "FR",
+      "predicted_class": "FR",
+      "count": 129
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "true_class": "FR",
+      "predicted_class": "NFR",
+      "count": 19
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "true_class": "NFR",
+      "predicted_class": "FR",
+      "count": 45
+    },
+    {
+      "population": "P3_SENSITIVITY_366",
+      "true_class": "NFR",
+      "predicted_class": "NFR",
+      "count": 173
+    }
+  ],
+  "subset_comparison": {
+    "delta_accuracy": -0.0009503444998811839,
+    "delta_macro_precision": -0.000510094501718239,
+    "delta_macro_recall": -0.0009382819015846255,
+    "delta_macro_f1": -0.0007540944974666619,
+    "delta_weighted_f1": -0.0009953878442021669,
+    "baseline_errors": 64,
+    "sensitivity_errors": 64,
+    "removed_record_count": 2,
+    "removed_correct_count": 2,
+    "removed_error_count": 0
+  },
+  "provisional_excluded_candidates": [
+    "RQP0080402",
+    "RQP0100496"
+  ],
+  "output_hashes": {
+    "50_d1_p3_368_predictions.csv": "27e21f3238ab264a7b688857470a9de5512d8b472cbb4a10c64e51399ae4da78",
+    "50_d1_p3_366_sensitivity_predictions.csv": "da919c1816f106dd6381ae2b353f6fc7c4d6efd94f3e571215e6915599d376eb",
+    "50_d1_population_metrics.csv": "96ffb5b76b0a56aaffe7859a13d28cae858eabb02b0fb25363b01cd514c5073a",
+    "50_d1_per_class_metrics.csv": "ece9bc3eb041b3dce363f1bd7cb3dd89179780e819b3fce4094dd1362fede884",
+    "50_d1_confusion_matrices.csv": "509f220ff9d9609e7da7bae4f460abe364e9b4cfc97850cbc87b07692cbf27ff",
+    "50_d1_provisional_exclusion_predictions.csv": "52eb8a685e03703139b1b6151b4cd4e544a487c7f419b38e2fb6f5c98ca4b79f"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "cuda_available": true
+  },
+  "scientific_status": "EXPLORATORY_CROSS_SOURCE_ONLY",
+  "external_test_approved": false,
+  "semantic_independence_verified": false,
+  "human_labels_verified": false,
+  "historical_checkpoint_identity_verified": false,
+  "true_contamination_rate_established": false,
+  "model_modified": false,
+  "dataset_membership_modified": false,
+  "limitations": [
+    "Independent semantic assessment unavailable.",
+    "Top-five neighbor retrieval does not establish complete D1-D2 independence.",
+    "Original requirement labels have not received independent validation.",
+    "Historical model-checkpoint training identity has not been independently verified.",
+    "A separate evaluation-authorization decision has not been recorded.",
+    "This is exploratory evaluation only.",
+    "D1 labels are not independently verified.",
+    "D1-D2 semantic independence is unproven.",
+    "Top-five retrieval may miss equivalents.",
+    "Historical checkpoint training identity is not independently established.",
+    "The 366-record population is a sensitivity analysis, not a clean test."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "script": "12_d1_project_independence",
+  "input_sha256": {
+    "combined": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "original_promise_reference": "1fb2ec9c5cd23842e18ff78b704a8218f18b6d2bb2334fa82afd6c20b901582b",
+    "script10": "97308fb3b93d79be01305adfb2e386348b046e81c8f028b7bf5781388e947add",
+    "script11": "12a65519aad42cee11f1a4fa3f63c1fafbf8b67b6187affae7b6db57de48811d"
+  },
+  "results": {
+    "d1_records": 979,
+    "preliminary_candidates": 787,
+    "d2_records": 4993,
+    "d2_records_matching_promise_reference": 151,
+    "distinct_promise_projects_observed_in_d2": 11,
+    "candidates_with_shared_promise_project": 311,
+    "candidates_with_ambiguous_source_project": 0,
+    "candidates_without_source_project_match": 0,
+    "candidates_without_detected_shared_project": 476,
+    "project_independence_verified": false,
+    "fr_nfr_mapping_approved": false,
+    "external_evaluation_approved": false,
+    "training_performed": false,
+    "inference_performed": false
+  },
+  "limitations": [
+    "Only projects recovered through PROMISE text matching can be compared.",
+    "No detected shared project does not prove independence.",
+    "Source project identifiers may need further verification.",
+    "Semantic near-duplicates have not been evaluated.",
+    "No external test set is approved."
+  ]
+}

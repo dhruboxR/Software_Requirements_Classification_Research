@@ -1,0 +1,25 @@
+SCRIPT 17: FLAGGED PAIR SPLIT TRACE
+========================================================================
+
+candidate_id proposed_label closest_raw_d2_id  closest_raw_d2_similarity closest_raw_d2_frozen_splits  any_top3_raw_d2_text_in_frozen  max_similarity_train  max_similarity_validation  max_similarity_test  max_similarity_raw_d2 manual_review_status  independence_approved  external_test_approved
+  RQP0340759            NFR        RQP0482008                   0.998562                        train                            True              0.998562                   0.779413             0.315854               0.998562              PENDING                  False                   False
+  RQP0340757            NFR        RQP0483456                   0.971596                         test                            True              0.627807                   0.308775             0.971596               0.971596              PENDING                  False                   False
+  RQP0340761            NFR        RQP0483459                   0.898578                        train                            True              0.898578                   0.673531             0.198133               0.898578              PENDING                  False                   False
+  RQP0340756            NFR        RQP0482005                   0.847767                        train                            True              0.847767                   0.780130             0.295441               0.847767              PENDING                  False                   False
+  RQP0340760            NFR        RQP0481007                   0.841731                         test                            True              0.359340                   0.322886             0.841731               0.841731              PENDING                  False                   False
+  RQP0380799             FR        RQP0495862                   0.827604                   validation                            True              0.464747                   0.827604             0.555113               0.827604              PENDING                  False                   False
+  RQP0380784            NFR        RQP0483381                   0.815100                        train                            True              0.815100                   0.789902             0.252307               0.815100              PENDING                  False                   False
+  RQP0370782            NFR        RQP0482914                   0.813942                        train                            True              0.813942                   0.267565             0.212017               0.813942              PENDING                  False                   False
+  RQP0380788             FR        RQP0495332                   0.813067                        train                            True              0.813067                   0.595609             0.338684               0.813067              PENDING                  False                   False
+  RQP0340758            NFR        RQP0483457                   0.797365                        train                            True              0.797365                   0.241480             0.780629               0.797365              PENDING                  False                   False
+  RQP0460957            NFR        RQP0494053                   0.794083                                                         True              0.716309                   0.393621             0.476587               0.794083              PENDING                  False                   False
+  RQP0370780            NFR        RQP0482913                   0.791542                        train                            True              0.791542                   0.200883             0.270704               0.791542              PENDING                  False                   False
+  RQP0380794             FR        RQP0494370                   0.768054                        train                            True              0.768054                   0.364355             0.263316               0.768054              PENDING                  False                   False
+  RQP0380783            NFR        RQP0494684                   0.752931                   validation                            True              0.425149                   0.752930             0.298374               0.752930              PENDING                  False                   False
+
+LIMITATIONS
+Text membership does not establish row identity.
+An ID-and-text match is stronger evidence when IDs are available and consistent.
+Absence of an exact match does not exclude paraphrases.
+Similarity scores are not proof of contamination.
+No model inference or external test approval.

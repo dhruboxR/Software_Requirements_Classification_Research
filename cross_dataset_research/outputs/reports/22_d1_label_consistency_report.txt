@@ -1,0 +1,37 @@
+SCRIPT 22: SEMANTIC LABEL CONSISTENCY
+========================================================================
+
+LABEL CONSISTENCY
+     agreement_status d1_proposed_label d2_binary_label  records
+  BINARY_LABEL_AGREES               NFR             NFR       17
+  BINARY_LABEL_AGREES                FR              FR        4
+BINARY_LABEL_CONFLICT               NFR              FR        1
+
+FROZEN SPLIT COVERAGE
+     split  equivalent_pairs_with_reference_text  equivalent_pairs_with_id_text_match
+     train                                    18                                   18
+validation                                     1                                    1
+      test                                     3                                    3
+
+SUMMARY
+{
+  "reviewed_pairs": 54,
+  "ai_equivalent_pairs": 22,
+  "binary_label_agreements": 21,
+  "binary_label_conflicts": 1,
+  "unmapped_d2_categories": 0,
+  "frozen_id_column_available": true,
+  "independent_human_annotations": 0,
+  "annotation_error_rate_established": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "classification_inference_performed": false
+}
+
+LIMITATIONS
+AI equivalence judgments are preliminary.
+Only closest D2 neighbors were reviewed.
+Binary class agreement does not verify labels.
+Disagreement does not establish which label is correct.
+Split membership from text can be ambiguous.
+No classifier predictions were examined.

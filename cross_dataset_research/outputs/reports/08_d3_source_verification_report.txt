@@ -1,0 +1,52 @@
+CROSS-DATASET RESEARCH
+SCRIPT 08: INDEPENDENT DOSSPRE VERIFICATION
+========================================================================
+
+ORIGINAL CATEGORY INVENTORY
+original_category  records  unique_texts  projects
+    Functionality      419           407        99
+      Performance      182           181        84
+        Usability      133           126        70
+   Authentication       93            91        52
+      Portability       66            65        47
+  Confidentiality       65            65        38
+    Authorisation       59            59        38
+  Maintainability       55            54        43
+         Immunity       47            47        39
+       IntrusionD       44            44        20
+     Availability       39            38        30
+         Auditing       38            38        26
+        Integrity       34            33        23
+    Survivability       34            32        26
+   Maintenability        2             2         2
+   Identification        2             2         1
+        Detection        1             1         1
+   Maintanability        1             1         1
+  confidentiality        1             1         1
+        usability        1             1         1
+
+INDEPENDENT MATCHING RESULTS
+{
+  "original_dosspre_rows": 1316,
+  "original_unique_normalized_texts": 1284,
+  "unified_d3_rows": 1292,
+  "historical_matched_rows": 1267,
+  "independently_matched_rows": 1267,
+  "independently_unmatched_rows": 25,
+  "match_status_disagreements": 0,
+  "original_label_disagreements": 0,
+  "newly_matched_historical_unmatched": 0,
+  "historical_matched_not_reproduced": 0,
+  "original_source_taxonomy_verified": false,
+  "binary_mapping_approved": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}
+
+LIMITATIONS
+- Text equality does not prove full provenance.
+- Normalization may not recover all edited texts.
+- Original category semantics remain unverified.
+- Matching does not approve binary labels.
+- No model training or inference was performed.

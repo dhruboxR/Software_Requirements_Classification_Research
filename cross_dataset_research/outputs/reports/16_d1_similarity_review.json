@@ -1,0 +1,17 @@
+{
+  "script": "16_d1_similarity_pair_review",
+  "inputs_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_candidate_similarity_scores.csv": "c8200922cbeabe0ba45ada1e7f073288007ca1bc27c93aef47701723453be3b5",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_top_similarity_neighbors.csv": "3f0d025df31353cb5bd65dc5fb3c3fe8f4eb27e76b6f9f43f84c02a9353e3b28"
+  },
+  "threshold": 0.75,
+  "flagged_candidates": 14,
+  "review_pairs": 168,
+  "candidate_reviews_completed": 0,
+  "automatic_exclusions": 0,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}

@@ -1,0 +1,34 @@
+{
+  "script": "39_d1_residual_primary_semantic_assessment",
+  "created_at_utc": "2026-12-04T23:43:25.323921+00:00",
+  "input_sha256": "d037123b17ae0b6053fb54890cc63792d2b16ec4a88ebc2c58c71e47d271d5d3",
+  "sample_sha256": "940ad056d0818b474dfe02b283899b3a34ac2799b372c7e09a918bf0df465aa2",
+  "assessments_sha256": "3e24e7904add00acc8a77cd0603a7e59ebd880c353bac7eba2aa6a11fb586078",
+  "sampled_candidates": 60,
+  "assessed_pairs": 60,
+  "retrieved_neighbors_per_candidate": 5,
+  "assessed_neighbors_per_candidate": 1,
+  "relationship_counts": {
+    "RELATED_MATERIAL_DIFFERENCE": 17,
+    "UNRELATED": 19,
+    "RELATED_DISTINCT_REQUIREMENT": 24
+  },
+  "assessor": "single AI-assisted assessment",
+  "human_review": false,
+  "semantic_ground_truth_verified": false,
+  "ranks_2_through_5_assessed": false,
+  "candidate_independence_verified": false,
+  "population_contamination_rate_estimated": false,
+  "original_368_candidate_manifest_modified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "One retrieved D2 neighbor assessed per sampled D1.",
+    "Ranks 2-5 remain unassessed.",
+    "Retrieval may miss semantically equivalent pairs.",
+    "AI judgments are provisional and not human-verified.",
+    "No population-level contamination estimate is justified.",
+    "No exclusion or test eligibility decisions made."
+  ]
+}

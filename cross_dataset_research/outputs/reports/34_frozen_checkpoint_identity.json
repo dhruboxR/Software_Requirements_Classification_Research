@@ -1,0 +1,70 @@
+{
+  "script": "34_frozen_checkpoint_identity_audit",
+  "created_at_utc": "2026-12-04T23:35:17.511297+00:00",
+  "model_path": "/home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42",
+  "protocol_sha256": "d5d62c97db842a34037aa5749df92c9c857e8fdf5d817ae1fcd6017f642aa7a3",
+  "preflight_sha256": "6e9ed5b44efdac2280991bfb3ed94cf6bf55567cffb35faa03ddd7ade23f287b",
+  "artifact_count": 4,
+  "checkpoint_artifacts": [
+    {
+      "artifact": "config.json",
+      "size_bytes": 740,
+      "sha256": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd"
+    },
+    {
+      "artifact": "model.safetensors",
+      "size_bytes": 267832560,
+      "sha256": "99a672da38ce109817b45c876a461b7927c21b04fa33e8e29ce8a64d20987851"
+    },
+    {
+      "artifact": "tokenizer.json",
+      "size_bytes": 711493,
+      "sha256": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9"
+    },
+    {
+      "artifact": "tokenizer_config.json",
+      "size_bytes": 351,
+      "sha256": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+    }
+  ],
+  "checkpoint_unchanged_since_script33": true,
+  "model_type": "distilbert",
+  "architecture": [
+    "DistilBertForSequenceClassification"
+  ],
+  "num_labels": 2,
+  "label2id": {
+    "FR": 0,
+    "NFR": 1
+  },
+  "id2label": {
+    "0": "FR",
+    "1": "NFR"
+  },
+  "tokenizer_files": [
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "tokenizer_model_max_length": 512,
+  "tokenizer_max_length_usable": true,
+  "special_tokens_map": {},
+  "training_evidence_files": [],
+  "training_evidence_search_truncated": false,
+  "historical_hash_correspondence_found": false,
+  "historical_hash_comparisons": [],
+  "historical_checkpoint_identity_verified": false,
+  "training_sequence_length_evidence": [],
+  "training_sequence_length_recovered": false,
+  "technical_preflight_passed": true,
+  "reproducibility_gaps": [
+    "Historical checkpoint identity not independently verified.",
+    "Training sequence truncation length not recovered from inspected records.",
+    "No named training configuration evidence found in searched directories.",
+    "Full D1-D2 semantic independence unresolved.",
+    "361 screened D1 records lack pair-level review.",
+    "D1 external evaluation has not been approved."
+  ],
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false
+}

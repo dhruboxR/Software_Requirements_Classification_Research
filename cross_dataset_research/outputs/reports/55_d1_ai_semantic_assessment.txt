@@ -1,0 +1,32 @@
+SCRIPT 55: GPT-6 SEMANTIC REVIEW
+========================================================================
+
+PROVISIONAL AI LABEL DISTRIBUTION
+ ai_label  count  percentage
+       FR     63   43.750000
+      NFR     42   29.166667
+    MIXED     39   27.083333
+UNCERTAIN      0    0.000000
+
+Assessment coverage: 144 / 144
+AI assessor: GPT-6
+Verified ground truth: NO
+Independent human validation: NO
+Original labels modified: NO
+Model predictions modified: NO
+Performance metrics recomputed: NO
+Classifier inference: NO
+Model training: NO
+
+Assessment file:
+/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/55_d1_ai_semantic_assessments.csv
+
+SCIENTIFIC LIMITATIONS
+All labels are provisional AI judgments.
+One AI reviewer is not an independent human reviewer.
+MIXED is outside the frozen binary model taxonomy.
+The packet includes all disagreements and sampled agreements.
+Sampling weights are needed for population estimates.
+Original performance metrics must remain unchanged.
+Existing review IDs encode sampling membership.
+No verified ground truth has been established.

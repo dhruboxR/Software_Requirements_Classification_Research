@@ -1,0 +1,15 @@
+{
+  "script": "05_d3_taxonomy_consistency",
+  "input_file": "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/tables/18_d3_dosspre_comparison.csv",
+  "input_sha256": "4c3e3cd29d0f5cbf69b0e0fda813ddfd68a46457334ad240a1e65cc2b9940b56",
+  "total_records": 1292,
+  "matched_records": 1267,
+  "unmatched_records": 25,
+  "matched_nsr_records": 770,
+  "multi_label_matched_records": 7,
+  "binary_mapping_approved": false,
+  "independent_source_definition_verified": false,
+  "external_evaluation_approved": false,
+  "model_training_performed": false,
+  "model_inference_performed": false
+}

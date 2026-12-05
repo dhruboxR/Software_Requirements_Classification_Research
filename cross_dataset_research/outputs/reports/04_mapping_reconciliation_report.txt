@@ -1,0 +1,25 @@
+CROSS-DATASET RESEARCH
+SCRIPT 04: MAPPING PROVENANCE RECONCILIATION
+========================================================================
+
+RECONCILIATION SUMMARY
+source  original_records  mapped_records  unaccounted_records  expected_mapped_records  historical_mapping_reproduced unmatched_file_agrees  reconciliation_passed                                              remaining_issue  multiple_source_label_records  invalid_source_label_records
+    D3              1292            1267                   25                     1267                           True                  True                   True     Original source labels unavailable for unmatched records                            NaN                           NaN
+    D4              1520            1518                    2                     1518                           True                   NaN                   True Multiple source labels require an explicit annotation policy                            2.0                           0.0
+
+UNRESOLVED RECORD COUNTS
+source  reconciliation_status          
+D3      UNMATCHED_TO_ORIGINAL_REFERENCE    25
+D4      MULTIPLE_ORIGINAL_SOURCE_LABELS     2
+
+INTERPRETATION
+This audit tests whether the historical mapping tables can be reconstructed from their existing record-level source matches.
+Successful reconciliation explains the aggregate coverage difference but does not independently validate original labels.
+
+RESEARCH LIMITATIONS
+- Historical matching rules are reused.
+- Unmatched D3 annotations remain unresolved.
+- Multiple-label D4 annotations remain unapproved.
+- Semantic source independence is unverified.
+- Binary FR/NFR mapping is not approved.
+- No model training or inference occurred.

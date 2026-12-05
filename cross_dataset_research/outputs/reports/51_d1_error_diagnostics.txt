@@ -1,0 +1,25 @@
+SCRIPT 51: D1 ERROR DIAGNOSTICS
+========================================================================
+
+Total records: 368
+Correct: 304
+Apparent errors: 64
+
+ERROR DIRECTIONS
+{
+  "NFR_TO_FR": 45,
+  "FR_TO_NFR": 19
+}
+
+CLASS SUMMARY
+proposed_class  total_records  apparent_errors  error_rate  mean_error_confidence  median_error_confidence  errors_confidence_ge_0_90
+            FR            148               19    0.128378               0.842615                 0.884692                          9
+           NFR            220               45    0.204545               0.947055                 0.974551                         39
+
+HIGH CONFIDENCE APPARENT ERRORS (>=0.90)
+48
+
+Human label validation: PENDING
+Classifier inference: NO
+Model training: NO
+External test approved: NO

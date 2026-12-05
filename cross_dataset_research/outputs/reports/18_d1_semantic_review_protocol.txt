@@ -1,0 +1,27 @@
+SCRIPT 18: D1 SEMANTIC REVIEW PROTOCOL
+========================================================================
+
+         sample_group proposed_binary_label  records  min_similarity  max_similarity
+       FLAGGED_GE_075                    FR        3        0.768054        0.827604
+       FLAGGED_GE_075                   NFR       11        0.752931        0.998562
+SUBTHRESHOLD_NEAR_075                    FR       10        0.554652        0.728752
+SUBTHRESHOLD_NEAR_075                   NFR       10        0.653176        0.732681
+  SUBTHRESHOLD_RANDOM                    FR       10        0.223613        0.551267
+  SUBTHRESHOLD_RANDOM                   NFR       10        0.225093        0.513614
+
+REVIEW DECISION VOCABULARY
+SAME_REQUIREMENT
+RELATED_MATERIAL_DIFFERENCE
+RELATED_DISTINCT_REQUIREMENT
+UNRELATED
+UNCERTAIN
+
+REVIEW RULES
+Evaluate actor, action, object, context,
+quantitative constraints, and negation.
+Use independent reviewers where available.
+Resolve disagreements through adjudication.
+Reviewers should not see model predictions.
+Reviewers should preferably assess text pairs
+without using similarity scores as evidence.
+No automatic exclusion or external-test approval.

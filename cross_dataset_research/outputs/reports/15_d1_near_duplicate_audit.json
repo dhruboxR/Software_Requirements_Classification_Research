@@ -1,0 +1,37 @@
+{
+  "script": "15_d1_near_duplicate_audit",
+  "inputs_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/14_d1_binary_taxonomy_flags.csv": "ea844511e300c90c9f728e0bf6e2f65af7d316e64cc5e69b37648de1e96ed9e3"
+  },
+  "method": {
+    "vectorizer": "TfidfVectorizer",
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "norm": "l2",
+    "sublinear_tf": true,
+    "similarity": "cosine",
+    "top_neighbors_per_group": 3,
+    "diagnostic_thresholds": [
+      0.75,
+      0.85,
+      0.95
+    ]
+  },
+  "candidate_count": 476,
+  "reference_group_sizes": {
+    "train": 3378,
+    "validation": 728,
+    "test": 727,
+    "raw_d2": 4993
+  },
+  "thresholds_are_automatic_exclusions": false,
+  "semantic_independence_verified": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}

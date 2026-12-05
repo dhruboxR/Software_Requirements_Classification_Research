@@ -1,0 +1,46 @@
+SCRIPT 31: FINAL D1 PROVENANCE AND LABEL AUDIT
+========================================================================
+
+CATEGORY DISTRIBUTION
+original_promise_code original_category proposed_binary_label  records
+                    F        Functional                    FR      148
+                   SE          Security                   NFR       45
+                   PE       Performance                   NFR       37
+                   US         Usability                   NFR       33
+                   LF     Look and Feel                   NFR       30
+                    O       Operational                   NFR       30
+                   MN   Maintainability                   NFR       16
+                    A      Availability                   NFR       12
+                    L             Legal                   NFR        6
+                   SC       Scalability                   NFR        6
+                   FT   Fault Tolerance                   NFR        3
+                   PO       Portability                   NFR        2
+
+EVIDENCE RECONCILIATION
+                                    gate  records_passed  records_total
+Prior candidate-screening reconciliation             368            368
+         Original source-label agreement             368            368
+    Original-to-unified code consistency             368            368
+    Proposed binary-label reconciliation             368            368
+      Detected project-overlap screening             368            368
+       Semantic-risk flag reconciliation             368            368
+
+AUDIT SUMMARY
+P3 retained: 368
+Proposed FR: 148
+Proposed NFR: 220
+Records with reconciliation issues: 0
+
+LIMITATIONS
+Consolidates previous source audit evidence.
+Does not independently reparse original PROMISE.
+Source project IDs derive from prior text matches.
+D2 source-project recovery coverage is incomplete.
+No detected overlap does not prove independence.
+Original category agreement does not validate binary semantics.
+361 P3-retained candidates lack semantic pair review.
+No independent human annotations were performed.
+
+External evaluation: NOT APPROVED
+Model training: NO
+Classifier inference: NO

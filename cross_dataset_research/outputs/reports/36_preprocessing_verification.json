@@ -1,0 +1,171 @@
+{
+  "script": "36_distilbert_preprocessing_verification",
+  "created_at_utc": "2026-12-04T23:39:35.962491+00:00",
+  "protocol": "D1_EXTERNAL_PROTOCOL_V1",
+  "protocol_sha256": "d5d62c97db842a34037aa5749df92c9c857e8fdf5d817ae1fcd6017f642aa7a3",
+  "script34_sha256": "730d5e9bb915bf9a9aee7db51afb3df347431fb0d42c590a112b29b070f3a596",
+  "checkpoint_path": "/home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42",
+  "checkpoint_artifact_hashes_matched": 4,
+  "source_files": {
+    "training": {
+      "path": "/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/scripts/05_distilbert_baseline.py",
+      "sha256": "c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49",
+      "assignments": {
+        "TEXT_COL": "Requirement Text (Original Requirement)",
+        "MODEL_NAME": "distilbert/distilbert-base-uncased",
+        "EXPERIMENT": "D01_DistilBERT",
+        "SEED": 42,
+        "MAX_LENGTH": 96,
+        "BATCH_SIZE": 8,
+        "ACCUM_STEPS": 2,
+        "LR": 2e-05,
+        "WEIGHT_DECAY": 0.01,
+        "MAX_EPOCHS": 4,
+        "PATIENCE": 2,
+        "LABEL_MAP": {
+          "FR": 0,
+          "NFR": 1
+        },
+        "parts": [],
+        "history": [],
+        "best_f1": -1.0,
+        "best_epoch": null,
+        "no_improvement": 0,
+        "prediction_rows": [],
+        "display_columns": [
+          "model",
+          "best_epoch",
+          "accuracy",
+          "balanced_accuracy",
+          "macro_f1",
+          "nfr_precision",
+          "nfr_recall",
+          "nfr_f1",
+          "average_precision",
+          "roc_auc",
+          "fp",
+          "fn",
+          "training_seconds"
+        ]
+      }
+    },
+    "freezing": {
+      "path": "/home/dhrubo_roy/THESIS_DATASET_2/deep_learning_research/scripts/18_freeze_final_model.py",
+      "sha256": "fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd",
+      "assignments": {
+        "SELECTED_MODEL": "distilbert",
+        "SELECTED_SEED": 42,
+        "MAX_LENGTH": 96,
+        "NFR_THRESHOLD": 0.5,
+        "EXPECTED_VALIDATION": 728,
+        "required_run_columns": "{'seed', 'nfr_f1', 'architecture'}",
+        "required_prediction_columns": "{'true_label', 'requirement_id', 'nfr_probability', 'predicted_label'}"
+      }
+    },
+    "verification": {
+      "path": "/home/dhrubo_roy/THESIS_DATASET_2/final_model/scripts/00_verify_final_model.py",
+      "sha256": "fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00",
+      "assignments": {
+        "EXPECTED_MODEL": "distilbert",
+        "EXPECTED_SEED": 42,
+        "EXPECTED_PROTOCOL": "D2-v1.1",
+        "EXPECTED_MAX_LENGTH": 96,
+        "EXPECTED_THRESHOLD": 0.5,
+        "EXPECTED_TOKENIZER": "distilbert/distilbert-base-uncased"
+      }
+    }
+  },
+  "training_preprocessing_candidate": {
+    "text_column": "Requirement Text (Original Requirement)",
+    "maximum_length": 96,
+    "truncation": true,
+    "per_sample_padding": false,
+    "batch_padding": "DYNAMIC_PROPOSED",
+    "seed": 42,
+    "label2id": {
+      "FR": 0,
+      "NFR": 1
+    }
+  },
+  "tokenizer_model_max_length": 512,
+  "tokenization_evidence_found": true,
+  "collator_evidence_found": true,
+  "gate_summary": [
+    {
+      "gate": "Training maximum length",
+      "status": "PASS",
+      "detail": "MAX_LENGTH=96"
+    },
+    {
+      "gate": "Freezing maximum length",
+      "status": "PASS",
+      "detail": "MAX_LENGTH=96"
+    },
+    {
+      "gate": "Final verification maximum length",
+      "status": "PASS",
+      "detail": "EXPECTED_MAX_LENGTH=96"
+    },
+    {
+      "gate": "Original input text column",
+      "status": "PASS",
+      "detail": "TEXT_COL=Requirement Text (Original Requirement)"
+    },
+    {
+      "gate": "Original training seed",
+      "status": "PASS",
+      "detail": "SEED=42"
+    },
+    {
+      "gate": "Original pretrained model name",
+      "status": "PASS",
+      "detail": "MODEL_NAME=distilbert/distilbert-base-uncased"
+    },
+    {
+      "gate": "Checkpoint architecture",
+      "status": "PASS",
+      "detail": "['DistilBertForSequenceClassification']"
+    },
+    {
+      "gate": "Checkpoint FR/NFR label mapping",
+      "status": "PASS",
+      "detail": "{'FR': 0, 'NFR': 1}"
+    },
+    {
+      "gate": "Checkpoint unchanged since Script 34",
+      "status": "PASS",
+      "detail": "4 artifact hashes matched"
+    },
+    {
+      "gate": "Training tokenization source evidence",
+      "status": "PASS",
+      "detail": "Look for truncation=True, max_length=MAX_LENGTH, padding=False"
+    },
+    {
+      "gate": "Batch-padding source evidence",
+      "status": "PASS",
+      "detail": "Collation or batch-padding statements found; execution path requires confirmation"
+    },
+    {
+      "gate": "Tokenizer supports 96-token sequences",
+      "status": "PASS",
+      "detail": "Saved tokenizer model_max_length=512"
+    }
+  ],
+  "unresolved_gates": [],
+  "historical_training_execution_verified": false,
+  "historical_checkpoint_identity_verified": false,
+  "preprocessing_execution_equivalence_verified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "Static source inspection does not prove which script version executed in the historical run.",
+    "Checkpoint historical identity remains independently unverified.",
+    "Batch collator and all preprocessing code paths have not been dynamically reproduced.",
+    "Any additional requirement-text cleaning must be checked against original training code.",
+    "Full D1-D2 semantic independence is not verified.",
+    "361 retained D1 records lack pair-level review.",
+    "External evaluation remains unapproved."
+  ]
+}

@@ -1,0 +1,38 @@
+SCRIPT 41: BATCH 01 SEMANTIC ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIPS
+{
+  "RELATED_MATERIAL_DIFFERENCE": 14,
+  "UNRELATED": 18,
+  "RELATED_DISTINCT_REQUIREMENT": 27,
+  "SAME_REQUIREMENT": 1
+}
+
+CLASS SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT      3
+            FR                    UNRELATED      9
+           NFR RELATED_DISTINCT_REQUIREMENT     24
+           NFR  RELATED_MATERIAL_DIFFERENCE     14
+           NFR             SAME_REQUIREMENT      1
+           NFR                    UNRELATED      9
+
+HIGHEST RISK PER D1 CANDIDATE
+{
+  "RELATED_MATERIAL_DIFFERENCE": 5,
+  "UNRELATED": 2,
+  "RELATED_DISTINCT_REQUIREMENT": 7,
+  "SAME_REQUIREMENT": 1
+}
+
+PROVISIONAL EQUIVALENT
+D1: RQP0080402
+D2: RQP0481392
+Frozen split: TRAIN
+Availability requirement: 99.5%
+
+Human verification: NOT PERFORMED
+Remaining batches: 02, 03, 04
+External evaluation: NOT APPROVED
+Classifier inference: NO

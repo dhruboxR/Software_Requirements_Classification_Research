@@ -1,0 +1,75 @@
+CROSS-DATASET RESEARCH
+SCRIPT 01: SOURCE AND LABEL TAXONOMY AUDIT
+========================================================================
+
+Dataset: Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv
+Dataset SHA256: 69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9
+Total records: 8854
+
+SOURCE QUALITY
+source  records  unique_original_labels  unique_projects  missing_labels  missing_texts  missing_project_ids  missing_requirement_ids  unique_normalized_texts  extra_normalized_text_occurrences
+    D1      979                      12               46              14              0                    0                        0                      966                                 13
+    D2     4993                      10                7               5              0                    1                        0                     4961                                 32
+    D3     1292                      11              104               0              0                    0                        0                     1282                                 10
+    D4     1520                       2                5               0              0                    0                        0                     1102                                418
+    D5       70                       6                1               0              0                    0                        0                       70                                  0
+
+ORIGINAL LABEL DISTRIBUTION
+source original_label  records  source_percentage        lexical_hint_only  mapping_approved
+    D1              F      444            45.3524             FR-LIKE NAME             False
+    D1             SE      122            12.4617 REQUIRES TAXONOMY REVIEW             False
+    D1             US       84             8.5802 REQUIRES TAXONOMY REVIEW             False
+    D1              O       77             7.8652 REQUIRES TAXONOMY REVIEW             False
+    D1             PE       67             6.8437 REQUIRES TAXONOMY REVIEW             False
+    D1             LF       51             5.2094 REQUIRES TAXONOMY REVIEW             False
+    D1              A       30             3.0644 REQUIRES TAXONOMY REVIEW             False
+    D1             MN       24             2.4515 REQUIRES TAXONOMY REVIEW             False
+    D1             SC       21             2.1450 REQUIRES TAXONOMY REVIEW             False
+    D1             FT       18             1.8386 REQUIRES TAXONOMY REVIEW             False
+    D1              L       15             1.5322 REQUIRES TAXONOMY REVIEW             False
+    D1        <BLANK>       14             1.4300            MISSING LABEL             False
+    D1             PO       12             1.2257 REQUIRES TAXONOMY REVIEW             False
+    D2             FR     3272            65.5317             FR-LIKE NAME             False
+    D2            NFR     1691            33.8674            NFR-LIKE NAME             False
+    D2             SE        9             0.1803 REQUIRES TAXONOMY REVIEW             False
+    D2        <BLANK>        5             0.1001            MISSING LABEL             False
+    D2              O        4             0.0801 REQUIRES TAXONOMY REVIEW             False
+    D2              L        4             0.0801 REQUIRES TAXONOMY REVIEW             False
+    D2             LF        2             0.0401 REQUIRES TAXONOMY REVIEW             False
+    D2             FT        2             0.0401 REQUIRES TAXONOMY REVIEW             False
+    D2             PE        2             0.0401 REQUIRES TAXONOMY REVIEW             False
+    D2             US        1             0.0200 REQUIRES TAXONOMY REVIEW             False
+    D2              A        1             0.0200 REQUIRES TAXONOMY REVIEW             False
+    D3            NSR      781            60.4489 REQUIRES TAXONOMY REVIEW             False
+    D3            THE       93             7.1981 REQUIRES TAXONOMY REVIEW             False
+    D3            CON       67             5.1858 REQUIRES TAXONOMY REVIEW             False
+    D3            THO       60             4.6440 REQUIRES TAXONOMY REVIEW             False
+    D3            MAI       57             4.4118 REQUIRES TAXONOMY REVIEW             False
+    D3            IMM       47             3.6378 REQUIRES TAXONOMY REVIEW             False
+    D3            IND       45             3.4830 REQUIRES TAXONOMY REVIEW             False
+    D3            AVA       39             3.0186 REQUIRES TAXONOMY REVIEW             False
+    D3            AUD       38             2.9412 REQUIRES TAXONOMY REVIEW             False
+    D3            SUR       33             2.5542 REQUIRES TAXONOMY REVIEW             False
+    D3            INT       32             2.4768 REQUIRES TAXONOMY REVIEW             False
+    D4             FR     1368            90.0000             FR-LIKE NAME             False
+    D4            NFR      152            10.0000            NFR-LIKE NAME             False
+    D5              F       45            64.2857             FR-LIKE NAME             False
+    D5             SE       10            14.2857 REQUIRES TAXONOMY REVIEW             False
+    D5             LF        4             5.7143 REQUIRES TAXONOMY REVIEW             False
+    D5             US        4             5.7143 REQUIRES TAXONOMY REVIEW             False
+    D5              O        4             5.7143 REQUIRES TAXONOMY REVIEW             False
+    D5              L        3             4.2857 REQUIRES TAXONOMY REVIEW             False
+
+METHODOLOGICAL RESTRICTIONS
+- Label hints are based on names only.
+- No source-to-FR/NFR mapping has been approved.
+- No independent provenance verification was performed.
+- Project counts do not prove project independence.
+- Text repetition was checked only within each source.
+- Cross-source and D2 overlap remain unverified.
+- No external test set has been established.
+- D2 v1.1 artifacts remain unchanged.
+
+NEXT ACTION
+Review original source label definitions and existing
+dataset exploration evidence before approving mappings.

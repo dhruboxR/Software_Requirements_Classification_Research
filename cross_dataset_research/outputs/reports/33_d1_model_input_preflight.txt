@@ -1,0 +1,18 @@
+SCRIPT 33: FROZEN MODEL AND INPUT PREFLIGHT
+========================================================================
+
+Protocol: D1_EXTERNAL_PROTOCOL_V1
+Verified protocol input hashes: 7
+Original D1 records: 979
+Candidate requirements: 368
+Candidate labels: {'NFR': 220, 'FR': 148}
+Candidate risks: {'NOT_REVIEWED': 361, 'UNRELATED': 7}
+Frozen D2 splits: {'train': 3378, 'validation': 728, 'test': 727}
+Model path: /home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42
+Model status: ARTIFACT_FILES_PRESENT
+Checkpoint files: 4
+
+Checkpoint identity: NOT VERIFIED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO

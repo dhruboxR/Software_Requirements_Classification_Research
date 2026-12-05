@@ -1,0 +1,50 @@
+CROSS-DATASET RESEARCH
+SCRIPT 11: D1 PRELIMINARY CANDIDATE SCREENING
+========================================================================
+
+CLASS-SPECIFIC SCREENING
+unified_label  total_records  matched_agreement  overlapping_d2  repeated_text_records  preliminary_candidates
+            F            444                425              74                      8                     351
+           SE            122                121              16                      0                     105
+           US             84                 83              10                      8                      65
+            O             77                 75              12                      0                      63
+           PE             67                 66               7                      6                      57
+           LF             51                 50               4                      4                      44
+            A             30                 29               3                      0                      26
+           MN             24                 24               0                      0                      24
+           SC             21                 20               5                      0                      15
+           FT             18                 18               5                      0                      13
+            L             15                 14               0                      0                      14
+                          14                  0               0                      0                       0
+           PO             12                 12               2                      0                      10
+
+SCREENING REASONS
+                                     screening_reason  records
+                             PASSES_INITIAL_SCREENING      787
+                             OVERLAP_WITH_ORIGINAL_D2      128
+                         UNMATCHED_ORIGINAL_REFERENCE       27
+                                   REPEATED_WITHIN_D1       14
+                             ORIGINAL_LABEL_DISAGREES        9
+          OVERLAP_WITH_ORIGINAL_D2|REPEATED_WITHIN_D1        8
+      UNMATCHED_ORIGINAL_REFERENCE|REPEATED_WITHIN_D1        4
+UNMATCHED_ORIGINAL_REFERENCE|OVERLAP_WITH_ORIGINAL_D2        2
+
+COUNTS
+{
+  "original_d1_records": 979,
+  "original_label_agreements": 937,
+  "d2_overlapping_records": 138,
+  "repeated_text_records": 26,
+  "unique_normalized_texts": 966,
+  "preliminary_candidates": 787,
+  "excluded_records": 192
+}
+
+LIMITATIONS
+- Screening does not verify FR/NFR semantics.
+- Only normalized exact overlap is excluded.
+- Semantic near-duplicates remain unexamined.
+- Original project independence is not verified.
+- All members of D1 repeated groups are excluded.
+- No external test manifest was approved.
+- No model inference or training was performed.

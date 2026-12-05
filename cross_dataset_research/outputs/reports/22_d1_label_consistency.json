@@ -1,0 +1,29 @@
+{
+  "script": "22_d1_semantic_label_consistency",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/20_d1_ai_semantic_assessments.csv": "f6f0cec73830fd6a91a02566eacee079ff00bacc59a221c38ac1ee8821ecaba3",
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4"
+  },
+  "results": {
+    "reviewed_pairs": 54,
+    "ai_equivalent_pairs": 22,
+    "binary_label_agreements": 21,
+    "binary_label_conflicts": 1,
+    "unmapped_d2_categories": 0,
+    "frozen_id_column_available": true,
+    "independent_human_annotations": 0,
+    "annotation_error_rate_established": false,
+    "external_evaluation_approved": false,
+    "training_performed": false,
+    "classification_inference_performed": false
+  },
+  "limitations": [
+    "AI equivalence judgments are preliminary.",
+    "Only closest D2 neighbors were reviewed.",
+    "Binary class agreement does not verify labels.",
+    "Disagreement does not establish which label is correct.",
+    "Split membership from text can be ambiguous.",
+    "No classifier predictions were examined."
+  ]
+}

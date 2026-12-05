@@ -1,0 +1,37 @@
+{
+  "script": "40_d1_residual_alternative_review_packets",
+  "created_at_utc": "2026-12-04T23:44:07.115877+00:00",
+  "sample_sha256": "940ad056d0818b474dfe02b283899b3a34ac2799b372c7e09a918bf0df465aa2",
+  "retrieved_top5_sha256": "a22da753886e5fb1bd6c47f52450e0abad9b3af2389a1fd25c15e6fd7f3229dc",
+  "primary_assessments_sha256": "3e24e7904add00acc8a77cd0603a7e59ebd880c353bac7eba2aa6a11fb586078",
+  "candidate_count": 60,
+  "alternative_neighbor_ranks": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "alternative_pair_count": 240,
+  "review_batches": 4,
+  "candidates_per_batch": 15,
+  "pairs_per_batch": 60,
+  "all_pairs_sha256": "f8fb1f78281f03b3d0bc679e683561e3f5815233e2e31c602d0a9f83feb9d7af",
+  "batch_sha256": {
+    "1": "938880188ae49ed7ba13cdfe461439922e08360cf6a5538e64a983576586db41",
+    "2": "efe2ae0573273b4e8b64f7a4f36588582924b7602b10097c2ca21b5dc9e25cb4",
+    "3": "ada587080297741d0f49182976a15d6b6fbccc7a10b252408156d1095f9ac245",
+    "4": "d41a18ce66a5ba86f3244cdd9262a16e437fd7020d103ccc678b09038140c6ec"
+  },
+  "human_review": false,
+  "semantic_assessment_completed": false,
+  "semantic_independence_verified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "All four alternative neighbors require assessment.",
+    "Top-five retrieval is not exhaustive against D2.",
+    "AI-assisted review is not independent annotation.",
+    "The original 368-record baseline is unchanged."
+  ]
+}

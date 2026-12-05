@@ -1,0 +1,39 @@
+{
+  "study": "cross_dataset_research",
+  "script": "03_label_transformation_audit",
+  "original_dataset": "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv",
+  "original_dataset_sha256": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+  "mapping_sources": {
+    "D3": {
+      "path": "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/tables/18_d3_label_mapping.csv",
+      "sha256": "ef53b625f22d673b18e03abbc6f7a03877abbbef4a414abca2b3578a982a311b"
+    },
+    "D4": {
+      "path": "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/tables/16_d4_label_transformation_matrix.csv",
+      "sha256": "9c7e64bd586fbed8fb31dde2ec170094072bfbe35cb8202accc75139e556538a"
+    }
+  },
+  "mapping_coverage": {
+    "D3": {
+      "original_records": 1292,
+      "mapped_records": 1267,
+      "unaccounted_records": 25,
+      "coverage_percentage": 98.065,
+      "complete": false
+    },
+    "D4": {
+      "original_records": 1520,
+      "mapped_records": 1518,
+      "unaccounted_records": 2,
+      "coverage_percentage": 99.8684,
+      "complete": false
+    }
+  },
+  "all_mapping_counts_reconciled": false,
+  "binary_mapping_approved": false,
+  "independent_annotation_completed": false,
+  "cross_source_independence_established": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}

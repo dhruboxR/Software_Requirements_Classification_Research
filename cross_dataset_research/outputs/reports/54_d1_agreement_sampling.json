@@ -1,0 +1,57 @@
+{
+  "script": "54_d1_agreement_sampling",
+  "created_at_utc": "2026-12-05T00:06:45.766315+00:00",
+  "sampling_seed": 54,
+  "original_population": 368,
+  "disagreement_population": 64,
+  "disagreements_reviewed": 64,
+  "agreement_population": 304,
+  "agreement_sample_size": 80,
+  "agreement_sampling": {
+    "method": "STRATIFIED_SIMPLE_RANDOM_WITHOUT_REPLACEMENT",
+    "strata": {
+      "FR": {
+        "population": 129,
+        "sample": 34,
+        "selection_probability": 0.26356589147286824,
+        "sampling_weight": 3.7941176470588234
+      },
+      "NFR": {
+        "population": 175,
+        "sample": 46,
+        "selection_probability": 0.26285714285714284,
+        "sampling_weight": 3.8043478260869565
+      }
+    }
+  },
+  "combined_review_items": 144,
+  "independent_reviewers_planned": 2,
+  "reviewer_packets_blinded": true,
+  "reviewer_orders_randomized": true,
+  "source_predictions_sha256": "27e21f3238ab264a7b688857470a9de5512d8b472cbb4a10c64e51399ae4da78",
+  "script53_restricted_key_sha256": "e089b4e9dc0853241ad39d5dba274fa811ea21847eeb745007ca286051cdf1f6",
+  "script53_metadata_sha256": "67449e72f981a32f681b78c930979c36da8bd03aad7a673778d05e75f9580eeb",
+  "review_codebook_sha256": "e6a85943bd7c0ef0a9dccdba141c8fa9a2111424cbaeb7a7a194dcb064aa5404",
+  "outputs_sha256": {
+    "54_d1_agreement_sample_80.csv": "ca2297f759005e22ef696e9a9c15e6cc1537e7a3bc2aea6b39b39189642bd9ad",
+    "54_d1_combined_blinded_reviewer_A.csv": "59cd7f202d2d25bb18208b87698182c7e9280a03aa334853ede250b73f421f49",
+    "54_d1_combined_blinded_reviewer_B.csv": "8ee16402d2e316f70a665d1cdb0574addb7b4b20a2acbd4177a8a8e202159aeb",
+    "54_d1_restricted_combined_review_key.csv": "376e20704918989a7481e4375e6d2423c0e0b76b8e22f4c6cc4786f2a5aa08be"
+  },
+  "human_review_completed": false,
+  "human_adjudication_completed": false,
+  "model_predictions_modified": false,
+  "original_labels_modified": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "limitations": [
+    "Disagreements are fully included by design.",
+    "Agreements are sampled by original class.",
+    "Population estimates require sampling weights.",
+    "Human annotations have not been collected.",
+    "Corrected model accuracy cannot yet be claimed.",
+    "Reviewers must not access the restricted key.",
+    "The original dataset label taxonomy still needs independent confirmation."
+  ]
+}

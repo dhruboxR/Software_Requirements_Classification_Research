@@ -1,0 +1,35 @@
+SCRIPT 46: D1 EVALUATION GOVERNANCE
+========================================================================
+
+ORIGINAL P3 BASELINE
+Records: 368
+FR: 148
+NFR: 220
+
+PROPOSED SENSITIVITY POPULATION
+Records: 366
+FR: 148
+NFR: 218
+
+PROVISIONAL EXCLUSION IDS
+RQP0080402
+RQP0100496
+
+EVIDENCE
+Equivalent pair count: 4
+Affected D1 candidates: 2
+Both candidates match frozen D2 train
+
+RESEARCH LIMITATIONS
+AI-only semantic equivalence decisions.
+The top-five retrieval process is incomplete relative to all possible D2 equivalents.
+The 366-record sensitivity population is not independently clean.
+Original D1 labels remain provisional.
+Historical checkpoint training identity has not been independently verified.
+Potential project and source dependence remains unresolved.
+Inference requires a separate recorded evaluation-governance decision.
+
+Governance: PREPARED, NOT APPROVED
+Classifier inference: NOT ALLOWED
+External test: NOT APPROVED
+Model training: NOT ALLOWED

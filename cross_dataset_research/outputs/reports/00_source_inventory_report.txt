@@ -1,0 +1,71 @@
+CROSS-DATASET SOURCE INVENTORY
+============================================================
+
+Total records: 8854
+Input: /home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv
+
+DETECTED COLUMNS
+source: Datasets
+label: Class
+text: Requirement Text (Original Requirement)
+project: Project ID
+
+SOURCE DISTRIBUTION
+source  records  percentage  projects  missing_text  missing_labels
+    D1      979     11.0571        46             0              14
+    D2     4993     56.3926         8             0               5
+    D3     1292     14.5923       104             0               0
+    D4     1520     17.1674         5             0               0
+    D5       70      0.7906         1             0               0
+
+SOURCE LABEL DISTRIBUTION
+source original_label  records
+    D1              F      444
+    D1             SE      122
+    D1             US       84
+    D1              O       77
+    D1             PE       67
+    D1             LF       51
+    D1              A       30
+    D1             MN       24
+    D1             SC       21
+    D1             FT       18
+    D1              L       15
+    D1        <BLANK>       14
+    D1             PO       12
+    D2             FR     3272
+    D2            NFR     1691
+    D2             SE        9
+    D2        <BLANK>        5
+    D2              O        4
+    D2              L        4
+    D2             LF        2
+    D2             FT        2
+    D2             PE        2
+    D2             US        1
+    D2              A        1
+    D3            NSR      781
+    D3            THE       93
+    D3            CON       67
+    D3            THO       60
+    D3            MAI       57
+    D3            IMM       47
+    D3            IND       45
+    D3            AVA       39
+    D3            AUD       38
+    D3            SUR       33
+    D3            INT       32
+    D4             FR     1368
+    D4            NFR      152
+    D5              F       45
+    D5             SE       10
+    D5             LF        4
+    D5             US        4
+    D5              O        4
+    D5              L        3
+
+LIMITATIONS
+Source provenance has not been independently verified by this script.
+Original labels have not been harmonized into FR/NFR.
+Overlap with D2 training, validation, and test requirements has not yet been assessed.
+No external evaluation dataset has been approved.

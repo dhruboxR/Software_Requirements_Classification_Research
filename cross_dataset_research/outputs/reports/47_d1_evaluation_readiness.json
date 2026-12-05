@@ -1,0 +1,115 @@
+{
+  "script": "47_d1_evaluation_readiness_audit",
+  "created_at_utc": "2026-12-04T23:58:36.334565+00:00",
+  "parent_governance": "D1_EVALUATION_GOVERNANCE_V1",
+  "checks": {
+    "protocol32_checksum": "PASS",
+    "manifest32_checksum": "PASS",
+    "review45_checksum": "PASS",
+    "governance46_checksums": "PASS",
+    "population_membership": "PASS",
+    "label_and_text_preservation": "PASS",
+    "model_config": "PASS",
+    "tokenizer_local_load": "PASS",
+    "max_length_96_source_check": "PASS",
+    "tokenization_only": "PASS"
+  },
+  "source_sha256": {
+    "original_manifest": "658638e038788b14a9857c511b9457872429826959ef5d5b20fd89fcdcd704c8",
+    "governance46": "4854098b080a229eb73e8f34af57afbe753775c0c98b8239078247b15449872d",
+    "baseline46": "6df2a1fbcda6115895ec25af4ac989ce1417094a1cf274d40365d418c15bc9e0",
+    "sensitivity46": "88e2f5d01154211b562cc18673a1ce4e7536cf7b0ef4f0d2389878867fe0ee04",
+    "review45": "beca7a1bcbdb387570f452ad8f6e393a2b2228c9c03ef657d14b6eadce6dc4ab"
+  },
+  "model_directory": "/home/dhrubo_roy/THESIS_DATASET_2/final_model/model/distilbert_seed42",
+  "model_architecture": [
+    "DistilBertForSequenceClassification"
+  ],
+  "model_config_sha256": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd",
+  "label2id": {
+    "FR": 0,
+    "NFR": 1
+  },
+  "id2label": {
+    "0": "FR",
+    "1": "NFR"
+  },
+  "max_length": 96,
+  "tokenizer_name": "BertTokenizer",
+  "model_artifact_hashes": {
+    "config.json": {
+      "size_bytes": 740,
+      "sha256": "a9f88fd4800891c6c550e4a783a04c4e5d201a2b62bc9336b6a45323514335bd"
+    },
+    "model.safetensors": {
+      "size_bytes": 267832560,
+      "sha256": "99a672da38ce109817b45c876a461b7927c21b04fa33e8e29ce8a64d20987851"
+    },
+    "tokenizer.json": {
+      "size_bytes": 711493,
+      "sha256": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9"
+    },
+    "tokenizer_config.json": {
+      "size_bytes": 351,
+      "sha256": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+    }
+  },
+  "training_source_checks": {
+    "deep_learning_research/scripts/05_distilbert_baseline.py": {
+      "sha256": "c3ce6cb4932cf7f9788ef63ff575d31153503087b00ad66dae12db87642afe49",
+      "declared_sequence_lengths": [
+        96
+      ],
+      "has_expected_96": true
+    },
+    "deep_learning_research/scripts/18_freeze_final_model.py": {
+      "sha256": "fabf2bf8393358e2b79c279efcdf46d41797b87f281dfb53dd80ee41855dfedd",
+      "declared_sequence_lengths": [
+        96
+      ],
+      "has_expected_96": true
+    },
+    "final_model/scripts/00_verify_final_model.py": {
+      "sha256": "fcde6d33f2ec2938840b9fef09b72a8e1034284c79cba18f06e91f7e74171f00",
+      "declared_sequence_lengths": [
+        96
+      ],
+      "has_expected_96": true
+    }
+  },
+  "tokenization_statistics": {
+    "baseline": {
+      "records": 368,
+      "truncated_at_96": 0,
+      "max_full_tokens": 93,
+      "mean_full_tokens": 23.195652173913043
+    },
+    "sensitivity": {
+      "records": 366,
+      "truncated_at_96": 0,
+      "max_full_tokens": 93
+    }
+  },
+  "normalized_duplicate_text_occurrences": 0,
+  "provisional_excluded_ids": [
+    "RQP0080402",
+    "RQP0100496"
+  ],
+  "unresolved_blockers": [
+    "Independent semantic assessment unavailable.",
+    "Top-five neighbor retrieval does not establish complete D1-D2 independence.",
+    "Original requirement labels have not received independent validation.",
+    "Historical model-checkpoint training identity has not been independently verified.",
+    "A separate evaluation-authorization decision has not been recorded."
+  ],
+  "human_semantic_verified": false,
+  "historical_checkpoint_identity_verified": false,
+  "semantic_independence_verified": false,
+  "external_test_approved": false,
+  "classifier_inference_allowed": false,
+  "classifier_inference_performed": false,
+  "classifier_training_performed": false,
+  "screening_population_modified": false,
+  "status": "TECHNICAL_PREFLIGHT_PASSED_EVALUATION_NOT_APPROVED",
+  "tokenization_csv_sha256": "e8d6b697aff1a284fe793a7d2547c283271a561756f55a4b6336532ef7506876"
+}

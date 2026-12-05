@@ -1,0 +1,46 @@
+{
+  "script": "53_d1_blinded_human_review_preparation",
+  "created_at_utc": "2026-12-05T00:05:55.922320+00:00",
+  "random_seed": 42,
+  "reviewed_items_planned": 64,
+  "planned_reviewers": 2,
+  "reviewer_order_randomized": true,
+  "source_disagreement_packet_sha256": "b8db3afecbf57db60b350a8a2e650e2dadf0b3958d295c09e7a18f8882e4f80f",
+  "source_ai_review_sha256": "d1fe589e5b9da017fd4f3758470bee9ad39834e573cc0257c5cba2aec04709df",
+  "outputs_sha256": {
+    "53_d1_blinded_reviewer_A.csv": "6cd6a36725b232cc6c50818954fdb6de29420e26f4763720c1e1428e7c3ea2c2",
+    "53_d1_blinded_reviewer_B.csv": "00350f4235ba9c3eeb4dc5378c84e34855d15a4a0fa131acf4a9cc2ae4e10e73",
+    "53_d1_restricted_review_key.csv": "e089b4e9dc0853241ad39d5dba274fa811ea21847eeb745007ca286051cdf1f6",
+    "53_d1_review_codebook_v1.json": "e6a85943bd7c0ef0a9dccdba141c8fa9a2111424cbaeb7a7a194dcb064aa5404"
+  },
+  "reviewer_blinded_fields": [
+    "confidence",
+    "error_category",
+    "error_direction",
+    "label_review_decision",
+    "predicted_label",
+    "probability_fr",
+    "probability_nfr",
+    "proposed_binary_label",
+    "requirement_id",
+    "review_explanation"
+  ],
+  "key_storage": "Restricted local research file; do not share with blinded reviewers.",
+  "review_population": "MODEL_LABEL_DISAGREEMENTS_ONLY",
+  "human_review_performed": false,
+  "human_adjudication_performed": false,
+  "population_label_quality_estimated": false,
+  "model_predictions_modified": false,
+  "original_labels_modified": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "external_test_approved": false,
+  "limitations": [
+    "Disagreement-only sampling is selection-biased.",
+    "The other 304 model-label agreements were not reviewed.",
+    "Review cannot validate whole-population accuracy.",
+    "Reviewer labels are not yet collected.",
+    "FR/NFR taxonomy must be agreed before annotation.",
+    "The restricted key retains original labels and prediction information."
+  ]
+}

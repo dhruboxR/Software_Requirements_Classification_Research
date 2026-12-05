@@ -1,0 +1,32 @@
+SCRIPT 43: BATCH 03 SEMANTIC ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIPS
+{
+  "SAME_REQUIREMENT": 0,
+  "RELATED_MATERIAL_DIFFERENCE": 13,
+  "RELATED_DISTINCT_REQUIREMENT": 25,
+  "UNRELATED": 22,
+  "UNCERTAIN": 0
+}
+
+CLASS-LEVEL SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT      2
+            FR                    UNRELATED     10
+           NFR RELATED_DISTINCT_REQUIREMENT     23
+           NFR  RELATED_MATERIAL_DIFFERENCE     13
+           NFR                    UNRELATED     12
+
+CANDIDATE-LEVEL RISK
+{
+  "UNRELATED": 1,
+  "RELATED_DISTINCT_REQUIREMENT": 7,
+  "RELATED_MATERIAL_DIFFERENCE": 7
+}
+
+Human validation: NOT PERFORMED
+Batch 04: PENDING
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

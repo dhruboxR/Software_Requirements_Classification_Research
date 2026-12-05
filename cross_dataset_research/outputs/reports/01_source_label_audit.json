@@ -1,0 +1,24 @@
+{
+  "study": "cross_dataset_research",
+  "script": "01_source_label_audit",
+  "input_file": "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv",
+  "input_sha256": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+  "total_records": 8854,
+  "source_counts": {
+    "D1": 979,
+    "D2": 4993,
+    "D3": 1292,
+    "D4": 1520,
+    "D5": 70
+  },
+  "mapping_policy": "No labels have been approved for binary FR/NFR mapping by this audit.",
+  "previous_research_reference_files": [
+    "dataset_exploration/outputs/reports/25_label_taxonomy_audit.txt",
+    "dataset_exploration/outputs/reports/26_source_label_verification.txt",
+    "dataset_exploration/outputs/tables/18_d3_label_mapping.csv",
+    "dataset_exploration/outputs/tables/16_d4_label_transformation_matrix.csv"
+  ],
+  "source_provenance_verified": false,
+  "external_evaluation_approved": false,
+  "model_inference_performed": false
+}

@@ -1,0 +1,60 @@
+SCRIPT 36: DISTILBERT PREPROCESSING VERIFICATION
+========================================================================
+
+EVIDENCE GATES
+                                 gate status                                                                            detail
+              Training maximum length   PASS                                                                     MAX_LENGTH=96
+              Freezing maximum length   PASS                                                                     MAX_LENGTH=96
+    Final verification maximum length   PASS                                                            EXPECTED_MAX_LENGTH=96
+           Original input text column   PASS                                  TEXT_COL=Requirement Text (Original Requirement)
+               Original training seed   PASS                                                                           SEED=42
+       Original pretrained model name   PASS                                     MODEL_NAME=distilbert/distilbert-base-uncased
+              Checkpoint architecture   PASS                                           ['DistilBertForSequenceClassification']
+      Checkpoint FR/NFR label mapping   PASS                                                               {'FR': 0, 'NFR': 1}
+ Checkpoint unchanged since Script 34   PASS                                                         4 artifact hashes matched
+Training tokenization source evidence   PASS                    Look for truncation=True, max_length=MAX_LENGTH, padding=False
+        Batch-padding source evidence   PASS Collation or batch-padding statements found; execution path requires confirmation
+Tokenizer supports 96-token sequences   PASS                                              Saved tokenizer model_max_length=512
+
+TRAINING SOURCE EVIDENCE
+ line        category                                                    evidence
+   26 batch_collation                                    DataCollatorWithPadding,
+   55 text_processing        TEXT_COL = "Requirement Text (Original Requirement)"
+   61    tokenization                                             MAX_LENGTH = 96
+   74   label_mapping                             LABEL_MAP = {"FR": 0, "NFR": 1}
+  180 text_processing                                                   TEXT_COL,
+  214 text_processing                assert df[TEXT_COL].str.strip().ne("").all()
+  233    model_export                  tokenizer = AutoTokenizer.from_pretrained(
+  238    model_export model = AutoModelForSequenceClassification.from_pretrained(
+  241   label_mapping                               id2label={0: "FR", 1: "NFR"},
+  242   label_mapping                                         label2id=LABEL_MAP,
+  262   label_mapping                                                   LABEL_MAP
+  265    tokenization                                 self.encodings = tokenizer(
+  266 text_processing                                   frame[TEXT_COL].tolist(),
+  267    tokenization                                            truncation=True,
+  268    tokenization                                      max_length=MAX_LENGTH,
+  269    tokenization                                              padding=False,
+  287 batch_collation                         collator = DataCollatorWithPadding(
+  289    tokenization                                               padding=True,
+  296 batch_collation                                  train_loader = DataLoader(
+  300 batch_collation                                        collate_fn=collator,
+  305 batch_collation                                    val_loader = DataLoader(
+  309 batch_collation                                        collate_fn=collator,
+  455    model_export                                      model.save_pretrained(
+  460    model_export                                  tokenizer.save_pretrained(
+  482    model_export model = AutoModelForSequenceClassification.from_pretrained(
+
+UNRESOLVED GATES
+
+METHODOLOGICAL LIMITATIONS
+Static source inspection does not prove which script version executed in the historical run.
+Checkpoint historical identity remains independently unverified.
+Batch collator and all preprocessing code paths have not been dynamically reproduced.
+Any additional requirement-text cleaning must be checked against original training code.
+Full D1-D2 semantic independence is not verified.
+361 retained D1 records lack pair-level review.
+External evaluation remains unapproved.
+
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

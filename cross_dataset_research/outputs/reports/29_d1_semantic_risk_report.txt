@@ -1,0 +1,42 @@
+SCRIPT 29: CANDIDATE SEMANTIC RISK
+========================================================================
+
+CANDIDATE-LEVEL COUNTS
+{
+  "RELATED_MATERIAL_DIFFERENCE": 50,
+  "RELATED_DISTINCT_REQUIREMENT": 11,
+  "SAME_REQUIREMENT": 47,
+  "UNRELATED": 7
+}
+
+FROZEN SPLIT EVIDENCE
+frozen_split  unique_equivalent_d1_candidates
+       train                               31
+  validation                                7
+        test                                9
+
+POLICY SENSITIVITY
+                                 policy  starting  excluded  retained  unreviewed_retained  external_test_approved
+                  P1_EXCLUDE_EQUIVALENT       476        47       429                  361                   False
+      P2_EXCLUDE_EQUIVALENT_OR_MATERIAL       476        97       379                  361                   False
+                 P3_EXCLUDE_ALL_RELATED       476       108       368                  361                   False
+P1_SENSITIVITY_AMBIGUOUS_NOT_EQUIVALENT       476        46       430                  361                   False
+
+CLASS BALANCE
+                                 policy label  starting  excluded  retained
+                  P1_EXCLUDE_EQUIVALENT    FR       188        12       176
+                  P1_EXCLUDE_EQUIVALENT   NFR       288        35       253
+      P2_EXCLUDE_EQUIVALENT_OR_MATERIAL    FR       188        32       156
+      P2_EXCLUDE_EQUIVALENT_OR_MATERIAL   NFR       288        65       223
+                 P3_EXCLUDE_ALL_RELATED    FR       188        40       148
+                 P3_EXCLUDE_ALL_RELATED   NFR       288        68       220
+P1_SENSITIVITY_AMBIGUOUS_NOT_EQUIVALENT    FR       188        12       176
+P1_SENSITIVITY_AMBIGUOUS_NOT_EQUIVALENT   NFR       288        34       254
+
+LIMITATIONS
+Semantic relationships are provisional AI assessments.
+Only retrieved D2 neighbors were assessed.
+Unreviewed records remain in every policy scenario.
+Additional semantic overlaps may remain undetected.
+The portability equivalence is ambiguous.
+No final evaluation set has been approved.

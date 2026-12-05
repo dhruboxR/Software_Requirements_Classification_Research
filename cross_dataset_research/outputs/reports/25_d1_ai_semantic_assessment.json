@@ -1,0 +1,31 @@
+{
+  "script": "25_d1_embedding_semantic_assessment",
+  "input_sha256": "d166e8818d8a62ece17450b2e30ccc2f9365eae42b85552c5bfa11a19b8fa3a2",
+  "assessment_type": "single_ai_assessor",
+  "assessor_model": "GPT-6",
+  "reviewed_pairs": 61,
+  "assessment_counts": {
+    "RELATED_MATERIAL_DIFFERENCE": 26,
+    "RELATED_DISTINCT_REQUIREMENT": 8,
+    "SAME_REQUIREMENT": 24,
+    "UNRELATED": 3
+  },
+  "review_scope": "closest_embedding_neighbor_only",
+  "independent_human_review": false,
+  "human_adjudication": false,
+  "inter_reviewer_agreement_applicable": false,
+  "semantic_ground_truth_verified": false,
+  "independence_verified": false,
+  "automatic_exclusions": 0,
+  "external_evaluation_approved": false,
+  "classifier_training": false,
+  "classifier_inference": false,
+  "limitations": [
+    "Single AI-assisted semantic assessment.",
+    "Assessment is not fully blinded.",
+    "Only the closest D2 neighbor was assessed.",
+    "Other D2 neighbors may also overlap.",
+    "These counts are not population prevalence estimates.",
+    "No external test set has been approved."
+  ]
+}

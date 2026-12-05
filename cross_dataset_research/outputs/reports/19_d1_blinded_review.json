@@ -1,0 +1,29 @@
+{
+  "script": "19_d1_blinded_review",
+  "input_sha256": "068d4677a26525315afe0195b850a596aeb8b552a6777b51c2f7b98c35bb933a",
+  "seed": 42,
+  "pairs": 54,
+  "reviewers": 2,
+  "valid_decisions": [
+    "SAME_REQUIREMENT",
+    "RELATED_MATERIAL_DIFFERENCE",
+    "RELATED_DISTINCT_REQUIREMENT",
+    "UNRELATED",
+    "UNCERTAIN"
+  ],
+  "blind_fields": [
+    "similarity",
+    "proposed_binary_label",
+    "source_requirement_ids",
+    "frozen_partition",
+    "sample_group",
+    "model_predictions"
+  ],
+  "mapping_file": "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_private_review_mapping.csv",
+  "reviewer_files": {
+    "reviewer_1": "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_reviewer_1_blind.csv",
+    "reviewer_2": "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/human_review/19_reviewer_2_blind.csv"
+  },
+  "review_completed": false,
+  "evaluation_approved": false
+}

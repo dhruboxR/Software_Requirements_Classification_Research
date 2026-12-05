@@ -1,0 +1,22 @@
+{
+  "script": "20_d1_ai_semantic_assessment",
+  "input_sha256": "068d4677a26525315afe0195b850a596aeb8b552a6777b51c2f7b98c35bb933a",
+  "assessment_source": "GPT-6",
+  "assessment_type": "single_ai_assessor",
+  "pairs": 54,
+  "decisions": {
+    "SAME_REQUIREMENT": 22,
+    "RELATED_MATERIAL_DIFFERENCE": 16,
+    "UNRELATED": 11,
+    "RELATED_DISTINCT_REQUIREMENT": 5
+  },
+  "independent_human_assessments": 0,
+  "inter_reviewer_agreement_applicable": false,
+  "human_adjudication_completed": false,
+  "assessed_scope": "closest D2 pair per D1 candidate",
+  "semantic_ground_truth_verified": false,
+  "automatic_exclusions": 0,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}

@@ -1,0 +1,29 @@
+{
+  "script": "10_d1_promise_taxonomy_verification",
+  "input_sha256": {
+    "combined": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "original_promise_reference": "1fb2ec9c5cd23842e18ff78b704a8218f18b6d2bb2334fa82afd6c20b901582b",
+    "historical_matches": "f603b4170f2cc3912e15129ead1aeb5bebb0aed749a6fe5da01fbafdc3100360",
+    "frozen_d2": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4"
+  },
+  "results": {
+    "d1_records": 979,
+    "original_promise_records": 969,
+    "matched_to_promise": 946,
+    "unmatched_to_promise": 33,
+    "historical_matches_reproduced": true,
+    "original_label_agreements": 937,
+    "original_label_disagreements": 9,
+    "multiple_original_label_records": 0,
+    "raw_d2_overlap_records": 138,
+    "frozen_train_overlap": 85,
+    "frozen_validation_overlap": 21,
+    "frozen_test_overlap": 23,
+    "source_project_identity_verified": false,
+    "fr_nfr_mapping_approved": false,
+    "external_evaluation_approved": false,
+    "semantic_independence_verified": false,
+    "training_performed": false,
+    "inference_performed": false
+  }
+}

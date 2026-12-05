@@ -1,0 +1,32 @@
+SCRIPT 32: D1 EXTERNAL PROTOCOL FREEZE
+========================================================================
+
+PROTOCOL: D1_EXTERNAL_PROTOCOL_V1
+STATUS: SCREENING_EVIDENCE_FROZEN
+
+Starting pool: 476
+P3 excluded: 108
+P3 retained: 368
+Retained FR: 148
+Retained NFR: 220
+Semantically unreviewed: 361
+Reviewed with no related neighbor identified: 7
+
+PROVENANCE
+All six reconciliation gates passed.
+Recorded provenance issues: 0
+
+LIMITATIONS
+361 retained candidates lack semantic pair review
+Full D1-D2 semantic independence is not verified
+Original project provenance recovery is incomplete
+PROMISE category mapping is not independent binary-label ground truth
+One provisional portability equivalence exists
+No independent human semantic adjudication
+Model checkpoint identity must be verified before eventual inference
+
+External test set: NOT APPROVED
+Classifier inference: NOT ALLOWED
+Classifier training: NO
+
+Manifest SHA256: 658638e038788b14a9857c511b9457872429826959ef5d5b20fd89fcdcd704c8

@@ -1,0 +1,45 @@
+D1 CONTAMINATION POLICY SENSITIVITY AUDIT
+========================================================================
+
+POLICY SUMMARY
+                          policy  starting_records  diagnostic_exclusions  diagnostic_retained  retained_percent  unreviewed_records_retained  external_test_approved
+                A_LEXICAL_GE_075               476                     14                  462           97.0588                          422                   False
+                       B_AI_SAME               476                     22                  454           95.3782                          422                   False
+           C_AI_SAME_OR_MATERIAL               476                     38                  438           92.0168                          422                   False
+            D_LEXICAL_OR_AI_SAME               476                     26                  450           94.5378                          422                   False
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL               476                     38                  438           92.0168                          422                   False
+
+PROPOSED CLASS BALANCE
+                          policy proposed_label  starting_records  diagnostic_exclusions  diagnostic_retained
+                A_LEXICAL_GE_075             FR               188                      3                  185
+                A_LEXICAL_GE_075            NFR               288                     11                  277
+                       B_AI_SAME             FR               188                      4                  184
+                       B_AI_SAME            NFR               288                     18                  270
+           C_AI_SAME_OR_MATERIAL             FR               188                     13                  175
+           C_AI_SAME_OR_MATERIAL            NFR               288                     25                  263
+            D_LEXICAL_OR_AI_SAME             FR               188                      6                  182
+            D_LEXICAL_OR_AI_SAME            NFR               288                     20                  268
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL             FR               188                     13                  175
+E_LEXICAL_OR_AI_SAME_OR_MATERIAL            NFR               288                     25                  263
+
+REVIEW COVERAGE
+         sample_group                review_status  records
+       FLAGGED_GE_075  RELATED_MATERIAL_DIFFERENCE        4
+       FLAGGED_GE_075             SAME_REQUIREMENT       10
+SUBTHRESHOLD_NEAR_075  RELATED_MATERIAL_DIFFERENCE        9
+SUBTHRESHOLD_NEAR_075             SAME_REQUIREMENT       11
+  SUBTHRESHOLD_RANDOM RELATED_DISTINCT_REQUIREMENT        5
+  SUBTHRESHOLD_RANDOM  RELATED_MATERIAL_DIFFERENCE        3
+  SUBTHRESHOLD_RANDOM             SAME_REQUIREMENT        1
+  SUBTHRESHOLD_RANDOM                    UNRELATED       11
+          NOT_SAMPLED                 NOT_REVIEWED      422
+
+LIMITATIONS
+AI assessments are not human ground truth.
+Only closest D2 pairs were semantically reviewed.
+Unreviewed candidates remain in some scenarios.
+Related requirements may share source provenance.
+Policy results are sensitivity counts, not test sets.
+No model predictions were examined.
+
+External evaluation remains unapproved.

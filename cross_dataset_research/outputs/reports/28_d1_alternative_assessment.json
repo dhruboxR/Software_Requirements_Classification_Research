@@ -1,0 +1,31 @@
+{
+  "script": "28_d1_alternative_neighbor_assessment",
+  "inputs_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/27_d1_alternative_neighbor_review.csv": "68cf37dd42ace1250787c6fc2b726b5069023b0428f443b0b1bcb1a26c8fd0a0",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_combined_reviewed_pairs.csv": "143ecca5c7cbc9b1af677906396fb243c873a47dbec17e5d93ac209e879f7e30",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4"
+  },
+  "alternative_pairs": 76,
+  "unique_candidates_reviewed": 27,
+  "assessment_counts": {
+    "UNRELATED": 27,
+    "RELATED_DISTINCT_REQUIREMENT": 33,
+    "RELATED_MATERIAL_DIFFERENCE": 15,
+    "SAME_REQUIREMENT": 1
+  },
+  "primary_equivalent_candidates": 46,
+  "new_equivalent_candidates": 1,
+  "combined_equivalent_candidates": 47,
+  "new_equivalent_ids": [
+    "RQP0460965"
+  ],
+  "review_scope": "TFIDF neighbors 2-3 and embedding neighbors 2-5",
+  "assessor": "single AI-assisted assessment",
+  "human_verification": false,
+  "all_d2_neighbors_reviewed": false,
+  "semantic_ground_truth_verified": false,
+  "automatic_exclusions": 0,
+  "external_test_approved": false,
+  "classifier_training": false,
+  "classifier_inference": false
+}

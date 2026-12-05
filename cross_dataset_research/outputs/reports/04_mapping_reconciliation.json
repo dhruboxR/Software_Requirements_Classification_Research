@@ -1,0 +1,45 @@
+{
+  "script": "04_mapping_provenance_reconciliation",
+  "input_sha256": {
+    "D3": {
+      "comparison": "4c3e3cd29d0f5cbf69b0e0fda813ddfd68a46457334ad240a1e65cc2b9940b56",
+      "mapping": "ef53b625f22d673b18e03abbc6f7a03877abbbef4a414abca2b3578a982a311b",
+      "unmatched": "2790b791c71f743c5da8a58d16bdfc348c1c4d3f2ff30024e04425de6d834efd"
+    },
+    "D4": {
+      "comparison": "c642dfb45045180b2eca60f7dd9da2875106671eab91e35b6498b767588c87ae",
+      "mapping": "9c7e64bd586fbed8fb31dde2ec170094072bfbe35cb8202accc75139e556538a"
+    }
+  },
+  "reconciliation_results": [
+    {
+      "source": "D3",
+      "original_records": 1292,
+      "mapped_records": 1267,
+      "unaccounted_records": 25,
+      "expected_mapped_records": 1267,
+      "historical_mapping_reproduced": true,
+      "unmatched_file_agrees": true,
+      "reconciliation_passed": true,
+      "remaining_issue": "Original source labels unavailable for unmatched records"
+    },
+    {
+      "source": "D4",
+      "original_records": 1520,
+      "mapped_records": 1518,
+      "unaccounted_records": 2,
+      "expected_mapped_records": 1518,
+      "multiple_source_label_records": 2,
+      "invalid_source_label_records": 0,
+      "historical_mapping_reproduced": true,
+      "reconciliation_passed": true,
+      "remaining_issue": "Multiple source labels require an explicit annotation policy"
+    }
+  ],
+  "historical_mapping_reconciled": true,
+  "original_annotations_fully_verified": false,
+  "fr_nfr_mapping_approved": false,
+  "external_evaluation_approved": false,
+  "model_training_performed": false,
+  "model_inference_performed": false
+}

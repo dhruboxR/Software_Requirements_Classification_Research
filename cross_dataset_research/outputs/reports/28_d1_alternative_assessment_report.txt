@@ -1,0 +1,22 @@
+SCRIPT 28: ALTERNATIVE-NEIGHBOR ASSESSMENT
+========================================================================
+
+retrieval_method          new_ai_relationship  pairs
+       EMBEDDING RELATED_DISTINCT_REQUIREMENT     23
+       EMBEDDING  RELATED_MATERIAL_DIFFERENCE     11
+       EMBEDDING             SAME_REQUIREMENT      1
+       EMBEDDING                    UNRELATED      9
+           TFIDF RELATED_DISTINCT_REQUIREMENT     10
+           TFIDF  RELATED_MATERIAL_DIFFERENCE      4
+           TFIDF                    UNRELATED     18
+
+NEW EQUIVALENT MATCHES
+candidate_id  neighbor_rank d2_reference_id frozen_d2_splits                                                                                               new_ai_explanation
+  RQP0460965              5      RQP0483399            train Both express general ability to run on different operating platforms; portability interpretation is provisional.
+
+Original equivalent candidates: 46
+New equivalent candidates: 1
+Combined equivalent candidates: 47
+
+AI-assisted judgments are provisional.
+External evaluation remains unapproved.

@@ -1,0 +1,31 @@
+SCRIPT 39: PRIMARY-NEIGHBOR AI ASSESSMENT
+========================================================================
+
+OVERALL RELATIONSHIPS
+{
+  "RELATED_MATERIAL_DIFFERENCE": 17,
+  "UNRELATED": 19,
+  "RELATED_DISTINCT_REQUIREMENT": 24
+}
+
+CLASS-LEVEL SUMMARY
+proposed_label     ai_semantic_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT     11
+            FR  RELATED_MATERIAL_DIFFERENCE      3
+            FR                    UNRELATED     10
+           NFR RELATED_DISTINCT_REQUIREMENT     13
+           NFR  RELATED_MATERIAL_DIFFERENCE     14
+           NFR                    UNRELATED      9
+
+LIMITATIONS
+One retrieved D2 neighbor assessed per sampled D1.
+Ranks 2-5 remain unassessed.
+Retrieval may miss semantically equivalent pairs.
+AI judgments are provisional and not human-verified.
+No population-level contamination estimate is justified.
+No exclusion or test eligibility decisions made.
+
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

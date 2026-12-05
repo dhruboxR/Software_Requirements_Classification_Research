@@ -1,0 +1,59 @@
+SCRIPT 42: BATCH 02 AI SEMANTIC ASSESSMENT
+========================================================================
+
+PAIR RELATIONSHIPS
+{
+  "RELATED_DISTINCT_REQUIREMENT": 18,
+  "UNRELATED": 24,
+  "RELATED_MATERIAL_DIFFERENCE": 15,
+  "SAME_REQUIREMENT": 3
+}
+
+CLASS SUMMARY
+proposed_label          new_ai_relationship  pairs
+            FR RELATED_DISTINCT_REQUIREMENT     13
+            FR  RELATED_MATERIAL_DIFFERENCE     10
+            FR                    UNRELATED     21
+           NFR RELATED_DISTINCT_REQUIREMENT      5
+           NFR  RELATED_MATERIAL_DIFFERENCE      5
+           NFR             SAME_REQUIREMENT      3
+           NFR                    UNRELATED      3
+
+CANDIDATE RISK SUMMARY
+{
+  "RELATED_DISTINCT_REQUIREMENT": 7,
+  "RELATED_MATERIAL_DIFFERENCE": 5,
+  "SAME_REQUIREMENT": 1,
+  "UNRELATED": 2
+}
+
+PROVISIONAL EQUIVALENT PAIRS
+[
+  {
+    "candidate_id": "RQP0100496",
+    "reference_id": "RQP0482072",
+    "neighbor_rank": 2,
+    "reference_frozen_splits": "test",
+    "provisional": true
+  },
+  {
+    "candidate_id": "RQP0100496",
+    "reference_id": "RQP0494672",
+    "neighbor_rank": 4,
+    "reference_frozen_splits": "train",
+    "provisional": true
+  },
+  {
+    "candidate_id": "RQP0100496",
+    "reference_id": "RQP0481428",
+    "neighbor_rank": 5,
+    "reference_frozen_splits": "train",
+    "provisional": true
+  }
+]
+
+Human verification: NOT PERFORMED
+Remaining review batches: 03 and 04
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

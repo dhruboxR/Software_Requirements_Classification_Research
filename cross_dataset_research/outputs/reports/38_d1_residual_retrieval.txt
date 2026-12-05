@@ -1,0 +1,31 @@
+SCRIPT 38: RESIDUAL EMBEDDING RETRIEVAL
+========================================================================
+
+RETRIEVAL SUMMARY
+group  candidates  mean_top1_similarity  median_top1_similarity  top1_ge_065  top1_ge_075  top1_ge_085
+  ALL          60              0.549071                0.551649           16            0            0
+   FR          24              0.515769                0.499808            4            0            0
+  NFR          36              0.571273                0.563075           12            0            0
+
+MODEL
+sentence-transformers/all-MiniLM-L6-v2
+Revision: NOT PINNED
+Device: cuda
+Embedding dimension: 384
+
+WORKLOAD
+Sampled candidates: 60
+Reference D2 records: 4993
+Retrieved neighbor pairs: 300
+Primary review pairs: 60
+
+LIMITATIONS
+Model revision is not pinned.
+GPU and library differences may affect scores.
+Only top-five embedding neighbors are retrieved.
+Low similarity does not prove independence.
+No semantic annotation has been performed.
+No external classifier predictions were made.
+
+External evaluation: NOT APPROVED
+Classifier inference: NO

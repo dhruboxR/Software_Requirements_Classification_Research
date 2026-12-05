@@ -1,0 +1,49 @@
+SCRIPT 23: EMBEDDING SEMANTIC OVERLAP AUDIT
+========================================================================
+
+THRESHOLD DIAGNOSTICS
+proposed_label  threshold  records  at_or_above  below
+           ALL       0.65      422          145    277
+           ALL       0.75      422           41    381
+           ALL       0.85      422            4    418
+           ALL       0.95      422            0    422
+            FR       0.65      165           47    118
+            FR       0.75      165           13    152
+            FR       0.85      165            1    164
+            FR       0.95      165            0    165
+           NFR       0.65      257           98    159
+           NFR       0.75      257           28    229
+           NFR       0.85      257            3    254
+           NFR       0.95      257            0    257
+
+TOP 20 CANDIDATES BY MAXIMUM SIMILARITY
+candidate_id proposed_label  max_embedding_similarity closest_d2_id closest_d2_frozen_splits  semantic_equivalence_verified  external_test_approved
+  RQP0290702            NFR                  0.886640    RQP0481984                     test                          False                   False
+  RQP0450954            NFR                  0.876428    RQP0482005                    train                          False                   False
+  RQP0240675            NFR                  0.873470    RQP0494024                    train                          False                   False
+  RQP0380796             FR                  0.852192    RQP0494372                    train                          False                   False
+  RQP0460958            NFR                  0.848130    RQP0483319                    train                          False                   False
+  RQP0080408            NFR                  0.844620    RQP0494870               validation                          False                   False
+  RQP0320745             FR                  0.831692    RQP0494229                    train                          False                   False
+  RQP0320741            NFR                  0.823702    RQP0495123                    train                          False                   False
+  RQP0320746             FR                  0.822710    RQP0495708                    train                          False                   False
+  RQP0460961            NFR                  0.821861    RQP0481394                     test                          False                   False
+  RQP0280698            NFR                  0.821560    RQP0482779                    train                          False                   False
+  RQP0380798             FR                  0.821041    RQP0495333                    train                          False                   False
+  RQP0380793             FR                  0.817347    RQP0494369               validation                          False                   False
+  RQP0300707             FR                  0.813341    RQP0495443                    train                          False                   False
+  RQP0070354            NFR                  0.811069    RQP0482347                    train                          False                   False
+  RQP0380786            NFR                  0.810588    RQP0494685                    train                          False                   False
+  RQP0240678            NFR                  0.808264    RQP0494028                     test                          False                   False
+  RQP0380792             FR                  0.806588    RQP0481961                    train                          False                   False
+  RQP0300716            NFR                  0.801474    RQP0482876                    train                          False                   False
+  RQP0310721            NFR                  0.799347    RQP0483253               validation                          False                   False
+
+LIMITATIONS
+Pretrained embeddings are retrieval features.
+Embedding scores are not calibrated probabilities.
+Low scores do not prove semantic independence.
+High scores do not establish semantic equivalence.
+Model revision must be pinned for final reproduction.
+Only the top five neighbors are exported.
+No external evaluation has been approved.

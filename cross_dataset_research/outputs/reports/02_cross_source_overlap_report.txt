@@ -1,0 +1,31 @@
+CROSS-DATASET RESEARCH
+SCRIPT 02: CROSS-SOURCE OVERLAP AUDIT
+========================================================================
+
+EXTERNAL SOURCE SUMMARY
+source  records  unique_normalized_texts  extra_duplicate_occurrences  exact_overlap_raw_d2  normalized_overlap_raw_d2  exact_overlap_frozen_d2  normalized_overlap_frozen_d2  overlap_frozen_train  overlap_frozen_validation  overlap_frozen_test  overlap_other_external_sources  no_normalized_overlap_raw_d2
+    D1      979                      966                           13                   128                        138                      119                           129                    85                         21                   23                              55                           841
+    D3     1292                     1282                           10                     0                          1                        0                             1                     0                          0                    1                               0                          1291
+    D4     1520                     1102                          418                     0                          0                        0                             0                     0                          0                    0                               0                          1520
+    D5       70                       70                            0                    15                         16                       12                            13                     8                          1                    4                              48                            54
+
+PAIRWISE UNIQUE-TEXT OVERLAP
+source_a source_b  shared_unique_normalized_texts  source_a_unique_texts  source_b_unique_texts
+      D1       D2                             134                    966                   4961
+      D1       D3                               0                    966                   1282
+      D1       D4                               0                    966                   1102
+      D1       D5                              48                    966                     70
+      D2       D3                               1                   4961                   1282
+      D2       D4                               0                   4961                   1102
+      D2       D5                              16                   4961                     70
+      D3       D4                               0                   1282                   1102
+      D3       D5                               0                   1282                     70
+      D4       D5                               0                   1102                     70
+
+LIMITATIONS
+- Normalized equality does not detect all paraphrases.
+- Matches are record-level unless marked unique-text.
+- External source project identity is unverified.
+- Source-label harmonization has not been approved.
+- No external test set has been approved.
+- No model inference or training was performed.

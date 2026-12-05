@@ -1,0 +1,61 @@
+SCRIPT 45: RESIDUAL SEMANTIC OVERLAP
+========================================================================
+
+REVIEW COVERAGE
+Reviewed D1 candidates: 60
+D2 neighbors per candidate: 5
+Total reviewed pairs: 300
+
+PAIR RELATIONSHIPS
+{
+  "SAME_REQUIREMENT": 4,
+  "UNCERTAIN": 0,
+  "RELATED_MATERIAL_DIFFERENCE": 74,
+  "RELATED_DISTINCT_REQUIREMENT": 130,
+  "UNRELATED": 92
+}
+
+CANDIDATE-LEVEL HIGHEST RISK
+{
+  "SAME_REQUIREMENT": 2,
+  "UNCERTAIN": 0,
+  "RELATED_MATERIAL_DIFFERENCE": 29,
+  "RELATED_DISTINCT_REQUIREMENT": 24,
+  "UNRELATED": 5
+}
+
+EQUIVALENCE DETECTION
+Equivalent pairs: 4
+Affected D1 candidates: 2
+Observed detection proportion: 3.3333%
+Stratified descriptive proportion: 3.3703%
+Descriptive pooled Wilson interval: [0.9189%, 11.3638%]
+
+CLASS-LEVEL RESULTS
+class  unreviewed_population  reviewed_candidates  detected_equivalent_candidates  observed_detection_fraction  wilson_lower_descriptive  wilson_upper_descriptive  independently_verified
+   FR                    142                   24                               0                     0.000000              1.387779e-17                  0.137976                   False
+  NFR                    219                   36                               2                     0.055556              1.536999e-02                  0.181447                   False
+
+PROVISIONAL EQUIVALENT PAIRS
+candidate_id reference_id  neighbor_rank reference_frozen_splits
+  RQP0080402   RQP0481392              2                   train
+  RQP0100496   RQP0482072              2                    test
+  RQP0100496   RQP0494672              4                   train
+  RQP0100496   RQP0481428              5                   train
+
+LIMITATIONS
+One AI assessor provided all semantic judgments.
+No independent human confirmation.
+Only the five highest-ranked embedding neighbors were assessed for each sampled candidate.
+Model revision was not pinned during retrieval.
+Semantic retrieval may miss equivalent records.
+Random sample was stratified by FR/NFR only.
+Project clustering was not accounted for.
+True contamination prevalence remains unknown.
+The frozen 368-row pool has not been changed.
+
+True population contamination: NOT ESTABLISHED
+Semantic independence: NOT VERIFIED
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

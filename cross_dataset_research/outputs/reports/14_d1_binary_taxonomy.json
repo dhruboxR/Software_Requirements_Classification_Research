@@ -1,0 +1,30 @@
+{
+  "script": "14_d1_binary_taxonomy_audit",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/11_d1_candidate_screening_flags.csv": "12a65519aad42cee11f1a4fa3f63c1fafbf8b67b6187affae7b6db57de48811d",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/12_d1_project_risk_flags.csv": "1b2ed78ac9201286940bb606e287977e90be53df447d26f2d55b90d8e1bc585b",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/13_d1_split_project_risk_flags.csv": "bf05385e3aa989c1efcbd1172fa570579bd47f42f08596a635b663c57eefcedc"
+  },
+  "taxonomy_references": [
+    "https://github.com/quality-attributes/datasets",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8535052/"
+  ],
+  "results": {
+    "original_d1_records": 979,
+    "preliminary_candidates": 787,
+    "candidates_without_detected_d2_project_overlap": 476,
+    "fr_nfr_category_convention_documented": true,
+    "individual_binary_annotations_verified": false,
+    "semantic_independence_verified": false,
+    "external_evaluation_approved": false,
+    "training_performed": false,
+    "inference_performed": false
+  },
+  "limitations": [
+    "PROMISE category codes have a documented binary interpretation.",
+    "Record-level labels are not independently adjudicated.",
+    "Project non-overlap is only a detected-risk criterion.",
+    "Near-duplicate and semantic overlap remain unaudited.",
+    "No external evaluation set is approved."
+  ]
+}

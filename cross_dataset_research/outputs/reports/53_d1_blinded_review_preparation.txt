@@ -1,0 +1,17 @@
+SCRIPT 53: BLINDED HUMAN REVIEW
+========================================================================
+
+Review items: 64
+Independent reviewers planned: 2
+Reviewer order: RANDOMIZED
+Reviewer input: requirement text only
+
+Reviewer A: /home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/53_d1_blinded_reviewer_A.csv
+Reviewer B: /home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/53_d1_blinded_reviewer_B.csv
+Restricted key: /home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/53_d1_restricted_review_key.csv
+Codebook: /home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/configs/53_d1_review_codebook_v1.json
+
+Human review: NOT YET PERFORMED
+Original labels: UNCHANGED
+Model predictions: UNCHANGED
+Dataset-wide label quality: NOT ESTIMATED

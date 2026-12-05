@@ -1,0 +1,18 @@
+{
+  "script": "27_d1_alternative_neighbor_audit",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/26_d1_combined_reviewed_pairs.csv": "143ecca5c7cbc9b1af677906396fb243c873a47dbec17e5d93ac209e879f7e30",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_top_similarity_neighbors.csv": "3f0d025df31353cb5bd65dc5fb3c3fe8f4eb27e76b6f9f43f84c02a9353e3b28",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/24_d1_review_top5_neighbors.csv": "e13a5b55fadb0d4d2d3ea8c94f63f6279dda8eedb3151d5f6546f6596223e33c",
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9"
+  },
+  "candidates": 27,
+  "alternative_pairs": 76,
+  "review_scope": "Ranks 2-3 for TF-IDF; ranks 2-5 for embeddings",
+  "scores_not_comparable_between_methods": true,
+  "assessment_completed": false,
+  "automatic_exclusions": 0,
+  "external_evaluation_approved": false,
+  "classifier_training": false,
+  "classifier_inference": false
+}

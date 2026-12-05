@@ -1,0 +1,85 @@
+CROSS-DATASET RESEARCH
+SCRIPT 05: D3 ORIGINAL TAXONOMY AUDIT
+========================================================================
+
+Total D3 records: 1292
+Reference matched: 1267
+Reference unmatched: 25
+Matched NSR records: 770
+
+ORIGINAL-TO-UNIFIED COMPOSITION
+combined_label     original_label_signature  records        diagnostic_category
+           AUD                     Auditing       38  SECURITY_RELATED_CATEGORY
+           AVA                 Availability       38           QUALITY_CATEGORY
+           CON              Confidentiality       65           QUALITY_CATEGORY
+           CON                    Integrity        1           QUALITY_CATEGORY
+           CON              confidentiality        1           QUALITY_CATEGORY
+           IMM                     Immunity       45 SOURCE_DEFINITION_REQUIRED
+           IMM           Immunity|Integrity        1       MULTI_LABEL_ORIGINAL
+           IND                   IntrusionD       41 SOURCE_DEFINITION_REQUIRED
+           IND                    Detection        1 SOURCE_DEFINITION_REQUIRED
+           INT                    Integrity       28           QUALITY_CATEGORY
+           INT           Immunity|Integrity        1       MULTI_LABEL_ORIGINAL
+           MAI              Maintainability       53           QUALITY_CATEGORY
+           MAI               Maintenability        2 SOURCE_DEFINITION_REQUIRED
+           MAI               Maintanability        1 SOURCE_DEFINITION_REQUIRED
+           NSR                Functionality      399        FUNCTIONAL_CATEGORY
+           NSR                  Performance      180           QUALITY_CATEGORY
+           NSR                    Usability      123           QUALITY_CATEGORY
+           NSR                  Portability       63           QUALITY_CATEGORY
+           NSR      Functionality|Usability        2       MULTI_LABEL_ORIGINAL
+           NSR Authentication|Functionality        1       MULTI_LABEL_ORIGINAL
+           NSR    Functionality|Performance        1       MULTI_LABEL_ORIGINAL
+           NSR                    usability        1           QUALITY_CATEGORY
+           SUR                Survivability       33 SOURCE_DEFINITION_REQUIRED
+           THE               Authentication       87  SECURITY_RELATED_CATEGORY
+           THE Authentication|Functionality        1       MULTI_LABEL_ORIGINAL
+           THE               Identification        1 SOURCE_DEFINITION_REQUIRED
+           THO                Authorisation       58  SECURITY_RELATED_CATEGORY
+           THO               Identification        1 SOURCE_DEFINITION_REQUIRED
+
+NSR REVIEW SUMMARY
+               review_reason  records  percentage_of_matched_nsr
+      NSR_FROM_FUNCTIONALITY      399                    51.8182
+   NSR_FROM_QUALITY_CATEGORY      367                    47.6623
+MULTIPLE_ORIGINAL_CATEGORIES        4                     0.5195
+
+ALL REVIEW CATEGORIES
+unified_label                review_reason  records
+          AUD       SOURCE_TAXONOMY_REVIEW       38
+          AVA       SOURCE_TAXONOMY_REVIEW       38
+          AVA ORIGINAL_REFERENCE_UNMATCHED        1
+          CON       SOURCE_TAXONOMY_REVIEW       67
+          IMM       SOURCE_TAXONOMY_REVIEW       45
+          IMM MULTIPLE_ORIGINAL_CATEGORIES        1
+          IMM ORIGINAL_REFERENCE_UNMATCHED        1
+          IND       SOURCE_TAXONOMY_REVIEW       42
+          IND ORIGINAL_REFERENCE_UNMATCHED        3
+          INT       SOURCE_TAXONOMY_REVIEW       28
+          INT ORIGINAL_REFERENCE_UNMATCHED        3
+          INT MULTIPLE_ORIGINAL_CATEGORIES        1
+          MAI       SOURCE_TAXONOMY_REVIEW       56
+          MAI ORIGINAL_REFERENCE_UNMATCHED        1
+          NSR       NSR_FROM_FUNCTIONALITY      399
+          NSR    NSR_FROM_QUALITY_CATEGORY      367
+          NSR ORIGINAL_REFERENCE_UNMATCHED       11
+          NSR MULTIPLE_ORIGINAL_CATEGORIES        4
+          SUR       SOURCE_TAXONOMY_REVIEW       33
+          THE       SOURCE_TAXONOMY_REVIEW       88
+          THE ORIGINAL_REFERENCE_UNMATCHED        4
+          THE MULTIPLE_ORIGINAL_CATEGORIES        1
+          THO       SOURCE_TAXONOMY_REVIEW       59
+          THO ORIGINAL_REFERENCE_UNMATCHED        1
+
+LIMITATIONS
+- Category names provide diagnostic evidence only.
+- Original taxonomy definitions are not verified.
+- NSR is not automatically equivalent to NFR.
+- Multi-label cases remain unapproved.
+- Unmatched records lack verified original labels.
+- No automatic binary relabeling was performed.
+- No training or inference was performed.
+
+NEXT STEP
+Verify original source category definitions and
+assess whether a defensible binary task exists.

@@ -1,0 +1,30 @@
+SCRIPT 25: AI-ASSISTED SEMANTIC ASSESSMENT
+========================================================================
+
+GROUP SUMMARY
+            sample_group     ai_semantic_relationship  records
+        EMBEDDING_GE_075 RELATED_DISTINCT_REQUIREMENT        3
+        EMBEDDING_GE_075  RELATED_MATERIAL_DIFFERENCE       15
+        EMBEDDING_GE_075             SAME_REQUIREMENT       23
+  EMBEDDING_NEAR_CONTROL RELATED_DISTINCT_REQUIREMENT        3
+  EMBEDDING_NEAR_CONTROL  RELATED_MATERIAL_DIFFERENCE        6
+  EMBEDDING_NEAR_CONTROL             SAME_REQUIREMENT        1
+EMBEDDING_RANDOM_CONTROL RELATED_DISTINCT_REQUIREMENT        2
+EMBEDDING_RANDOM_CONTROL  RELATED_MATERIAL_DIFFERENCE        5
+EMBEDDING_RANDOM_CONTROL                    UNRELATED        3
+
+OVERALL ASSESSMENT COUNTS
+{
+  "RELATED_MATERIAL_DIFFERENCE": 26,
+  "RELATED_DISTINCT_REQUIREMENT": 8,
+  "SAME_REQUIREMENT": 24,
+  "UNRELATED": 3
+}
+
+METHODOLOGICAL LIMITATIONS
+Single AI-assisted semantic assessment.
+Assessment is not fully blinded.
+Only the closest D2 neighbor was assessed.
+Other D2 neighbors may also overlap.
+These counts are not population prevalence estimates.
+No external test set has been approved.

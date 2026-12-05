@@ -1,0 +1,32 @@
+SCRIPT 20: AI-ASSISTED SEMANTIC ASSESSMENT
+========================================================================
+
+ASSESSMENT SUMMARY
+         sample_group     ai_semantic_relationship  records
+       FLAGGED_GE_075  RELATED_MATERIAL_DIFFERENCE        4
+       FLAGGED_GE_075             SAME_REQUIREMENT       10
+SUBTHRESHOLD_NEAR_075  RELATED_MATERIAL_DIFFERENCE        9
+SUBTHRESHOLD_NEAR_075             SAME_REQUIREMENT       11
+  SUBTHRESHOLD_RANDOM RELATED_DISTINCT_REQUIREMENT        5
+  SUBTHRESHOLD_RANDOM  RELATED_MATERIAL_DIFFERENCE        3
+  SUBTHRESHOLD_RANDOM             SAME_REQUIREMENT        1
+  SUBTHRESHOLD_RANDOM                    UNRELATED       11
+
+OVERALL COUNTS
+{
+  "SAME_REQUIREMENT": 22,
+  "RELATED_MATERIAL_DIFFERENCE": 16,
+  "UNRELATED": 11,
+  "RELATED_DISTINCT_REQUIREMENT": 5
+}
+
+METHODOLOGICAL LIMITATIONS
+- One AI assessor evaluated the requirement pairs.
+- No independent human reviewers participated.
+- Cohen's kappa is not applicable.
+- These are not independently verified ground truth.
+- Only the closest D2 neighbor was assessed.
+- Similarity and class fields were available in context.
+- No automatic evaluation exclusions were made.
+- No model predictions were examined.
+- External evaluation remains unapproved.

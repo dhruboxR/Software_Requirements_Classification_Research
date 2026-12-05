@@ -1,0 +1,44 @@
+{
+  "script": "44_d1_residual_batch04_assessment",
+  "created_at_utc": "2026-12-04T23:50:27.335418+00:00",
+  "parent_batch_sha256": "d41a18ce66a5ba86f3244cdd9262a16e437fd7020d103ccc678b09038140c6ec",
+  "assessments_sha256": "ffab4e4edb59a0d0288065bbe0d1a831053ecf1817800a14e92ba9a352f0b62c",
+  "candidate_risks_sha256": "8dce1f63ac705a4ce7dbe3d95202e0c0fda5233bef691aba5d52b5300fab7dc6",
+  "assessed_pairs": 60,
+  "distinct_d1_candidates": 15,
+  "neighbor_ranks": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "pair_relationship_counts": {
+    "SAME_REQUIREMENT": 0,
+    "RELATED_MATERIAL_DIFFERENCE": 15,
+    "RELATED_DISTINCT_REQUIREMENT": 36,
+    "UNRELATED": 9,
+    "UNCERTAIN": 0
+  },
+  "candidate_highest_risk_counts": {
+    "UNRELATED": 1,
+    "RELATED_DISTINCT_REQUIREMENT": 5,
+    "RELATED_MATERIAL_DIFFERENCE": 9
+  },
+  "provisional_equivalent_pairs": [],
+  "assessor": "GPT-6",
+  "assessment_type": "AI_ONLY",
+  "independent_human_reviewed": false,
+  "semantic_ground_truth_verified": false,
+  "semantic_independence_verified": false,
+  "frozen_screening_baseline_modified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "Single AI assessor without human validation.",
+    "Top-five retrieval may miss equivalent pairs.",
+    "No pair is proven semantically independent.",
+    "Final consolidation is still required.",
+    "No classifier-based filtering was performed."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "script": "09_d3_publisher_taxonomy_alignment",
+  "input_sha256": "4c3e3cd29d0f5cbf69b0e0fda813ddfd68a46457334ad240a1e65cc2b9940b56",
+  "publisher_url": "https://data.mendeley.com/datasets/23xtbvk6yp/1",
+  "publisher_doi": "10.17632/23xtbvk6yp.1",
+  "original_task": "Security vs Non-Security Requirements",
+  "research_task": "Functional vs Non-Functional Requirements",
+  "matched": 1267,
+  "unmatched": 25,
+  "mapping_fr_nfr_approved": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}

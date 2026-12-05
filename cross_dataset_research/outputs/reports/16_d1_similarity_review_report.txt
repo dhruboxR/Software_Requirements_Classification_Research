@@ -1,0 +1,20 @@
+SCRIPT 16: D1 SIMILARITY PAIR REVIEW
+========================================================================
+
+FLAGGED CANDIDATE SUMMARY
+candidate_proposed_binary_label  flagged_candidates  highest_similarity  mean_similarity
+                             FR                   3            0.827604         0.802908
+                            NFR                  11            0.998562         0.847563
+
+Total candidates flagged: 14
+Detailed candidate-reference pairs: 168
+
+REVIEW GUIDELINES
+Inspect whether each pair expresses the same
+underlying requirement, including numbers,
+negations, actors, and relevant constraints.
+
+A lexical similarity score is not proof of
+semantic duplication or data contamination.
+
+No automatic exclusions or model inference.

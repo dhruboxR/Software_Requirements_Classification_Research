@@ -1,0 +1,42 @@
+SCRIPT 47: EXTERNAL EVALUATION READINESS
+========================================================================
+
+INPUT AND POPULATION INTEGRITY: PASS
+Original baseline: 368 (FR=148, NFR=220)
+Sensitivity: 366 (FR=148, NFR=218)
+Provisional exclusions: 2 NFR
+
+MODEL PREFLIGHT
+Architecture: ['DistilBertForSequenceClassification']
+Label mapping: FR=0, NFR=1
+Maximum sequence length: 96
+Tokenizer: BertTokenizer
+
+TOKENIZATION STATISTICS
+{
+  "baseline": {
+    "records": 368,
+    "truncated_at_96": 0,
+    "max_full_tokens": 93,
+    "mean_full_tokens": 23.195652173913043
+  },
+  "sensitivity": {
+    "records": 366,
+    "truncated_at_96": 0,
+    "max_full_tokens": 93
+  }
+}
+
+Normalized duplicate text occurrences:
+0
+
+UNRESOLVED BLOCKERS
+Independent semantic assessment unavailable.
+Top-five neighbor retrieval does not establish complete D1-D2 independence.
+Original requirement labels have not received independent validation.
+Historical model-checkpoint training identity has not been independently verified.
+A separate evaluation-authorization decision has not been recorded.
+
+External test: NOT APPROVED
+Classifier inference: NOT ALLOWED
+Model training: NO

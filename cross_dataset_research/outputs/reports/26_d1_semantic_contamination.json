@@ -1,0 +1,38 @@
+{
+  "script": "26_d1_combined_semantic_contamination",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/20_d1_ai_semantic_assessments.csv": "f6f0cec73830fd6a91a02566eacee079ff00bacc59a221c38ac1ee8821ecaba3",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/25_d1_ai_embedding_assessments.csv": "78b1ed903a8599fd5407c973f958284ee18fcf07533650ff10b04812e290b97b",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/21_d1_policy_record_flags.csv": "f4c7db327a1fa0839227f01931d82fd88d2154f96544325e1b42a54b6a43a5d5",
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4"
+  },
+  "starting_candidates": 476,
+  "first_assessment_records": 54,
+  "second_assessment_records": 61,
+  "combined_reviewed": 115,
+  "unreviewed": 361,
+  "assessment_counts": {
+    "SAME_REQUIREMENT": 46,
+    "RELATED_MATERIAL_DIFFERENCE": 42,
+    "UNRELATED": 14,
+    "RELATED_DISTINCT_REQUIREMENT": 13
+  },
+  "assessor": "single AI-assisted assessment",
+  "independent_human_review": false,
+  "reviewed_neighbor_count_per_candidate": 1,
+  "semantic_independence_verified": false,
+  "automatic_exclusions": 0,
+  "final_policy_approved": false,
+  "external_test_approved": false,
+  "classifier_training": false,
+  "classifier_inference": false,
+  "limitations": [
+    "Only one retrieved D2 neighbor assessed per D1 record.",
+    "Retrieval methods differ across two review batches.",
+    "AI judgments are not verified semantic ground truth.",
+    "All scenarios retain unreviewed records except P4, which also retains the 361 unreviewed records.",
+    "Low similarity or an unrelated nearest match does not establish independence.",
+    "Project provenance has not been fully resolved."
+  ]
+}

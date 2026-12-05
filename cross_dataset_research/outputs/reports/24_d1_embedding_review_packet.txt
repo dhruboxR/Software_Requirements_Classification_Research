@@ -1,0 +1,19 @@
+SCRIPT 24: EMBEDDING REVIEW PACKET
+========================================================================
+
+            sample_group proposed_label  records  min_similarity  max_similarity
+        EMBEDDING_GE_075             FR       13        0.750863        0.852192
+        EMBEDDING_GE_075            NFR       28        0.751746         0.88664
+  EMBEDDING_NEAR_CONTROL             FR        5        0.714231        0.745883
+  EMBEDDING_NEAR_CONTROL            NFR        5        0.739286         0.74756
+EMBEDDING_RANDOM_CONTROL             FR        5        0.417349        0.646209
+EMBEDDING_RANDOM_CONTROL            NFR        5        0.497773        0.604542
+
+ASSESSMENT POLICY
+Review closest D2 text for semantic equivalence.
+Check actor, action, object, scope, negation,
+and quantitative constraints.
+Retain all five retrieval neighbors for follow-up.
+
+No automatic exclusions.
+No external evaluation approval.

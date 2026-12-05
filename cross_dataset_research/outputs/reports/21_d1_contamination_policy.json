@@ -1,0 +1,33 @@
+{
+  "script": "21_d1_contamination_policy_audit",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/14_d1_binary_taxonomy_flags.csv": "ea844511e300c90c9f728e0bf6e2f65af7d316e64cc5e69b37648de1e96ed9e3",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/15_d1_candidate_similarity_scores.csv": "c8200922cbeabe0ba45ada1e7f073288007ca1bc27c93aef47701723453be3b5",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/20_d1_ai_semantic_assessments.csv": "f6f0cec73830fd6a91a02566eacee079ff00bacc59a221c38ac1ee8821ecaba3"
+  },
+  "starting_candidate_pool": 476,
+  "ai_reviewed_pairs": 54,
+  "unreviewed_candidates": 422,
+  "threshold": 0.75,
+  "policies": [
+    "A_LEXICAL_GE_075",
+    "B_AI_SAME",
+    "C_AI_SAME_OR_MATERIAL",
+    "D_LEXICAL_OR_AI_SAME",
+    "E_LEXICAL_OR_AI_SAME_OR_MATERIAL"
+  ],
+  "semantic_ground_truth_verified": false,
+  "all_candidates_semantically_screened": false,
+  "policies_are_approved_evaluation_rules": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false,
+  "limitations": [
+    "AI assessments are not human ground truth.",
+    "Only closest D2 pairs were semantically reviewed.",
+    "Unreviewed candidates remain in some scenarios.",
+    "Related requirements may share source provenance.",
+    "Policy results are sensitivity counts, not test sets.",
+    "No model predictions were examined."
+  ]
+}

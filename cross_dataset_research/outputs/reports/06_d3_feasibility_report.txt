@@ -1,0 +1,36 @@
+D3 BINARY CLASSIFICATION FEASIBILITY AUDIT
+========================================================================
+
+CATEGORY STATUS SUMMARY
+             category_status  records  unique_normalized_texts  overlap_original_d2  repeated_text_records  overlap_or_repetition_review
+       OTHER_TAXONOMY_REVIEW      494                      490                    0                      8                             8
+     PROVISIONAL_FR_CATEGORY      399                      397                    0                      4                             4
+    PROVISIONAL_NFR_CATEGORY      367                      366                    1                      2                             3
+UNMATCHED_ORIGINAL_REFERENCE       25                       25                    0                      0                             0
+          MULTI_LABEL_REVIEW        7                        4                    0                      6                             6
+
+OVERALL RESULTS
+{
+  "total_d3_records": 1292,
+  "reference_matched": 1267,
+  "reference_unmatched": 25,
+  "provisional_category_candidates": 766,
+  "candidate_records_without_normalized_d2_overlap": 765,
+  "candidate_records_without_d2_overlap_or_d3_repetition": 759,
+  "unique_d3_texts": 1282,
+  "category_mappings_approved": false,
+  "external_test_approved": false,
+  "semantic_independence_established": false,
+  "training_performed": false,
+  "inference_performed": false
+}
+
+LIMITATIONS
+- Source category definitions remain unverified.
+- Category candidates are not approved FR/NFR labels.
+- Record semantics may disagree with category names.
+- Normalized overlap does not detect paraphrases.
+- Repetition flags are record-level.
+- Project-level independence remains unverified.
+- No external evaluation manifest was created.
+- No training or inference was performed.

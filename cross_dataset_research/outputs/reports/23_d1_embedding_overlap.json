@@ -1,0 +1,39 @@
+{
+  "script": "23_d1_embedding_overlap_audit",
+  "input_sha256": {
+    "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+    "/home/dhrubo_roy/THESIS_DATASET_2/dataset_exploration/outputs/validated/54_d2_v11_frozen_split_manifest.csv": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/21_d1_policy_record_flags.csv": "f4c7db327a1fa0839227f01931d82fd88d2154f96544325e1b42a54b6a43a5d5"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "NOT_PINNED",
+  "sentence_transformers_version": "6.2.0",
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda",
+  "seed": 42,
+  "batch_size": 64,
+  "embedding_dimensions": 384,
+  "candidate_count": 422,
+  "reference_count": 4993,
+  "top_k": 5,
+  "thresholds": [
+    0.65,
+    0.75,
+    0.85,
+    0.95
+  ],
+  "thresholds_are_diagnostic": true,
+  "semantic_ground_truth_verified": false,
+  "evaluation_approved": false,
+  "fr_nfr_classifier_inference": false,
+  "training_performed": false,
+  "limitations": [
+    "Pretrained embeddings are retrieval features.",
+    "Embedding scores are not calibrated probabilities.",
+    "Low scores do not prove semantic independence.",
+    "High scores do not establish semantic equivalence.",
+    "Model revision must be pinned for final reproduction.",
+    "Only the top five neighbors are exported.",
+    "No external evaluation has been approved."
+  ]
+}

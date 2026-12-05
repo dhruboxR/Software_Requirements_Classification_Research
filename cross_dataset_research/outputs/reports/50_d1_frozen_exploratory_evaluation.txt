@@ -1,0 +1,93 @@
+SCRIPT 50: D1 EXPLORATORY EVALUATION
+========================================================================
+
+AUTHORIZATION: VERIFIED
+MODEL: FROZEN DISTILBERT
+MAX_LENGTH: 96
+BATCH SIZE: 16
+INFERENCE PASSES: 1
+MODEL TRAINING: NO
+
+POPULATION METRICS
+        population  records  accuracy  macro_precision  macro_recall  macro_f1  weighted_f1  correct_predictions  errors
+   P3_ORIGINAL_368      368  0.826087         0.821721      0.833538  0.823326     0.827647                  304      64
+P3_SENSITIVITY_366      366  0.825137         0.821210      0.832600  0.822572     0.826652                  302      64
+
+PER-CLASS METRICS
+        population class  support  precision   recall       f1
+   P3_ORIGINAL_368    FR      148   0.741379 0.871622 0.801242
+   P3_ORIGINAL_368   NFR      220   0.902062 0.795455 0.845411
+P3_SENSITIVITY_366    FR      148   0.741379 0.871622 0.801242
+P3_SENSITIVITY_366   NFR      218   0.901042 0.793578 0.843902
+
+CONFUSION MATRICES
+        population true_class predicted_class  count
+   P3_ORIGINAL_368         FR              FR    129
+   P3_ORIGINAL_368         FR             NFR     19
+   P3_ORIGINAL_368        NFR              FR     45
+   P3_ORIGINAL_368        NFR             NFR    175
+P3_SENSITIVITY_366         FR              FR    129
+P3_SENSITIVITY_366         FR             NFR     19
+P3_SENSITIVITY_366        NFR              FR     45
+P3_SENSITIVITY_366        NFR             NFR    173
+
+CLASSIFICATION REPORTS
+
+P3_ORIGINAL_368
+              precision    recall  f1-score   support
+
+          FR     0.7414    0.8716    0.8012       148
+         NFR     0.9021    0.7955    0.8454       220
+
+    accuracy                         0.8261       368
+   macro avg     0.8217    0.8335    0.8233       368
+weighted avg     0.8374    0.8261    0.8276       368
+
+
+P3_SENSITIVITY_366
+              precision    recall  f1-score   support
+
+          FR     0.7414    0.8716    0.8012       148
+         NFR     0.9010    0.7936    0.8439       218
+
+    accuracy                         0.8251       366
+   macro avg     0.8212    0.8326    0.8226       366
+weighted avg     0.8365    0.8251    0.8267       366
+
+
+PAIRED SUBSET COMPARISON
+{
+  "delta_accuracy": -0.0009503444998811839,
+  "delta_macro_precision": -0.000510094501718239,
+  "delta_macro_recall": -0.0009382819015846255,
+  "delta_macro_f1": -0.0007540944974666619,
+  "delta_weighted_f1": -0.0009953878442021669,
+  "baseline_errors": 64,
+  "sensitivity_errors": 64,
+  "removed_record_count": 2,
+  "removed_correct_count": 2,
+  "removed_error_count": 0
+}
+
+PROVISIONAL EXCLUSION PREDICTIONS
+requirement_id proposed_binary_label predicted_label  prediction_correct  probability_fr  probability_nfr
+    RQP0080402                   NFR             NFR                True        0.008307         0.991693
+    RQP0100496                   NFR             NFR                True        0.014572         0.985428
+
+SCIENTIFIC LIMITATIONS
+Independent semantic assessment unavailable.
+Top-five neighbor retrieval does not establish complete D1-D2 independence.
+Original requirement labels have not received independent validation.
+Historical model-checkpoint training identity has not been independently verified.
+A separate evaluation-authorization decision has not been recorded.
+This is exploratory evaluation only.
+D1 labels are not independently verified.
+D1-D2 semantic independence is unproven.
+Top-five retrieval may miss equivalents.
+Historical checkpoint training identity is not independently established.
+The 366-record population is a sensitivity analysis, not a clean test.
+
+Independent external test: NOT VERIFIED
+Semantic independence: NOT VERIFIED
+Original label ground truth: NOT VERIFIED
+Model training: NO

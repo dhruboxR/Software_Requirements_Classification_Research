@@ -1,0 +1,77 @@
+COMPLETE D3 ORIGINAL TAXONOMY REVIEW
+========================================================================
+
+SUMMARY
+{
+  "total_d3_records": 1292,
+  "matched_records": 1267,
+  "unmatched_records": 25,
+  "multi_label_records": 7,
+  "distinct_original_categories": 18,
+  "category_occurrences": 1274,
+  "category_mapping_approved": false,
+  "external_evaluation_approved": false,
+  "training_performed": false,
+  "inference_performed": false
+}
+
+ORIGINAL CATEGORY INVENTORY
+normalized_category              original_spellings  record_count  project_count  multi_label_records                   review_hint  binary_mapping_approved
+      functionality                   Functionality           404             92                    5 FUNCTIONAL_CATEGORY_CANDIDATE                    False
+        performance                     Performance           181             82                    1    QUALITY_CATEGORY_CANDIDATE                    False
+          usability             Usability|usability           126             67                    2    QUALITY_CATEGORY_CANDIDATE                    False
+     authentication                  Authentication            89             50                    2      SECURITY_CATEGORY_REVIEW                    False
+    confidentiality Confidentiality|confidentiality            66             40                    0      SECURITY_CATEGORY_REVIEW                    False
+        portability                     Portability            63             44                    0    QUALITY_CATEGORY_CANDIDATE                    False
+      authorisation                   Authorisation            58             40                    0      SECURITY_CATEGORY_REVIEW                    False
+    maintainability                 Maintainability            53             40                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+           immunity                        Immunity            47             40                    2      SECURITY_CATEGORY_REVIEW                    False
+         intrusiond                      IntrusionD            41             24                    0      SECURITY_CATEGORY_REVIEW                    False
+           auditing                        Auditing            38             27                    0      SECURITY_CATEGORY_REVIEW                    False
+       availability                    Availability            38             30                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+      survivability                   Survivability            33             23                    0    RESILIENCE_CATEGORY_REVIEW                    False
+          integrity                       Integrity            31             28                    2      SECURITY_CATEGORY_REVIEW                    False
+     maintenability                  Maintenability             2              2                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+     identification                  Identification             2              2                    0   BEHAVIOR_OR_SECURITY_REVIEW                    False
+          detection                       Detection             1              1                    0   BEHAVIOR_OR_SECURITY_REVIEW                    False
+     maintanability                  Maintanability             1              1                    0      QUALITY_ATTRIBUTE_REVIEW                    False
+
+ORIGINAL-TO-UNIFIED TRANSFORMATIONS
+normalized_category unified_label                   review_hint  records  projects
+           auditing           AUD      SECURITY_CATEGORY_REVIEW       38        27
+     authentication           THE      SECURITY_CATEGORY_REVIEW       88        50
+     authentication           NSR      SECURITY_CATEGORY_REVIEW        1         1
+      authorisation           THO      SECURITY_CATEGORY_REVIEW       58        40
+       availability           AVA      QUALITY_ATTRIBUTE_REVIEW       38        30
+    confidentiality           CON      SECURITY_CATEGORY_REVIEW       66        40
+          detection           IND   BEHAVIOR_OR_SECURITY_REVIEW        1         1
+      functionality           NSR FUNCTIONAL_CATEGORY_CANDIDATE      403        92
+      functionality           THE FUNCTIONAL_CATEGORY_CANDIDATE        1         1
+     identification           THE   BEHAVIOR_OR_SECURITY_REVIEW        1         1
+     identification           THO   BEHAVIOR_OR_SECURITY_REVIEW        1         1
+           immunity           IMM      SECURITY_CATEGORY_REVIEW       46        39
+           immunity           INT      SECURITY_CATEGORY_REVIEW        1         1
+          integrity           INT      SECURITY_CATEGORY_REVIEW       29        26
+          integrity           CON      SECURITY_CATEGORY_REVIEW        1         1
+          integrity           IMM      SECURITY_CATEGORY_REVIEW        1         1
+         intrusiond           IND      SECURITY_CATEGORY_REVIEW       41        24
+    maintainability           MAI      QUALITY_ATTRIBUTE_REVIEW       53        40
+     maintanability           MAI      QUALITY_ATTRIBUTE_REVIEW        1         1
+     maintenability           MAI      QUALITY_ATTRIBUTE_REVIEW        2         2
+        performance           NSR    QUALITY_CATEGORY_CANDIDATE      181        82
+        portability           NSR    QUALITY_CATEGORY_CANDIDATE       63        44
+      survivability           SUR    RESILIENCE_CATEGORY_REVIEW       33        23
+          usability           NSR    QUALITY_CATEGORY_CANDIDATE      126        67
+
+INTERPRETATION
+Original categories require taxonomy verification.
+Functional and quality-related labels are only hints.
+Security-related categories remain under review.
+Unmatched and multi-label records are not approved.
+
+RESEARCH STATUS
+Taxonomy inventory: COMPLETE
+Binary mapping: NOT APPROVED
+External test set: NOT CREATED
+Model training: NO
+Model inference: NO

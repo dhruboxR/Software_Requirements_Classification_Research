@@ -1,0 +1,24 @@
+D1 RESIDUAL SEMANTIC REVIEW SAMPLING
+========================================================================
+
+Unreviewed population: 361
+Sample size: 60
+Random seed: 42
+
+CLASS ALLOCATION
+class  unreviewed_population  sample_size  sampling_fraction
+   FR                    142           24           0.169014
+  NFR                    219           36           0.164384
+
+LIMITATIONS
+Sampling is stratified by proposed FR/NFR label only.
+Original project clusters are not explicitly balanced.
+Retrieval misses can produce false-negative overlap.
+AI-only judgments cannot substitute for human validation.
+60 records provide limited precision for rare overlap.
+Sampling does not establish independence.
+
+Semantic assessments: PENDING
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Model training: NO

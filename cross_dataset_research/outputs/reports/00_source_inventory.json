@@ -1,0 +1,33 @@
+{
+  "study": "cross_dataset_research",
+  "phase": "source_inventory",
+  "input_dataset": "/home/dhrubo_roy/THESIS_DATASET_2/A Unified Multi-Source Dataset of Software Require/Software Requirement Dataset (SR vs NSR) - After the Preprocessing.csv",
+  "total_records": 8854,
+  "columns": [
+    "Requirement ID",
+    "Project ID",
+    "Project Name",
+    "Datasets",
+    "Requirement Text (Original Requirement)",
+    "Class"
+  ],
+  "detected_columns": {
+    "source": "Datasets",
+    "label": "Class",
+    "text": "Requirement Text (Original Requirement)",
+    "project": "Project ID"
+  },
+  "source_counts": {
+    "D1": 979,
+    "D2": 4993,
+    "D3": 1292,
+    "D4": 1520,
+    "D5": 70
+  },
+  "unexpected_source_values": [],
+  "source_mapping_verified": false,
+  "label_mapping_verified": false,
+  "external_test_eligibility_established": false,
+  "model_training_performed": false,
+  "model_inference_performed": false
+}

@@ -1,0 +1,24 @@
+SCRIPT 40: RESIDUAL ALTERNATIVE-NEIGHBOR PACKETS
+========================================================================
+
+REVIEW WORKLOAD
+ batch  candidate_count  pair_count  fr_candidates  nfr_candidates  semantic_reviews_completed
+     1               15          60              3              12                           0
+     2               15          60             11               4                           0
+     3               15          60              3              12                           0
+     4               15          60              7               8                           0
+
+TOTAL CANDIDATES: 60
+ALTERNATIVE PAIRS: 240
+PRIMARY PAIRS ALREADY ASSESSED: 60
+
+LIMITATIONS
+All four alternative neighbors require assessment.
+Top-five retrieval is not exhaustive against D2.
+AI-assisted review is not independent annotation.
+The original 368-record baseline is unchanged.
+
+Semantic review: PENDING
+External evaluation: NOT APPROVED
+Classifier inference: NO
+Training: NO

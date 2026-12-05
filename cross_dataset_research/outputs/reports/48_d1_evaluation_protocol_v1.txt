@@ -1,0 +1,41 @@
+SCRIPT 48: EVALUATION PROTOCOL FREEZE
+========================================================================
+
+TECHNICAL PREFLIGHT: PASSED
+
+PRIMARY POPULATION
+P3_ORIGINAL_368
+FR=148 NFR=220
+
+SENSITIVITY POPULATION
+P3_SENSITIVITY_366
+FR=148 NFR=218
+
+MODEL
+DistilBERT, frozen checkpoint
+FR=0 NFR=1
+MAX_LENGTH=96
+Dynamic padding
+Batch size=16
+Argmax logits
+No threshold optimization
+
+SEMANTIC REVIEW
+300 reviewed pairs
+60 D1 candidates
+4 provisional equivalent pairs
+2 affected D1 candidates
+
+REMAINING LIMITATIONS
+Independent semantic assessment unavailable.
+Top-five neighbor retrieval does not establish complete D1-D2 independence.
+Original requirement labels have not received independent validation.
+Historical model-checkpoint training identity has not been independently verified.
+A separate evaluation-authorization decision has not been recorded.
+
+Evaluation authorization: NOT GRANTED
+External test approval: NO
+Classifier inference: NOT ALLOWED
+Model training: NOT ALLOWED
+
+Script 48 completed.

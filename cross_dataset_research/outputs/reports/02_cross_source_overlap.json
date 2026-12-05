@@ -1,0 +1,18 @@
+{
+  "script": "02_cross_source_overlap_audit",
+  "raw_dataset_sha256": "69f068cb2da867695a0109c9c3c6ce9c47a76ee090a2542ed00395c8d792eee9",
+  "frozen_manifest_sha256": "5faf0652f237dde438ab89e238c61a490efdf567b8306b3f159229dd4ef5baa4",
+  "raw_records": 8854,
+  "frozen_records": 4833,
+  "comparison": "Exact and conservatively normalized text equality",
+  "near_duplicate_audit_completed": false,
+  "semantic_independence_established": false,
+  "external_dataset_approved": false,
+  "training_performed": false,
+  "inference_performed": false,
+  "outputs": [
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/02_external_overlap_summary.csv",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/02_external_overlap_flags.csv",
+    "/home/dhrubo_roy/THESIS_DATASET_2/cross_dataset_research/outputs/tables/02_pairwise_source_overlap.csv"
+  ]
+}

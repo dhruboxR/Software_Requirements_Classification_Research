@@ -1,0 +1,48 @@
+DOSSPRE PUBLISHER TAXONOMY ALIGNMENT
+========================================================================
+Publisher: https://data.mendeley.com/datasets/23xtbvk6yp/1
+DOI: 10.17632/23xtbvk6yp.1
+
+Original classification task: SR vs NSR
+Research classification task: FR vs NFR
+
+The classification tasks are not equivalent.
+Publisher category alignment does not establish
+FR/NFR ground-truth annotations.
+
+RECORD SUMMARY
+                        status unified_label  records
+CATEGORY_NOT_IN_PUBLISHER_LIST           IND        1
+CATEGORY_NOT_IN_PUBLISHER_LIST           THE        1
+CATEGORY_NOT_IN_PUBLISHER_LIST           THO        1
+       DOCUMENTED_NSR_CATEGORY           NSR      766
+        DOCUMENTED_SR_CATEGORY           AUD       38
+        DOCUMENTED_SR_CATEGORY           AVA       38
+        DOCUMENTED_SR_CATEGORY           CON       67
+        DOCUMENTED_SR_CATEGORY           IMM       45
+        DOCUMENTED_SR_CATEGORY           IND       41
+        DOCUMENTED_SR_CATEGORY           INT       28
+        DOCUMENTED_SR_CATEGORY           MAI       56
+        DOCUMENTED_SR_CATEGORY           SUR       33
+        DOCUMENTED_SR_CATEGORY           THE       87
+        DOCUMENTED_SR_CATEGORY           THO       58
+            MULTI_LABEL_REVIEW           IMM        1
+            MULTI_LABEL_REVIEW           INT        1
+            MULTI_LABEL_REVIEW           NSR        4
+            MULTI_LABEL_REVIEW           THE        1
+  ORIGINAL_REFERENCE_UNMATCHED           AVA        1
+  ORIGINAL_REFERENCE_UNMATCHED           IMM        1
+  ORIGINAL_REFERENCE_UNMATCHED           IND        3
+  ORIGINAL_REFERENCE_UNMATCHED           INT        3
+  ORIGINAL_REFERENCE_UNMATCHED           MAI        1
+  ORIGINAL_REFERENCE_UNMATCHED           NSR       11
+  ORIGINAL_REFERENCE_UNMATCHED           THE        4
+  ORIGINAL_REFERENCE_UNMATCHED           THO        1
+
+LIMITATIONS
+- Spelling normalization is diagnostic only.
+- Multi-label records require separate review.
+- Unlisted categories require source verification.
+- Individual requirement semantics are unverified.
+- No binary FR/NFR labels were approved.
+- No external evaluation was conducted.

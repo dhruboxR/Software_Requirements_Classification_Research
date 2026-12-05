@@ -1,0 +1,34 @@
+{
+  "script": "51_d1_error_diagnostics",
+  "created_at_utc": "2026-12-05T00:03:08.897920+00:00",
+  "source_predictions_sha256": "27e21f3238ab264a7b688857470a9de5512d8b472cbb4a10c64e51399ae4da78",
+  "source_evaluation_report_sha256": "4e072ec78b0956e25eb81ad46eaf6747b26747a4f9a4c90161a4d763e0cbbc60",
+  "records": 368,
+  "correct_predictions": 304,
+  "apparent_errors": 64,
+  "error_directions": {
+    "NFR_TO_FR": 45,
+    "FR_TO_NFR": 19
+  },
+  "high_confidence_errors_ge_0_90": 48,
+  "outputs_sha256": {
+    "51_d1_all_classification_errors.csv": "c9005bbd982ab15edf1cfda1491127ea8163855fe58d5e5f6d1cd73d6b9ca1a4",
+    "51_d1_error_summary.csv": "42172219dc106c2ea2c43e64068a8f53015b53f1e748b9bdb2df358a81104b7c",
+    "51_d1_error_review_packet.csv": "b8db3afecbf57db60b350a8a2e650e2dadf0b3958d295c09e7a18f8882e4f80f"
+  },
+  "human_label_validation": false,
+  "review_packet_status": "PENDING",
+  "classifier_inference": false,
+  "classifier_training": false,
+  "threshold_optimization": false,
+  "frozen_labels_modified": false,
+  "original_population_modified": false,
+  "external_test_approved": false,
+  "scientific_scope": "EXPLORATORY_DIAGNOSTIC",
+  "limitations": [
+    "Apparent errors are measured against provisional labels.",
+    "Prediction confidence is not calibrated correctness.",
+    "Review should distinguish model errors from label ambiguity.",
+    "No error-based model selection or tuning is authorized."
+  ]
+}

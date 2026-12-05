@@ -1,0 +1,46 @@
+{
+  "script": "43_d1_residual_batch03_assessment",
+  "created_at_utc": "2026-12-04T23:48:58.477926+00:00",
+  "parent_batch_sha256": "ada587080297741d0f49182976a15d6b6fbccc7a10b252408156d1095f9ac245",
+  "assessment_sha256": "5728cae93ee865ed88827af47aa55a614de1fe416a66e08d8d6fb80e44d52ac8",
+  "candidate_risks_sha256": "adbb7441084a3106b4e097b55038692e7db977cee4382a1a1198ef85da3ff769",
+  "assessed_pairs": 60,
+  "distinct_d1_candidates": 15,
+  "neighbor_ranks": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "relationship_counts": {
+    "SAME_REQUIREMENT": 0,
+    "RELATED_MATERIAL_DIFFERENCE": 13,
+    "RELATED_DISTINCT_REQUIREMENT": 25,
+    "UNRELATED": 22,
+    "UNCERTAIN": 0
+  },
+  "candidate_highest_risk_counts": {
+    "UNRELATED": 1,
+    "RELATED_DISTINCT_REQUIREMENT": 7,
+    "RELATED_MATERIAL_DIFFERENCE": 7
+  },
+  "provisional_equivalent_pairs": [],
+  "assessor": "GPT-6",
+  "assessor_type": "SINGLE_AI_ASSESSOR",
+  "independent_human_reviewed": false,
+  "semantic_ground_truth_verified": false,
+  "semantic_independence_verified": false,
+  "top_five_review_completed_for_sample": false,
+  "population_contamination_estimate": null,
+  "frozen_368_record_manifest_modified": false,
+  "external_test_approved": false,
+  "classifier_inference": false,
+  "classifier_training": false,
+  "limitations": [
+    "Single AI assessor without human validation.",
+    "No rank-2-through-5 equivalence detected in Batch 03; this is not proof of independence.",
+    "Batch 04 remains unassessed.",
+    "Top-five retrieval can miss semantic equivalents.",
+    "Candidate-level population inference is deferred."
+  ]
+}
