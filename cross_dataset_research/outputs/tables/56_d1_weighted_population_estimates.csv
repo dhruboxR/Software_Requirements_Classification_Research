@@ -1,0 +1,8 @@
+measure,estimated_count,estimated_pct_of_368
+weighted_ai_FR_count,158.03069053708433,42.94312242855552
+weighted_ai_NFR_count,123.32608695652175,33.51252362948961
+weighted_ai_MIXED_count,86.64322250639384,23.544353941954846
+weighted_ai_UNCERTAIN_count,0.0,0.0
+weighted_ai_binary_differs_original,33.41304347826087,9.079631379962192
+weighted_ai_matches_original,247.94373401534526,67.37601467808295
+weighted_ai_mixed_or_uncertain,86.64322250639384,23.544353941954846
